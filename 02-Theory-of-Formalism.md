@@ -22,7 +22,9 @@ next_color: "#162f5c"
 
 Неполяризованный носитель элементарных актов — множество $\mathcal{M}$ с единственной бинарной операцией столкновения $(\cdot): \mathcal{M} \times \mathcal{M} \to \mathcal{M}$, о которой не предполагается ни ассоциативности, ни коммутативности, ни наличия заранее заданных типов или таблиц истинности. Полярность («оператор» и «аргумент») возникает исключительно из позиции в некоммутативном произведении $x \cdot y \neq y \cdot x$.
 
-Пространство динамических исходов для детерминированных (конфлюэнтных) систем редукции — четырёхэлементное множество: $\Omega_{\mathrm{dyn}} = \{\Omega_{1}, \Omega_{2}, \Omega_{3}, \Omega_{4}\}$. Каждому столкновению сопоставляется наблюдаемый исход $\mathrm{obs}: \mathcal{M} \times \mathcal{M} \to \Omega\_{\mathrm{dyn}}$.
+Пространство динамических исходов для детерминированных (конфлюэнтных) систем редукции — четырёхэлементное множество: $\Omega_{\mathrm{dyn}} = \{\Omega_{1}, \Omega_{2}, \Omega_{3}, \Omega_{4}\}$.
+
+Каждому столкновению сопоставляется наблюдаемый исход $\mathrm{obs}: \mathcal{M} \times \mathcal{M} \to \Omega\_{\mathrm{dyn}}$.
 
 #### <span class="accent">— [Лемма IX.1]</span>
 {: .courier #lem-IX-1}
@@ -67,7 +69,7 @@ $$
 D_{k}^{R}: \mathcal{T}_{k+1}(\mathcal{F}) \to \mathcal{T}_{k}(\mathcal{F}), \quad D_{k}^{R}(\tau_{1} \cdot \tau_{2}) := \tau_{2}
 $$
 
-Образ встраивания на горизонте $k$ есть $\mathrm{Im}(D\_{k}, \mathcal{F}) := D\_{k}^{L}(\mathcal{T}\_{k+1}(\mathcal{F})) \cup D\_{k}^{R}(\mathcal{T}\_{k+1}(\mathcal{F})) \subseteq \mathcal{T}\_{k}(\mathcal{F})$. При ужесточении фильтра $\mathcal{F}\_{1} \subset \mathcal{F}\_{2}$ [\[Определение IX.2\]](#def-IX-2) действуют вложения сужения $R\_{k}: \mathcal{T}\_{k}(\mathcal{F}\_{2}) \hookrightarrow \mathcal{T}\_{k}(\mathcal{F}\_{1})$, удовлетворяющие включению: $\mathrm{Im}(D_{k} \circ R_{k+1}, \mathcal{F}_{2}) \subseteq R_{k}\big(\mathcal{T}_{k}(\mathcal{F}_{2})\big) \cap \mathrm{Im}(D_{k}, \mathcal{F}_{1})$.
+Образ встраивания на горизонте $k$ есть $\mathrm{Im}(D\_{k}, \mathcal{F}) := D\_{k}^{L}(\mathcal{T}\_{k+1}(\mathcal{F})) \cup D\_{k}^{R}(\mathcal{T}\_{k+1}(\mathcal{F})) \subseteq \mathcal{T}\_{k}(\mathcal{F})$. При ужесточении фильтра $\mathcal{F}\_{1} \subset \mathcal{F}\_{2}$ [\[Определение IX.2\]](#def-IX-2) действуют вложения сужения $R\_{k}: \mathcal{T}\_{k}(\mathcal{F}\_{2}) \hookrightarrow \mathcal{T}\_{k}(\mathcal{F}\_{1})$, удовлетворяющие включению: $\mathrm{Im}(D\_{k} \circ R\_{k+1}, \mathcal{F}\_{2}) \subseteq R\_{k}\big(\mathcal{T}\_{k}(\mathcal{F}\_{2})\big) \cap \mathrm{Im}(D\_{k}, \mathcal{F}\_{1})$.
 
 #### <span class="accent">— [Определение IX.4]</span>
 {: .courier #def-IX-4}
@@ -116,7 +118,7 @@ $$
 #### <span class="accent">— [Лемма IX.3]</span>
 {: .courier #lem-IX-3}
 
-В системе $\mathcal{R}$ [\[Определение IX.5\]](#def-IX-5) при $\mathcal{F}\_{1} = \emptyset$ и $\mathcal{F}\_{2} = \{\Omega\_{4}\}$ модуль нелокальных обструкций [\[Определение IX.4\]](#def-IX-4) образует самоподобную башню и непуст на каждом масштабе: $\Delta_{1+m}(\emptyset, \{\Omega_{4}\}) \neq \emptyset$ для всех $m \ge 0$.
+В системе $\mathcal{R}$ [\[Определение IX.5\]](#def-IX-5) при $\mathcal{F}\_{1} = \emptyset$ и $\mathcal{F}\_{2} = \{\Omega\_{4}\}$ модуль нелокальных обструкций [\[Определение IX.4\]](#def-IX-4) образует самоподобную башню и непуст на каждом масштабе: $\Delta\_{1+m}(\emptyset, \{\Omega\_{4}\}) \neq \emptyset$ для всех $m \ge 0$.
 
 ***<span class="accent">Доказательство</span>***.
 
@@ -145,7 +147,7 @@ $$
 
 Для расширенной системы $\mathcal{R}\_{3}^{*} = \{\text{(R1)}, \text{(R2)}, \text{(R3)}^{*}, \text{(Abs)}\}$ [\[Определение IX.6\]](#def-IX-6) (соответствующей сдвигу $\mathcal{F}\_{2} = \{\Omega\_{4}\} \mapsto \mathcal{F}\_{3} = \{\Omega\_{4}, \Omega\_{3}\}$) выполняются два утверждения:
 
-(а) Система $\mathcal{R}\_{3}^{*}$ сильно нормализуема и глобально конфлюэнтна;
+(а) Система $\mathcal{R}\_{3}^{*}$ сильно нормализуема и глобально конфлюэнтна.
 
 (б) Башня нелокальных обструкций испытывает фазовый коллапс: $\Delta\_{k}(\emptyset, \mathcal{F}\_{3}) = \emptyset$ для всех $k \ge 2$.
 
@@ -210,7 +212,7 @@ $$
 (X^{\triangleright})^{\triangleleft} = \{\sigma \in \mathcal{M} \mid \forall \tau \notin \{c, e\},\ \sigma \cdot \tau \not\twoheadrightarrow e\} \ni b \cdot b
 $$
 
-(так как произведение $(b \cdot b) \cdot \tau$ не сопоставляется ни с одним правилом редукции в $e$), следовательно $(X^{\triangleright})^{\triangleleft} \supsetneq X$.
+Произведение $(b \cdot b) \cdot \tau$ не сопоставляется ни с одним правилом редукции в $e$, следовательно $(X^{\triangleright})^{\triangleleft} \supsetneq X$.
 
 (б) Подвижная дуализация: сдвиг правила противоречия $\mathcal{F}\_{1} \mapsto \mathcal{F}\_{2}$ [\[Определение IX.2\]](#def-IX-2) действует как внутренний морфизм сужения дуализирующего объекта $\mathcal{D}\_{\mathcal{F}\_{2}} \subset \mathcal{D}\_{\mathcal{F}\_{1}}$, синхронно перестраивающий хиральные модальности [\[Определение IX.7\]](#def-IX-7), глубину башни обструкций $\Delta\_{k}$ [\[Определение IX.4\]](#def-IX-4) и границы открытого зазора.
 
