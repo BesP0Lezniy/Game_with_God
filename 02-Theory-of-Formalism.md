@@ -95,9 +95,7 @@ $$
 
 (1) Пусть $\mathcal{M}\_{0}$ — конечный алфавит атомов, и всякое парное произведение $x \cdot y$ ($x, y \in \mathcal{M}\_{0}$) редуцируется в некоторый атом $z \in \mathcal{M}\_{0}$ до оценки на следующем уровне.
 
-(2) Тогда любой срез $\tau\_{1}, \tau\_{2} \in \mathcal{T}\_{1}(\mathcal{F}\_{2})$ сводится к одиночному атому: $\tau\_{1} \twoheadrightarrow x \in \mathcal{M}\_{0}$ и $\tau\_{2} \twoheadrightarrow y \in \mathcal{M}\_{0}$. В силу согласованности $\mathrm{obs}$ с редукцией оценка столкновения $\mathrm{obs}(\tau\_{1}, \tau\_{2}) = \mathrm{obs}(x, y)$ совпадает со значением на паре атомов $(x, y)$.
-
-Если бы выполнялось $\mathrm{obs}(x, y) \in \mathcal{F}\_{2}$, то терм $x \cdot y$ не принадлежал бы $\mathcal{T}\_{1}(\mathcal{F}\_{2})$ [\[Определение IX.3\]](#def-IX-3)(б), вопреки тому, что $\tau\_{1}, \tau\_{2}$ являются корректными нормализованными срезами горизонта $1$. Таким образом, ни одна пара $(\tau\_{1}, \tau\_{2})$ не попадает в $\mathcal{F}\_{2} \setminus \mathcal{F}\_{1}$, откуда $\Delta\_{1}(\mathcal{F}\_{1}, \mathcal{F}\_{2}) = \varnothing$. $\square$
+(2) Тогда любой срез $\tau\_{1}, \tau\_{2} \in \mathcal{T}\_{1}(\mathcal{F}\_{2})$ сводится к одиночному атому: $\tau\_{1} \twoheadrightarrow x \in \mathcal{M}\_{0}$ и $\tau\_{2} \twoheadrightarrow y \in \mathcal{M}\_{0}$. В силу согласованности $\mathrm{obs}$ с редукцией оценка столкновения $\mathrm{obs}(\tau\_{1}, \tau\_{2}) = \mathrm{obs}(x, y)$ совпадает со значением на паре атомов $(x, y)$. Если бы выполнялось $\mathrm{obs}(x, y) \in \mathcal{F}\_{2}$, то терм $x \cdot y$ не принадлежал бы $\mathcal{T}\_{1}(\mathcal{F}\_{2})$ [\[Определение IX.3\]](#def-IX-3), вопреки тому, что $\tau\_{1}, \tau\_{2}$ являются корректными нормализованными срезами горизонта $1$. Таким образом, ни одна пара $(\tau\_{1}, \tau\_{2})$ не попадает в $\mathcal{F}\_{2} \setminus \mathcal{F}\_{1}$, откуда $\Delta\_{1}(\mathcal{F}\_{1}, \mathcal{F}\_{2}) = \varnothing$. $\square$
 
 #### <span class="accent">— [Определение IX.5]</span>
 {: .courier #def-IX-5}
