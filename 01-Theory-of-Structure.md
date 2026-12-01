@@ -413,7 +413,7 @@ $\vert\mathbb{H}\_{core}\vert = \vert\mathbb{H}\_{brunn}\vert = \aleph\_{0}$ в 
 
 (3) Счётность $\mathbb{H}\_{brunn}$: существует сюръекция $\pi\_{\infty}: \mathbb{H}\_{core} \twoheadrightarrow \mathbb{H}\_{brunn}$ [\[Следствие III.2\]](#cor-III-2); образ счётного множества при сюръекции счётен в ZF (каждому элементу образа сопоставляем наименьший прообраз в $\mathbb{N}$).
 
-(4) Невырожденность $\mathbb{H}\_{brunn}$: все $\bar\alpha\_{k}$ инъективны [\[Следствие III.1\]](#cor-III-1), значит $I\_{\infty} \neq \mathbb{H}\_{core}$ и $\mathbb{H}\_{brunn} \neq \mathbb{F}\_{2}$: это невырожденная счётная булева алгебра (с единственным выживающим атомом $e\_{\mathbf{1}}$. $\square$
+(4) Невырожденность $\mathbb{H}\_{brunn}$: все $\bar\alpha\_{k}$ инъективны [\[Следствие III.1\]](#cor-III-1), значит $I\_{\infty} \neq \mathbb{H}\_{core}$ и $\mathbb{H}\_{brunn} \neq \mathbb{F}\_{2}$: это невырожденная счётная булева алгебра (с единственным выживающим атомом $e\_{\mathbf{1}}$ [\[Лемма IV.3\]](#lem-IV-3)). $\square$
 
 #### <span class="accent">— [Следствие III.2]</span>
 {: .courier #cor-III-2}
@@ -919,16 +919,14 @@ $$
 
 (3) Для любого шара $B$ уровня $k$ (clopen-цилиндр): $\mu(B) = 1/N\_{k} = \mathrm{diam}\_{norm}(B)^{1}$, то есть $\mu(B) \leq \mathrm{diam}(B)^{1}$. По лемме Фростмана (mass distribution principle) $\mathcal{H}^{1}(X) \geq 1 > 0$, значит $\dim\_{H}(X) \geq 1$.
 
-Для $K\_{coll}$: $\mu(C\_{k}(u)) := 1/(2^{3^{k}} - 1)$ (равномерно на $K\_{coll}$).
-
-Для шара $B$ уровня $k$ имеем равномерное масс-распределение Бернулли $\mu(B) = 1/N\_{k} = 2^{-6\cdot 3^{k}}$, которое для диаметра шара $r\_{k} = 2^{-k}$ удовлетворяет условию Фростмана $\mu(B) \le C\_{t} \cdot r\_{k}^{t} = C\_{t} \cdot 2^{-kt}$ при любом $t > 0$ для всех достаточно больших $k$, значит $\dim\_{H}(K\_{coll}) \geq 1$.
+Для $K\_{coll}$ при метрике $d\_{norm}$: $\mu(C\_{k}(u)) := 1/(2^{3^{k}} - 1)$ (равномерно на $K\_{coll}$), откуда $\mu(B) = \mathrm{diam}\_{norm}(B)^{1}$ и $\dim\_{H}(K\_{coll}, d\_{norm}) \geq 1$.
 
 В итоге $\dim\_{H}(\cdot, d\_{norm}) = 1$. Мера $\mu$ счётно-аддитивна в ZF: цилиндры clopen, компактность даёт конечное подпокрытие для любого счётного открытого покрытия. $\square$
 
 #### <span class="accent">— [Замечание VI.2]</span>
 {: .courier #rem-VI-2}
 
-При $d = 2^{-k}$ нижняя оценка $\dim\_{H} = +\infty$ через лемму Фростмана тривиальна ($\dim\_{B} = +\infty$ уже даёт $+\infty$ как верхнюю границу для любой меры, но у нас $\dim\_{H} = \dim\_{B} = +\infty$ по нижней оценке выше: любая мера даёт $\dim\_{H} \leq +\infty$, и $\dim\_{H} \geq +\infty$ следует из $N\_{k} \geq 2^{3^{k}}$ и масс-распределения с $\mu(B) \leq 2^{-3^{k}t}$ для любого $t > 0$).
+При $d = 2^{-k}$ нижняя оценка $\dim\_{H} = +\infty$ следует из леммы Фростмана: для равномерного масс-распределения Бернулли $\mu(B) = 1/N\_{k} = 2^{-6\cdot 3^{k}}$ на шарах диаметра $r\_{k} = 2^{-k}$ (и $\mu(B) = 1/(2^{3^{k}} - 1)$ на $K\_{coll}$) при любом $t > 0$ для всех достаточно больших $k$ выполнено $\mu(B) \le C\_{t} \cdot r\_{k}^{t} = C\_{t} \cdot 2^{-kt}$, откуда $\dim\_{H} \geq t$ для любого $t > 0$, то есть $\dim\_{H} = +\infty$.
 
 #### <span class="accent">— [Теорема VI.3]</span>
 {: .courier #thm-VI-3}
@@ -1291,7 +1289,7 @@ $$
 
 Инверсия $\tau: e\_{\mathbf{0}} \leftrightarrow e\_{\mathbf{1}}$ на $B\_{6}/I$: $\bar\alpha\_{0}(\tau(e\_{\mathbf{1}})) = \bar\alpha\_{0}(e\_{\mathbf{0}}) = 1 - e\_{\mathbf{1}} \otimes e\_{\mathbf{1}} \otimes e\_{\mathbf{1}}$, тогда как $\tau^{\otimes 3}(\bar\alpha\_{0}(e\_{\mathbf{1}})) = \tau^{\otimes 3}(e\_{\mathbf{1}} \otimes e\_{\mathbf{1}} \otimes e\_{\mathbf{1}}) = e\_{\mathbf{0}} \otimes e\_{\mathbf{0}} \otimes e\_{\mathbf{0}}$. В $(B\_{6}/I)^{\otimes 3}$: первое — сумма 7 атомов, второе — один атом $e\_{(\mathbf{0},\mathbf{0},\mathbf{0})}$; различны. Значит $\mathrm{Aut}(B\_{6}/I, \bar\alpha\_{0}) = \{\mathrm{id}\}$.
 
-(5) В обоих случаях фактор-морфизмы не обратимы, информация о $\mathcal{F}$ стирается. Снятие биполярности $\mathbb{F}\_{2}\times\mathbb{F}\_{2} \twoheadrightarrow \mathbb{F}\_{2}$ (отождествление $\mathbf{0} = \mathbf{1}$) уничтожает $V(I)$, так как $0 = 1$ в $\mathbb{F}\_{2}$. $\square$
+(5) В обоих случаях фактор-морфизмы не обратимы, информация о $\mathcal{F}$ стирается. Снятие биполярности $\mathbb{F}\_{2}\times\mathbb{F}\_{2} \twoheadrightarrow \mathbb{F}\_{2}$ (по сложению $(u, v) \mapsto u + v$) склеивает образы полюсов $\mathbf{0} = (0, 0)$ и $\mathbf{1} = (1, 1)$ в один элемент $0 \in \mathbb{F}\_{2}$, уничтожая многообразие $V(I)$. $\square$
 
 #### <span class="accent">— [Следствие VIII.1]</span>
 {: .courier #cor-VIII-1}
