@@ -299,34 +299,34 @@ $$
 a \cdot a
 $$
 
-В системе $\mathcal{R}$ без правила $\mathrm{(R3^{\ast})}$ терм $a \cdot a$ не редуцируется, так как правило $\mathrm{(R1)}$ требует правого листа $c$, а правило $\mathrm{(R2)}$ требует наличия аргументов вида $a \cdot \tau\_{1}$ в обоих множителях, откуда $\mathrm{obs}(a, a) = \Omega\_{1} \notin \mathcal{F}\_{2}$ и $(a, a) \in \mathcal{D}\_{\mathcal{F}\_{2}}$.
+В системе $\mathcal{R}$ без правила $\mathrm{(R3^{\ast})}$ терм $a \cdot a$ не редуцируется (правило $\mathrm{(R1)}$ требует правого листа $c$, а правило $\mathrm{(R2)}$ требует наличия аргументов вида $a \cdot \tau\_{1}$ в обоих множителях), откуда $\mathrm{obs}(a, a) = \Omega\_{1} \notin \mathcal{F}\_{2}$ и $(a, a) \in \mathcal{D}\_{\mathcal{F}\_{2}}$.
 
 $$
-U\_{m} \cdot U\_{m}
+U_{m} \cdot U_{m}
 $$
 
 При $m = 0$ правило $\mathrm{(R2)}$ даёт $(a \cdot b) \cdot (a \cdot b) \to a \cdot (b \cdot b) \neq e$, при $m \ge 1$ по правилу $\mathrm{(R2)}$ получаем $m$-кратную редукцию к $a^{m} \cdot ((a \cdot b) \cdot (a \cdot b)) \neq e$.
 
 $$
-U\_{m} \cdot a, \quad a \cdot U\_{m}
+U_{m} \cdot a, \quad a \cdot U_{m}
 $$
 
 Обе конфигурации нередуцируемы и не совпадают с $(a \cdot b) \cdot c$.
 
 $$
-(U\_{m} \cdot a) \cdot a, \quad a \cdot (U\_{m} \cdot a)
+(U_{m} \cdot a) \cdot a, \quad a \cdot (U_{m} \cdot a)
 $$
 
 Оба терма при любом $m \ge 0$ нередуцируемы, поскольку ни их корни (правый лист $a$ в первом случае и левый атом $a$ во втором), ни их подтермы ($U\_{m} \cdot a = (a \cdot U\_{m-1}) \cdot a$, $U\_{m} = a \cdot U\_{m-1}$) не сопоставляются с левыми частями правил $\mathrm{(R1)}$ и $\mathrm{(R2)}$.
 
 $$
-(U\_{m} \cdot a) \cdot U\_{m}, \quad U\_{m} \cdot (U\_{m} \cdot a)
+(U_{m} \cdot a) \cdot U_{m}, \quad U_{m} \cdot (U_{m} \cdot a)
 $$
 
 При $m = 0$ нередуцируемы, при $m \ge 1$ правило $\mathrm{(R2)}$ к корню неприменимо (поскольку левый и правый множители соответственно имеют корень $(a \cdot U\_{m-1}) \cdot a$, не сопоставляемый с $a \cdot \tau$), поэтому оба терма нередуцируемы.
 
 $$
-(U\_{m} \cdot a) \cdot (U\_{m} \cdot a)
+(U_{m} \cdot a) \cdot (U_{m} \cdot a)
 $$
 
 При $m = 0$ нередуцируемо, при $m \ge 1$ правило $\mathrm{(R2)}$ к корню неприменимо по той же причине, терм нередуцируем.
