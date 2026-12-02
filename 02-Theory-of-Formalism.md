@@ -244,3 +244,147 @@ $$
 (3) Из строгого включения фильтров $\mathcal{F}\_{1} \subset \mathcal{F}\_{2}$ по определению $\mathcal{D}\_{\mathcal{F}} = \{(x, y) \mid \mathrm{obs}(x, y) \notin \mathcal{F}\}$ непосредственно следует $\mathcal{D}\_{\mathcal{F}\_{2}} \subset \mathcal{D}\_{\mathcal{F}\_{1}}$. В силу монотонной зависимости $X^{\triangleright}$ и $Y^{\triangleleft}$ от множества $\mathcal{D}\_{\mathcal{F}}$ сужение $\mathcal{D}\_{\mathcal{F}\_{2}} \subset \mathcal{D}\_{\mathcal{F}\_{1}}$ влечёт уменьшение образов $X^{\triangleright}$ и $Y^{\triangleleft}$ при переходе от $\mathcal{F}\_{1}$ к $\mathcal{F}\_{2}$, что напрямую переопределяет множества вынужденных конфигураций [\[Определение IX.7\]](#def-IX-7) и модуль обструкций [\[Определение IX.4\]](#def-IX-4). $\square$
 
 ---
+
+### **Раздел X. Пространство когерентных ядер**
+{: .accent #prt-X}
+
+#### <span class="accent">— [Определение X.1]</span>
+{: .courier #def-X-1}
+
+Пусть зафиксирован фильтр запретов $\mathcal{F} \subsetneq \Omega\_{\mathrm{dyn}}$ [\[Определение IX.2\]](#def-IX-2) и соответствующее дуализирующее ядро допустимых столкновений $\mathcal{D}\_{\mathcal{F}} := \{(x, y) \in \mathcal{M} \times \mathcal{M} \mid \mathrm{obs}(x, y) \notin \mathcal{F}\}$ [\[Определение IX.8\]](#def-IX-8).
+
+Обозначим через $\mathcal{D}\_{\mathcal{F}}^{(k)} := \mathcal{D}\_{\mathcal{F}} \cap (\mathcal{T}\_{k}(\mathcal{F}) \times \mathcal{T}\_{k}(\mathcal{F}))$ ограничение дуализирующего ядра на кумулятивный слой радиуса $k$ [\[Определение IX.3\]](#def-IX-3).
+
+Для произвольного подмножества пар $E \subseteq \mathcal{D}\_{\mathcal{F}}^{(k)}$ определим множество концов рёбер $\mathrm{End}(E) := \{\tau\_{1} \mid (\tau\_{1}, \tau\_{2}) \in E\} \cup \{\tau\_{2} \mid (\tau\_{1}, \tau\_{2}) \in E\} \subseteq \mathcal{T}\_{k}(\mathcal{F})$ и множество порождённых склеек $\mathrm{Glue}(E) := \{\tau\_{1} \cdot \tau\_{2} \mid (\tau\_{1}, \tau\_{2}) \in E\} \subseteq \mathcal{T}\_{k+1}(\mathcal{F})$.
+
+Конечной системой когерентных срезов (когерентных клик) до горизонта $k \ge 0$ называется последовательность $\vec{D}\_{k}^{\ast} = (D\_{0}^{\ast}, D\_{1}^{\ast}, \dots, D\_{k}^{\ast})$, где $D\_{j}^{\ast} \subseteq \mathcal{D}\_{\mathcal{F}}^{(j)}$ для всех $0 \le j \le k$, удовлетворяющая двум условиям:
+
+(а) Согласованность сужения: для каждого $0 \le j < k$ выполняется $D\_{j}^{\ast} = D\_{j+1}^{\ast} \cap (\mathcal{T}\_{j}(\mathcal{F}) \times \mathcal{T}\_{j}(\mathcal{F}))$.
+
+(б) Локальная когерентность (условие когерентной клики): для каждого $0 \le j \le k$ определим активный носитель уровня $j$ как $V\_{j}(\vec{D}\_{k}^{\ast}) := \mathrm{End}(D\_{j}^{\ast}) \cup \mathrm{Glue}(D\_{j-1}^{\ast})$, полагая при $j = 0$ множество $\mathrm{Glue}(D\_{-1}^{\ast}) := \varnothing$. Требуется, чтобы любые две активные конфигурации одного уровня были взаимно совместимы в глобальном ядре $\mathcal{D}\_{\mathcal{F}}$: для всех $\tau\_{1}, \tau\_{2} \in V\_{j}(\vec{D}\_{k}^{\ast})$ выполняется $(\tau\_{1}, \tau\_{2}) \in \mathcal{D}\_{\mathcal{F}}$.
+
+Множество всех систем когерентных срезов до горизонта $k$ обозначим через $\mathcal{K}\_{k}(\mathcal{F})$.
+
+#### <span class="accent">— [Определение X.2]</span>
+{: .courier #def-X-2}
+
+Оператор огрубления $\rho\_{k} : \mathcal{K}\_{k+1}(\mathcal{F}) \to \mathcal{K}\_{k}(\mathcal{F})$ задаётся отбрасыванием старшего слоя: $\rho\_{k}(D\_{0}^{\ast}, \dots, D\_{k}^{\ast}, D\_{k+1}^{\ast}) := (D\_{0}^{\ast}, \dots, D\_{k}^{\ast})$.
+
+Пространством когерентных ядер $\mathrm{Coh}(\mathcal{M}, \mathcal{F})$ называется проективный предел $\varprojlim \mathcal{K}\_{k}(\mathcal{F})$ относительно отображений $\rho\_{k}$ — то есть множество всех бесконечных согласованных последовательностей $D^{\ast} = (D\_{k}^{\ast})\_{k \ge 0}$, таких что начальный отрезок $\vec{D}\_{k}^{\ast} = (D\_{0}^{\ast}, \dots, D\_{k}^{\ast})$ принадлежит $\mathcal{K}\_{k}(\mathcal{F})$ для каждого $k \ge 0$ (без предварительного требования максимальности по включению). Тривиальная нулевая последовательность $D\_{\varnothing}^{\ast} := (\varnothing, \varnothing, \dots)$ всегда принадлежит $\mathrm{Coh}(\mathcal{M}, \mathcal{F})$, поэтому непустота пространства обеспечена безусловно.
+
+Каждая точка $D^{\ast} \in \mathrm{Coh}(\mathcal{M}, \mathcal{F})$ задаёт глобальное ядро $D\_{\infty}^{\ast} := \bigcup\_{k \ge 0} D\_{k}^{\ast} \subseteq \mathcal{D}\_{\mathcal{F}}$, которое глобально когерентно: для любого конечного подмножества пар $E\_{\mathrm{fin}} \subseteq D\_{\infty}^{\ast}$ существует общий горизонт $j \ge 0$, такой что $E\_{\mathrm{fin}} \subseteq D\_{j}^{\ast}$, откуда все концы и порождённые склейки элементов из $E\_{\mathrm{fin}}$ содержатся в активном носителе $V\_{j+1}(\vec{D}\_{j+1}^{\ast})$ и потому попарно совместимы в $\mathcal{D}\_{\mathcal{F}}$ в силу условия (б) [\[Определение X.1\]](#def-X-1).
+
+На пространстве $\mathrm{Coh}(\mathcal{M}, \mathcal{F})$ вводится ультраметрика глубины расхождения: $d(D^{\ast}, \tilde{D}^{\ast}) := 0$, если $D\_{k}^{\ast} = \tilde{D}\_{k}^{\ast}$ для всех $k \ge 0$, и $d(D^{\ast}, \tilde{D}^{\ast}) := 2^{-\min\{k \ge 0 \mid D\_{k}^{\ast} \neq \tilde{D}\_{k}^{\ast}\}}$ в противном случае.
+
+#### <span class="accent">— [Лемма X.1]</span>
+{: .courier #lem-X-1}
+
+(а) Для любого $k \ge 0$ оператор огрубления $\rho\_{k} : \mathcal{K}\_{k+1}(\mathcal{F}) \to \mathcal{K}\_{k}(\mathcal{F})$ [\[Определение X.2\]](#def-X-2) корректно определён, а активные носители любой согласованной системы образуют неубывающую цепь $V\_{0}(\vec{D}\_{k}^{\ast}) \subseteq V\_{1}(\vec{D}\_{k}^{\ast}) \subseteq \dots \subseteq V\_{k}(\vec{D}\_{k}^{\ast})$.
+
+(б) В минимальной итеративной модели $\mathcal{R}$ [\[Определение IX.5\]](#def-IX-5) при фильтре $\mathcal{F}\_{2} = \{\Omega\_{4}\}$ каждый элемент выделенной последовательности нелокальных обструкций $(U\_{m}, V\_{m}) = (\Psi^{m}(a \cdot b), \Psi^{m}(c)) \in \Delta\_{1+m}(\varnothing, \mathcal{F}\_{2})$ [\[Лемма IX.3\]](#lem-IX-3) индуцирует нетривиальное расщепление в пространстве $\mathrm{Coh}(\mathcal{M}, \mathcal{F}\_{2})$ на горизонте $1+m$: существуют точки $D^{\ast}, \tilde{D}^{\ast} \in \mathrm{Coh}(\mathcal{M}, \mathcal{F}\_{2})$ такие, что $D\_{m}^{\ast} = \tilde{D}\_{m}^{\ast}$, но $D\_{1+m}^{\ast} \neq \tilde{D}\_{1+m}^{\ast}$, откуда $d(D^{\ast}, \tilde{D}^{\ast}) = 2^{-(1+m)}$.
+
+(в) При сдвиге фильтра $\mathcal{F}\_{2} \mapsto \mathcal{F}\_{3} = \{\Omega\_{4}, \Omega\_{3}\}$ (включении барьера $\mathrm{(R3^{\ast})}$ [\[Определение IX.6\]](#def-IX-6)) пространство $\mathrm{Coh}(\mathcal{M}, \mathcal{F}\_{3})$ остаётся бесконечным, однако все бифуркации, индуцированные нелокальными обструкциями $\Delta\_{k}(\varnothing, \mathcal{F}\_{3})$, исчезают на всех горизонтах $k \ge 1$.
+
+***<span class="accent">Доказательство</span>***.
+
+(1) Пусть $\vec{D}\_{k+1}^{\ast} = (D\_{0}^{\ast}, \dots, D\_{k+1}^{\ast}) \in \mathcal{K}\_{k+1}(\mathcal{F})$. Условие (а) [\[Определение X.1\]](#def-X-1) для усечённой последовательности $\rho\_{k}(\vec{D}\_{k+1}^{\ast}) = (D\_{0}^{\ast}, \dots, D\_{k}^{\ast})$ выполняется по наследственности.
+
+Для каждого $0 \le j \le k$ активный носитель $V\_{j}(\rho\_{k}(\vec{D}\_{k+1}^{\ast})) = \mathrm{End}(D\_{j}^{\ast}) \cup \mathrm{Glue}(D\_{j-1}^{\ast})$ зависит исключительно от слоёв с индексами не выше $j$ и совпадает с $V\_{j}(\vec{D}\_{k+1}^{\ast})$.
+
+Из условия согласованности $D\_{j-1}^{\ast} = D\_{j}^{\ast} \cap (\mathcal{T}\_{j-1}(\mathcal{F}) \times \mathcal{T}\_{j-1}(\mathcal{F}))$ непосредственно следует включение $D\_{j-1}^{\ast} \subseteq D\_{j}^{\ast}$, откуда $\mathrm{End}(D\_{j-1}^{\ast}) \subseteq \mathrm{End}(D\_{j}^{\ast})$ и $\mathrm{Glue}(D\_{j-2}^{\ast}) \subseteq \mathrm{Glue}(D\_{j-1}^{\ast})$, а следовательно $V\_{j-1}(\vec{D}\_{k}^{\ast}) \subseteq V\_{j}(\vec{D}\_{k}^{\ast})$ для всех $1 \le j \le k$. Локальная когерентность сохраняется, и $\rho\_{k}(\vec{D}\_{k+1}^{\ast}) \in \mathcal{K}\_{k}(\mathcal{F})$.
+
+(2) Фиксируем произвольное $m \ge 0$ и пару $(U\_{m}, V\_{m}) = (\Psi^{m}(a \cdot b), \Psi^{m}(c)) \in \Delta\_{1+m}(\varnothing, \mathcal{F}\_{2})$. Построим общую префиксную цепочку $D\_{0}^{\ast} = \dots = D\_{m}^{\ast} := \varnothing$; поскольку $\mathrm{End}(\varnothing) = \mathrm{Glue}(\varnothing) = \varnothing$, локальная когерентность выполнена тривиально. На горизонте $k = 1+m$ определим два несовместимых расширения.
+
+(3) Первое расширение задаётся как $D\_{1+m}^{\ast} := \{(U\_{m}, a)\}$ с постоянным продолжением $D\_{j}^{\ast} := D\_{1+m}^{\ast}$ для всех $j > 1+m$. На уровне $1+m$ имеем $V\_{1+m} = \{U\_{m}, a\}$, а на всех уровнях $j > 1+m$ имеем $V\_{j} = \{U\_{m}, a, U\_{m} \cdot a\}$. Проверим все $9$ упорядоченных пар в $V\_{j} \times V\_{j}$ на отсутствие редукции к $e$ в системе $\mathcal{R}$:
+
+Для $a \cdot a$: в системе $\mathcal{R}$ без правила $\mathrm{(R3^{\ast})}$ терм $a \cdot a$ не редуцируется, так как правило $\mathrm{(R1)}$ требует правого листа $c$, а правило $\mathrm{(R2)}$ требует наличия аргументов вида $a \cdot \tau\_{1}$ в обоих множителях, откуда $\mathrm{obs}(a, a) = \Omega\_{1} \notin \mathcal{F}\_{2}$ и $(a, a) \in \mathcal{D}\_{\mathcal{F}\_{2}}$.
+
+Для $U\_{m} \cdot U\_{m}$: при $m = 0$ правило $\mathrm{(R2)}$ даёт $(a \cdot b) \cdot (a \cdot b) \to a \cdot (b \cdot b) \neq e$, при $m \ge 1$ по правилу $\mathrm{(R2)}$ получаем $m$-кратную редукцию к $a^{m} \cdot ((a \cdot b) \cdot (a \cdot b)) \neq e$.
+
+Для $U\_{m} \cdot a$ и $a \cdot U\_{m}$: обе конфигурации нередуцируемы и не совпадают с $(a \cdot b) \cdot c$.
+
+Для $(U\_{m} \cdot a) \cdot a$ и $a \cdot (U\_{m} \cdot a)$: оба терма при любом $m \ge 0$ нередуцируемы, поскольку ни их корни (правый лист $a$ в первом случае и левый атом $a$ во втором), ни их подтермы ($U\_{m} \cdot a = (a \cdot U\_{m-1}) \cdot a$, $U\_{m} = a \cdot U\_{m-1}$) не сопоставляются с левыми частями правил $\mathrm{(R1)}$ и $\mathrm{(R2)}$.
+
+Для $(U\_{m} \cdot a) \cdot U\_{m}$ и $U\_{m} \cdot (U\_{m} \cdot a)$: при $m = 0$ нередуцируемы, при $m \ge 1$ правило $\mathrm{(R2)}$ к корню неприменимо (поскольку левый и правый множители соответственно имеют корень $(a \cdot U\_{m-1}) \cdot a$, не сопоставляемый с $a \cdot \tau$), поэтому оба терма нередуцируемы.
+
+Для $(U\_{m} \cdot a) \cdot (U\_{m} \cdot a)$: при $m = 0$ нередуцируемо, при $m \ge 1$ правило $\mathrm{(R2)}$ к корню неприменимо по той же причине, терм нередуцируем.
+
+Следовательно, все $9$ пар нормализуются к термам, отличным от $e$ (режим $\Omega\_{1}$), и лежат в $\mathcal{D}\_{\mathcal{F}\_{2}}$, откуда $D^{\ast} \in \mathrm{Coh}(\mathcal{M}, \mathcal{F}\_{2})$.
+
+(4) Второе расширение задаётся как $\tilde{D}\_{1+m}^{\ast} := \{(a, V\_{m})\}$ с постоянным продолжением $\tilde{D}\_{j}^{\ast} := \tilde{D}\_{1+m}^{\ast}$ для всех $j > 1+m$, где $\tilde{V}\_{j} = \{a, V\_{m}, a \cdot V\_{m}\}$.
+
+Проверка всех $9$ пар в $\tilde{V}\_{j} \times \tilde{V}\_{j}$ показывает: $a \cdot a$ нередуцируемо; $V\_{m} \cdot V\_{m}$ при $m = 0$ даёт $c \cdot c$ (нередуцируемо), а при $m \ge 1$ редуцируется за $m$ шагов по $\mathrm{(R2)}$ в $a^{m} \cdot (c \cdot c) \neq e$; пары $a \cdot V\_{m}$, $V\_{m} \cdot a$, $(a \cdot V\_{m}) \cdot a$, $a \cdot (a \cdot V\_{m})$, $(a \cdot V\_{m}) \cdot V\_{m}$, $V\_{m} \cdot (a \cdot V\_{m})$ и $(a \cdot V\_{m}) \cdot (a \cdot V\_{m})$ либо нередуцируемы, либо по правилу $\mathrm{(R2)}$ выносят множитель $a$ за скобки без образования подтерма $a \cdot b$, поскольку атом $b$ полностью отсутствует в $\tilde{V}\_{j}$.
+
+В силу сильной нормализации системы $\mathcal{R}$ согласно [\[Теореме IX.1\]](#thm-IX-1) все $9$ пар достигают нормальных форм, отличных от $e$ (режим $\Omega\_{1}$, исключающий исходы $\Omega\_{2}, \Omega\_{3}, \Omega\_{4}$), и принадлежат $\mathcal{D}\_{\mathcal{F}\_{2}}$, откуда $\tilde{D}^{\ast} \in \mathrm{Coh}(\mathcal{M}, \mathcal{F}\_{2})$.
+
+При этом ни одна когерентная система уровня $1+m$ не может содержать оба ребра $(U\_{m}, a)$ и $(a, V\_{m})$ одновременно, так как тогда $U\_{m}, V\_{m} \in V\_{1+m}$, в то время как $(U\_{m}, V\_{m}) \notin \mathcal{D}\_{\mathcal{F}\_{2}}$ согласно [\[Лемме IX.3\]](#lem-IX-3). Получаем $d(D^{\ast}, \tilde{D}^{\ast}) = 2^{-(1+m)}$.
+
+(5) При сдвиге в $\mathcal{F}\_{3}$ согласно [\[Теореме IX.2(б)\]](#thm-IX-2) имеем $\mathcal{T}\_{0}(\mathcal{F}\_{3}) = \{b, c\}$ и $\Delta\_{k}(\varnothing, \mathcal{F}\_{3}) = \varnothing$ для всех $k \ge 1$. Определим рекурсивно термы над $\{b\}$: $b^{(0)} := b$, $b^{(r+1)} := b \cdot b^{(r)}$ точной глубины $r$.
+
+Для каждого $r \ge 0$ последовательность $D^{(r)}$, заданная как $D\_{k}^{(r)} := \varnothing$ при $k < r$ и $D\_{k}^{(r)} := \{(b^{(r)}, b^{(r)})\}$ при $k \ge r$, принадлежит $\mathrm{Coh}(\mathcal{M}, \mathcal{F}\_{3})$ (над $\{b, c\}$ нет правил редукции в $e$), причём все $D^{(r)}$ попарно различны, что доказывает бесконечность $\mathrm{Coh}(\mathcal{M}, \mathcal{F}\_{3})$. При этом все бифуркации, индуцированные модулем $\Delta\_{k}(\varnothing, \mathcal{F}\_{3})$, отсутствуют. $\square$
+
+#### <span class="accent">— [Теорема X.1]</span>
+{: .courier #thm-X-1}
+
+(а) Индуцированная резидуированная решётка: в произвольной среде $(\mathcal{M}, \cdot)$ с фильтром $\mathcal{F}$ каждая точка $D^{\ast} \in \mathrm{Coh}(\mathcal{M}, \mathcal{F})$ с глобальным когерентным ядром $D\_{\infty}^{\ast}$ индуцирует собственную пару операторов Галуа $X^{\triangleright\_{D\_{\infty}^{\ast}}} := \{y \in \mathcal{M} \mid \forall x \in X,\ (x, y) \in D\_{\infty}^{\ast}\}$ и $Y^{\triangleleft\_{D\_{\infty}^{\ast}}} := \{x \in \mathcal{M} \mid \forall y \in Y,\ (x, y) \in D\_{\infty}^{\ast}\}$ в смысле [\[Определение IX.8\]](#def-IX-8), сужающую область допустимой совместимости по сравнению с $\mathcal{D}\_{\mathcal{F}}$.
+
+(б) Стратификация пространства в произвольной среде: для произвольных $(\mathcal{M}, \cdot)$ и $\mathcal{F}$ пространство $\mathrm{Coh}(\mathcal{M}, \mathcal{F})$ разбивается на три непересекающиеся страты по характеру неубывающей цепи $D\_{0}^{\ast} \subseteq D\_{1}^{\ast} \subseteq \dots$:
+
+Тривиальный нуль $D\_{\varnothing}^{\ast} = (\varnothing, \varnothing, \dots)$.
+
+Стабилизирующуюся периферию $\mathrm{Coh}\_{\mathrm{stab}}(\mathcal{M}, \mathcal{F})$ — множество ненулевых траекторий, для которых существует горизонт $k\_{0} \ge 0$ такой, что $D\_{k}^{\ast} = D\_{k\_{0}}^{\ast}$ при всех $k \ge k\_{0}$.
+
+Активное ядро эволюции $\mathrm{Coh}\_{\mathrm{act}}(\mathcal{M}, \mathcal{F})$ — множество траекторий, для которых $D\_{k}^{\ast} \subsetneq D\_{k+1}^{\ast}$ для бесконечно многих $k$ (в произвольной среде множество $\mathrm{Coh}\_{\mathrm{act}}(\mathcal{M}, \mathcal{F})$ может быть пустым, например при конечности и стабилизации слоёв $\mathcal{T}\_{k}(\mathcal{F})$).
+
+В произвольной среде $(\mathcal{M}, \cdot)$ с фильтром $\mathcal{F}$ стабилизирующаяся периферия $\mathrm{Coh}\_{\mathrm{stab}}(\mathcal{M}, \mathcal{F})$ всюду плотна в $\mathrm{Coh}(\mathcal{M}, \mathcal{F}) \setminus \{D\_{\varnothing}^{\ast}\}$ (при непустоте последнего) относительно ультраметрики $d$.
+
+(в) Обоюдная всюду плотность периферии и активного ядра в модели $\mathcal{R}$: в минимальной итеративной модели $\mathcal{R}$ при $\mathcal{F}\_{2} = \{\Omega\_{4}\}$ оба страта — стабилизирующаяся периферия $\mathrm{Coh}\_{\mathrm{stab}}(\mathcal{M}, \mathcal{F}\_{2})$ и активное ядро $\mathrm{Coh}\_{\mathrm{act}}(\mathcal{M}, \mathcal{F}\_{2})$ — непусты и всюду плотны во всём пространстве $\mathrm{Coh}(\mathcal{M}, \mathcal{F}\_{2})$ (включая нуль $D\_{\varnothing}^{\ast}$) относительно ультраметрики $d$.
+
+***<span class="accent">Доказательство</span>***.
+
+(1) Поскольку $D\_{\infty}^{\ast} = \bigcup\_{k \ge 0} D\_{k}^{\ast} \subseteq \mathcal{D}\_{\mathcal{F}} \subseteq \mathcal{M} \times \mathcal{M}$ является бинарным отношением на $\mathcal{M}$, подстановка $D\_{\infty}^{\ast}$ вместо $\mathcal{D}\_{\mathcal{F}}$ в [\[Определение IX.8\]](#def-IX-8) задаёт полярное соответствие с сохранением свойств экстенсивности, монотонности и идемпотентности замыкания $(X^{\triangleright\_{D\_{\infty}^{\ast}}})^{\triangleleft\_{D\_{\infty}^{\ast}}}$ аналогично [\[Лемме IX.4\]](#lem-IX-4).
+
+В силу включения $D\_{\infty}^{\ast} \subseteq \mathcal{D}\_{\mathcal{F}}$ для любого $X \subseteq \mathcal{M}$ выполняется $X^{\triangleright\_{D\_{\infty}^{\ast}}} \subseteq X^{\triangleright\_{\mathcal{D}\_{\mathcal{F}}}}$ и $Y^{\triangleleft\_{D\_{\infty}^{\ast}}} \subseteq Y^{\triangleleft\_{\mathcal{D}\_{\mathcal{F}}}}$.
+
+(2) Дизъюнктность разбиения $\mathrm{Coh}(\mathcal{M}, \mathcal{F}) = \{D\_{\varnothing}^{\ast}\} \sqcup \mathrm{Coh}\_{\mathrm{stab}}(\mathcal{M}, \mathcal{F}) \sqcup \mathrm{Coh}\_{\mathrm{act}}(\mathcal{M}, \mathcal{F})$ следует из трихотомии для неубывающей цепи множеств. Пусть $\mathrm{Coh}(\mathcal{M}, \mathcal{F}) \setminus \{D\_{\varnothing}^{\ast}\} \neq \varnothing$ и $D^{\ast} \in \mathrm{Coh}(\mathcal{M}, \mathcal{F}) \setminus \{D\_{\varnothing}^{\ast}\}$. Тогда существует индекс $N\_{0} \ge 0$, начиная с которого $D\_{N}^{\ast} \neq \varnothing$.
+
+Для любого $N \ge N\_{0}$ определим усечённую последовательность $D^{\ast(N)}$ как $D\_{k}^{\ast(N)} := D\_{k}^{\ast}$ при $k \le N$ и $D\_{k}^{\ast(N)} := D\_{N}^{\ast}$ при $k > N$. Условие (а) [\[Определение X.1\]](#def-X-1) выполнено, так как $D\_{N}^{\ast} \subseteq \mathcal{T}\_{N}(\mathcal{F})^{2} \subseteq \mathcal{T}\_{j}(\mathcal{F})^{2}$ при $j > N$.
+
+Условие (б) для уровней $j \le N$ выполнено в силу принадлежности $\vec{D}\_{N}^{\ast} \in \mathcal{K}\_{N}(\mathcal{F})$, а для $j > N$ активный носитель $V\_{j}(D^{\ast(N)}) = \mathrm{End}(D\_{N}^{\ast}) \cup \mathrm{Glue}(D\_{N}^{\ast})$ является собственным или несобственным подмножеством активного носителя $V\_{N+1}(\vec{D}\_{N+1}^{\ast}) = \mathrm{End}(D\_{N+1}^{\ast}) \cup \mathrm{Glue}(D\_{N}^{\ast})$ исходной траектории $D^{\ast}$ на шаге $N+1$ и потому наследует когерентность в $\mathcal{D}\_{\mathcal{F}}$. Следовательно, $D^{\ast(N)} \in \mathrm{Coh}\_{\mathrm{stab}}(\mathcal{M}, \mathcal{F})$ и $d(D^{\ast}, D^{\ast(N)}) \le 2^{-(N+1)} \to 0$ при $N \to \infty$.
+
+(3) В модели $\mathcal{R}$ при $\mathcal{F}\_{2} = \{\Omega\_{4}\}$ для приближения нуля $D\_{\varnothing}^{\ast}$ рассмотрим последовательность точек $D^{\ast(N)}$ из доказательства [\[Леммы X.1(2)\]](#lem-X-1) при $m = N - 1$ (для $N \ge 1$): она пуста на уровнях $k \le N-1$ и равна $\{(U\_{N-1}, a)\}$ на всех уровнях $k \ge N$. Когерентность $D^{\ast(N)}$ доказана в [\[Лемме X.1(2)\]](#lem-X-1), откуда $D^{\ast(N)} \in \mathrm{Coh}\_{\mathrm{stab}}(\mathcal{M}, \mathcal{F}\_{2})$ и $d(D\_{\varnothing}^{\ast}, D^{\ast(N)}) = 2^{-N} \to 0$ при $N \to \infty$. Таким образом, $\mathrm{Coh}\_{\mathrm{stab}}(\mathcal{M}, \mathcal{F}\_{2})$ всюду плотна во всём пространстве $\mathrm{Coh}(\mathcal{M}, \mathcal{F}\_{2})$.
+
+(4) Для доказательства непустоты и всюду плотности $\mathrm{Coh}\_{\mathrm{act}}(\mathcal{M}, \mathcal{F}\_{2})$ построим две явные конструкции приближений.
+
+(5) Для любого фиксированного $N \ge 1$ определим последовательность $D\_{\mathrm{act}}^{\ast(N)}$, полагая $D\_{\mathrm{act}, k}^{\ast(N)} := \varnothing$ при $k < N$ и $D\_{\mathrm{act}, k}^{\ast(N)} := \{(U\_{m}, a) \mid N - 1 \le m \le k - 1\}$ при $k \ge N$. Поскольку $\mathrm{depth}(U\_{m}) = m + 1 \le k$ при $m \le k - 1$, выполняется $D\_{\mathrm{act}, k}^{\ast(N)} \subseteq \mathcal{T}\_{k}(\mathcal{F}\_{2})^{2}$, а при пересечении $D\_{\mathrm{act}, k+1}^{\ast(N)} \cap \mathcal{T}\_{k}(\mathcal{F}\_{2})^{2}$ ребро $(U\_{k}, a)$ с глубиной $\mathrm{depth}(U\_{k}) = k + 1$ отсекается, что обеспечивает согласованность сужения.
+
+На каждом уровне $j \ge N$ активный носитель $V\_{j}(D\_{\mathrm{act}}^{\ast(N)}) = \{a\} \cup \{U\_{m} \mid N - 1 \le m \le j - 1\} \cup \{U\_{m} \cdot a \mid N - 1 \le m \le j - 2\}$ состоит исключительно из термов над алфавитом $\{a, b\}$ без единого вхождения атома $c$. Поскольку правило $\mathrm{(R1)}$ требует правого листа $c$, а правило $\mathrm{(R2)}$ не порождает атом $c$ и не приводит ни один терм над $\{a, b\}$ к $e$, все попарные произведения в $V\_{j} \times V\_{j}$ имеют нормальные формы в режиме $\Omega\_{1}$ и лежат в $\mathcal{D}\_{\mathcal{F}\_{2}}$.
+
+На каждом шаге $k \ge N$ добавляется новое ребро $(U\_{k}, a)$, поэтому $D\_{\mathrm{act}}^{\ast(N)} \in \mathrm{Coh}\_{\mathrm{act}}(\mathcal{M}, \mathcal{F}\_{2})$ (в частности, при $N = 1$ получаем непустоту активного ядра), а при $N \to \infty$ имеем $d(D\_{\varnothing}^{\ast}, D\_{\mathrm{act}}^{\ast(N)}) = 2^{-N} \to 0$ (приближение нуля активными траекториями).
+
+(6) Пусть $D^{\ast} \in \mathrm{Coh}\_{\mathrm{stab}}(\mathcal{M}, \mathcal{F}\_{2})$ — произвольная стабилизирующаяся точка с горизонтом стабилизации $k\_{0} \ge 0$ ($D\_{k}^{\ast} = D\_{k\_{0}}^{\ast}$ при $k \ge k\_{0}$). Для любого $N \ge k\_{0}$ определим возмущённую траекторию $\tilde{D}^{\ast(N)}$, положив $\tilde{D}\_{k}^{\ast(N)} := D\_{k}^{\ast}$ при $k < N$ и $\tilde{D}\_{k}^{\ast(N)} := D\_{k\_{0}}^{\ast} \cup \{(b^{(r)}, b^{(r)}) \mid N \le r \le k\}$ при $k \ge N$, где $b^{(r)}$ — нейтральная башня глубины $r$ над $\{b\}$ из [\[Леммы X.1(3)\]](#lem-X-1).
+
+Поскольку $\mathrm{depth}(b^{(r)}) = r \le k$, выполнено $\tilde{D}\_{k}^{\ast(N)} \subseteq \mathcal{T}\_{k}(\mathcal{F}\_{2})^{2}$, а при пересечении с $\mathcal{T}\_{k}(\mathcal{F}\_{2})^{2}$ пара $(b^{(k+1)}, b^{(k+1)})$ отсекается, обеспечивая согласованность сужения.
+
+На любом уровне $j \ge N$ активный носитель $V\_{j}(\tilde{D}^{\ast(N)})$ представляет собой объединение $V\_{k\_{0}+1}(\vec{D}\_{k\_{0}+1}^{\ast})$ с набором термов $\{b^{(r)} \mid N \le r \le j\} \cup \{b^{(r)} \cdot b^{(r)} \mid N \le r \le j - 1\}$ над $\{b\}$. Любое столкновение терма $\sigma$ над $\{b\}$ с произвольным термом $\tau \in V\_{k\_{0}+1}(\vec{D}\_{k\_{0}+1}^{\ast})$ (как $\sigma \cdot \tau$, так и $\tau \cdot \sigma$) не сопоставляется с левой частью $\mathrm{(R1)}$ (так как $\sigma$ не имеет вида $a \cdot b$ и не равно $c$) и не сопоставляется с левой частью $\mathrm{(R2)}$ (так как $\sigma$ не начинается с $a \cdot (\dots)$), а потому нередуцируемо и принадлежит $\mathcal{D}\_{\mathcal{F}\_{2}}$.
+
+Таким образом, $\tilde{D}^{\ast(N)} \in \mathrm{Coh}\_{\mathrm{act}}(\mathcal{M}, \mathcal{F}\_{2})$ и $d(D^{\ast}, \tilde{D}^{\ast(N)}) = 2^{-N} \to 0$ при $N \to \infty$. Наконец, по ультраметрическому неравенству треугольника из всюду плотности $\mathrm{Coh}\_{\mathrm{stab}}(\mathcal{M}, \mathcal{F}\_{2})$ в $\mathrm{Coh}(\mathcal{M}, \mathcal{F}\_{2})$ (пункты 2 и 3) и приближения каждой точки из $\mathrm{Coh}\_{\mathrm{stab}}(\mathcal{M}, \mathcal{F}\_{2}) \cup \{D\_{\varnothing}^{\ast}\}$ траекториями из $\mathrm{Coh}\_{\mathrm{act}}(\mathcal{M}, \mathcal{F}\_{2})$ следует всюду плотность самого активного ядра $\mathrm{Coh}\_{\mathrm{act}}(\mathcal{M}, \mathcal{F}\_{2})$ во всём пространстве $\mathrm{Coh}(\mathcal{M}, \mathcal{F}\_{2})$. $\square$
+
+#### <span class="accent">— [Замечание X.1]</span>
+{: .courier #rem-X-1}
+
+(а) Ультраметрическая полнота пространства $\mathrm{Coh}(\mathcal{M}, \mathcal{F})$: в произвольной среде $(\mathcal{M}, \cdot)$ с фильтром $\mathcal{F}$ пространство $\mathrm{Coh}(\mathcal{M}, \mathcal{F})$ метрически полно относительно ультраметрики $d$ без привлечения Аксиомы Выбора и Слабой Леммы Кёнига (WKL).
+
+Действительно, для любой фундаментальной по Коши последовательности точек $D^{\ast(n)} \in \mathrm{Coh}(\mathcal{M}, \mathcal{F})$ и каждого фиксированного горизонта $k \ge 0$ существует индекс $N(k)$, начиная с которого слой глубины $k$ стабилизируется: $D\_{k}^{\ast(n)} = D\_{k}^{\ast(N(k))}$ для всех $n \ge N(k)$.
+
+Полагая предельную конфигурацию на слое $k$ равной $D\_{k}^{\ast} := D\_{k}^{\ast(N(k))}$, получаем согласованную систему срезов, в которой условия (а) и (б) [\[Определение X.1\]](#def-X-1) выполнены на каждом уровне $k$ в силу принадлежности $\vec{D}\_{k}^{\ast(N(k))} \in \mathcal{K}\_{k}(\mathcal{F})$.
+
+При этом полнота является более слабым свойством, чем компактность, и сама по себе не гарантирует непустоту активного ядра $\mathrm{Coh}\_{\mathrm{act}}(\mathcal{M}, \mathcal{F})$ в произвольной среде.
+
+(б) Непустые ветвящиеся траектории в модели $\mathcal{R}$: существование бесконечных бифуркаций вдоль выделенной последовательности $\Delta\_{1+m}$ [\[Лемма X.1\]](#lem-X-1) не требует старта с пустого префикса.
+
+В модели $\mathcal{R}$ при $\mathcal{F}\_{2} = \{\Omega\_{4}\}$ траектория с непустым нейтральным стартом $D\_{0}^{\ast} = \{(b, b)\}$ и сохранением $\{(b, b)\}$ на префиксе $0 \le k \le m$ порождает узел $b \cdot b \in V\_{j}$, который не содержит генераторов $a$ и $c$ и не начинается с $a \cdot (\dots)$.
+
+Поэтому узел $b \cdot b$ не образует редексов $\mathrm{(R1)}$ и $\mathrm{(R2)}$ ни с одним термом среды $\mathcal{M}$, включая элементы $U\_{m}$, $V\_{m}$, $a$, а также порождённые склейки $U\_{m} \cdot a$ и $a \cdot V\_{m}$ на уровнях $j > 1+m$, сохраняя на каждом горизонте $1+m$ при $m \ge 0$ нетривиальное бинарное ветвление между активацией $(U\_{m}, a)$ и $(a, V\_{m})$.
+
+---
