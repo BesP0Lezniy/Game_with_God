@@ -1043,7 +1043,7 @@ $h\_{top}(\sigma\_{r}) = +\infty$ на обоих пространствах; $\
 
 Шесть рамок:
 
-(а) $\mathcal{R}\_{1} = \mathbf{PROP}\_{\Sigma}$: свободные $\Sigma$-цветные PROP ([Раздел I](#prt-I)).
+(а) $\mathcal{R}\_{1} = \mathbf{PROP}\_{\Sigma}^{\mathrm{mark}}$: свободные строгие $\Sigma$-цветные симметричные моноидальные PROP, оснащённые выделенным набором порождающих $1$-ячеек $\{\alpha\_{i}: i \to w\_{i}\}\_{i \in \Sigma}$ ($w\_{i} \in \Sigma^{\ast}$), с цветосохраняющими морфизмами PROP ([Раздел I](#prt-I)).
 
 (б) $\mathcal{R}\_{2} = \mathbf{BoolAlg}$: коммутативные идемпотентные $\mathbb{F}\_{2}$-алгебры с единицей ([Раздел II](#prt-II)).
 
@@ -1053,46 +1053,46 @@ $h\_{top}(\sigma\_{r}) = +\infty$ на обоих пространствах; $\
 
 (д) $\mathcal{R}\_{5} = \mathbf{Dyn}(\mathbf{Stone})$: пары $(X, (\sigma\_{1}, \sigma\_{2}, \sigma\_{3}))$ с непрерывными $\sigma\_{r}: X \to X$ ([Раздел V](#prt-V)).
 
-(е) $\mathcal{R}\_{6} = \mathbf{UMetDyn}$: $(X, (\sigma\_{1}, \sigma\_{2}, \sigma\_{3}), d)$ с ультраметрикой $d$, согласованной с топологией ([Раздел VI](#prt-VI)).
+(е) $\mathcal{R}\_{6} = \mathbf{UMetDyn}$: тройки $(X, (\sigma\_{1}, \sigma\_{2}, \sigma\_{3}), d)$ с ультраметрикой $d$, согласованной с топологией, и билипшицевыми (в частности, изометрическими) отображениями, коммутирующими со сдвигами $\sigma\_{r}$, в качестве морфизмов ([Раздел VI](#prt-VI)).
 
 #### <span class="accent">— [Определение VII.2]</span>
 {: .courier #def-VII-2}
 
-Смена рамки $\mathcal{R}\_{i} \to \mathcal{R}\_{i+1}$ — функтор между соседними рамками (направление указано в таблице [\[Теорема VII.1\]](#thm-VII-1)), который не отражает изоморфизмы: существуют объекты $A, A' \in \mathcal{R}\_{i+1}$ с $A \not\cong A'$, но $F(A) \cong F(A')$ в $\mathcal{R}\_{i}$.
+Смена рамки между $\mathcal{R}\_{i}$ и $\mathcal{R}\_{i+1}$ — функтор $F: \mathcal{R}\_{a} \to \mathcal{R}\_{b}$ ($\{a, b\} = \{i, i+1\}$, направление указано в таблице [\[Теорема VII.1\]](#thm-VII-1)), который не отражает изоморфизмы: существуют объекты $A, A' \in \mathcal{R}\_{a}$ с $A \not\cong A'$, но $F(A) \cong F(A')$ в $\mathcal{R}\_{b}$.
 
-Инвариант $I$ уровня $\mathcal{R}\_{i+1}$ невыразим в $\mathcal{R}\_{i}$, если $I(A) \neq I(A')$ для таких $A, A'$.
+Инвариант $I$ уровня $\mathcal{R}\_{a}$ невыразим в $\mathcal{R}\_{b}$, если $I(A) \neq I(A')$ для таких $A, A'$.
 
 #### <span class="accent">— [Теорема VII.1]</span>
 {: .courier #thm-VII-1}
 
 Конструкция Разделов I–VI реализуется как зигзаг из пяти функторов между шестью рамками. Каждый функтор не отражает изоморфизмы (примеры в таблице). Ни один из пяти функторов не запрещён в ZF; ни один не вынуждается внутренней дедукцией предыдущей рамки.
 
-| Смена | Переход | Функтор | Пример склейки | Инвариант, невыразимый в $\mathcal{R}\_{i}$ |
+| Смена | Переход | Функтор | Пример склейки | Инвариант, невыразимый в $\mathcal{R}\_{b}$ |
 |---|---|---|---|---|
-| 1 | $\mathcal{R}\_{1} \to \mathcal{R}\_{2}$ (I → II) | $\mathrm{Sem}: \mathbf{PROP}\_{\Sigma} \to \mathbf{BoolAlg}$ (ковариантный) | $\mathcal{G}\_{1}$ с $\alpha^{(1)}\_{1}: 1 \to 2\otimes 2\otimes 4$ и $\mathcal{G}\_{2}$ с $\alpha^{(2)}\_{1}: 1 \to 2\otimes 4\otimes 4$: в $B\_{6}$ оба дают $x\_{2}x\_{4}$ (по идемпотентности $x^{2} = x$), но мультимножества $\{2,2,4\} \neq \{2,4,4\}$ не эквивалентны никакой симметрией, значит $\mathbf{C}(\mathcal{G}\_{1}) \not\cong \mathbf{C}(\mathcal{G}\_{2})$ в $\mathbf{PROP}\_{\Sigma}$ | Булева структура (аксиома $x\_{i}^{2} = x\_{i}$); свойства объекта: $V(I) = \{\mathbf{0}, \mathbf{1}\}$, $I + \langle x\_{i}\rangle = \mathfrak{m}$ |
-| 2 | $\mathcal{R}\_{2} \to \mathcal{R}\_{3}$ (II → III) | $U\_{2}: \mathbf{Coalg}\_{F}(\mathbf{BoolAlg}) \to \mathbf{BoolAlg}$, $(H, \omega) \mapsto H$ (забывающий) | $(B\_{6}, \alpha)$ с $\alpha$ [\[Определение III.2\]](#def-III-2) (инъективно, [\[Лемма III.1\]](#lem-III-1)) и $(B\_{6}, \alpha\_{\mathrm{triv}})$ с $\alpha\_{\mathrm{triv}}(x\_{i}) = x\_{1} \otimes x\_{1} \otimes x\_{1}$ (не инъективно: $\alpha\_{\mathrm{triv}}(x\_{1} + x\_{2}) = 0$); инъективность $\omega$ — инвариант изоморфизма коалгебр, значит $(B\_{6}, \alpha) \not\cong (B\_{6}, \alpha\_{\mathrm{triv}})$ | Копредел $\mathbb{H}\_{core}$, изоморфизм $\mathbb{H} \cong \mathbb{H}^{\otimes 3}$ |
-| 3 | $\mathcal{R}\_{3} \to \mathcal{R}\_{4}$ (III → IV) | $\mathrm{Spec}: \mathbf{Coalg}\_{F}(\mathbf{BoolAlg}) \to \mathbf{Stone}$, $(H, \omega) \mapsto \mathrm{Spec}(H)$ (забывание $\omega$ + двойственность Стоуна) | $(H, \omega\_{\mathrm{core}})$ и $(H, \omega\_{\mathrm{deg}})$ на $H \cong \mathrm{FreeBool}(\aleph\_{0})$, где $\omega\_{\mathrm{deg}}(a) = \varepsilon(a) \cdot (1 \otimes 1 \otimes 1)$ для $\varepsilon \in \mathrm{Spec}(H)$; $\omega\_{\mathrm{deg}}$ не инъективно ($\ker\varepsilon \neq \{0\}$), значит $(H, \omega\_{\mathrm{core}}) \not\cong (H, \omega\_{\mathrm{deg}})$ | Глобальные оценки, $\partial\mathbb{H}\_{\mathrm{core}}$; единственный атом $e\_{\mathbf{1}}$ в $\mathbb{H}\_{\mathrm{brunn}}$ и соответствующая изолированная точка $\mathbf{1}\_{\infty}$ в $\partial\mathbb{H}\_{\mathrm{brunn}}$ |
-| 4 | $\mathcal{R}\_{4} \to \mathcal{R}\_{5}$ (IV → V) | $U\_{4}: \mathbf{Dyn}(\mathbf{Stone}) \to \mathbf{Stone}$, $(X, \sigma\_{r}) \mapsto X$ (забывающий) | $(2^{\omega}, \mathrm{id})$ и $(2^{\omega}, \sigma\_{r})$: $U\_{4}$ одинаково, но $h\_{top}(\mathrm{id}) = 0 \neq +\infty = h\_{top}(\sigma\_{r})$, значит динамики неизоморфны | Необратимые сюръекции $\sigma\_{r}$, достижимость $\mathbf{1}\_{\infty}$; топологическая энтропия $h\_{top}(\sigma\_{r}) = +\infty$ |
-| 5 | $\mathcal{R}\_{5} \to \mathcal{R}\_{6}$ (V → VI) | $U\_{5}: \mathbf{UMetDyn} \to \mathbf{Dyn}(\mathbf{Stone})$, $(X, \sigma\_{r}, d) \mapsto (X, \sigma\_{r})$ (забывающий) | $(\partial\mathbb{H}\_{core}, \sigma\_{r}, d)$ и $(\partial\mathbb{H}\_{core}, \sigma\_{r}, d\_{norm})$: $U\_{5}$ одинаково, $\dim\_{H} = +\infty$ vs $1$ | $\dim\_{H} = +\infty$ (при $d = 2^{-k}$), $\dim\_{H} = 1$ (при $d\_{norm}$) |
+| 1 | $\mathcal{R}\_{1} \to \mathcal{R}\_{2}$ (I → II) | $\mathrm{Sem}: \mathbf{PROP}\_{\Sigma}^{\mathrm{mark}} \to \mathbf{BoolAlg}$ (ковариантный, $\mathbf{C} \mapsto B\_{6}/I(\mathbf{C})$) | $\mathcal{G}\_{1}$ с $\alpha^{(1)}\_{1}: 1 \to 2\otimes 2\otimes 4$ и $\mathcal{G}\_{2}$ с $\alpha^{(2)}\_{1}: 1 \to 2\otimes 4\otimes 4$: в $B\_{6}$ оба дают $x\_{2}x\_{4}$ (по идемпотентности $x^{2} = x$), но мультимножества $\{2,2,4\} \neq \{2,4,4\}$ не эквивалентны никакой симметрией, значит $\mathbf{C}(\mathcal{G}\_{1}) \not\cong \mathbf{C}(\mathcal{G}\_{2})$ в $\mathbf{PROP}\_{\Sigma}^{\mathrm{mark}}$ | Булева структура (аксиома $x\_{i}^{2} = x\_{i}$); свойства объекта: $V(I) = \{\mathbf{0}, \mathbf{1}\}$, $I + \langle x\_{i}\rangle = \mathfrak{m}\_{\mathbf{0}}$ |
+| 2 | $\mathcal{R}\_{2} \leftarrow \mathcal{R}\_{3}$ (II → III) | $U\_{2}: \mathbf{Coalg}\_{F}(\mathbf{BoolAlg}) \to \mathbf{BoolAlg}$, $(H, \omega) \mapsto H$ (забывающий) | $(B\_{6}, \alpha)$ с $\alpha$ [\[Определение III.2\]](#def-III-2) (инъективно, [\[Лемма III.1\]](#lem-III-1)) и $(B\_{6}, \alpha\_{\mathrm{triv}})$ с $\alpha\_{\mathrm{triv}}(x\_{i}) = x\_{1} \otimes x\_{1} \otimes x\_{1}$ (не инъективно: $\alpha\_{\mathrm{triv}}(x\_{1} + x\_{2}) = 0$); инъективность $\omega$ — инвариант изоморфизма коалгебр, значит $(B\_{6}, \alpha) \not\cong (B\_{6}, \alpha\_{\mathrm{triv}})$ | Копредел $\mathbb{H}\_{core}$, изоморфизм $\mathbb{H} \cong \mathbb{H}^{\otimes 3}$ |
+| 3 | $\mathcal{R}\_{3} \to \mathcal{R}\_{4}$ (III → IV) | $\mathrm{Spec}: \mathbf{Coalg}\_{F}(\mathbf{BoolAlg})^{\mathrm{op}} \to \mathbf{Stone}$, $(H, \omega) \mapsto \mathrm{Spec}(H)$ (контравариантный: забывание $\omega$ + двойственность Стоуна) | $(H, \omega\_{\mathrm{core}})$ и $(H, \omega\_{\mathrm{deg}})$ на $H \cong \mathrm{FreeBool}(\aleph\_{0})$, где $\omega\_{\mathrm{deg}}(a) = \varepsilon(a) \cdot (1 \otimes 1 \otimes 1)$ для $\varepsilon \in \mathrm{Spec}(H)$; $\omega\_{\mathrm{deg}}$ не инъективно ($\ker\varepsilon \neq \{0\}$), значит $(H, \omega\_{\mathrm{core}}) \not\cong (H, \omega\_{\mathrm{deg}})$ | Глобальные оценки, $\partial\mathbb{H}\_{\mathrm{core}}$; единственный атом $e\_{\mathbf{1}}$ в $\mathbb{H}\_{\mathrm{brunn}}$ и соответствующая изолированная точка $\mathbf{1}\_{\infty}$ в $\partial\mathbb{H}\_{\mathrm{brunn}}$ |
+| 4 | $\mathcal{R}\_{4} \leftarrow \mathcal{R}\_{5}$ (IV → V) | $U\_{4}: \mathbf{Dyn}(\mathbf{Stone}) \to \mathbf{Stone}$, $(X, \sigma\_{r}) \mapsto X$ (забывающий) | $(2^{\omega}, \mathrm{id})$ и $(2^{\omega}, \sigma\_{r})$: $U\_{4}$ одинаково, но $h\_{top}(\mathrm{id}) = 0 \neq +\infty = h\_{top}(\sigma\_{r})$, значит динамики неизоморфны | Необратимые сюръекции $\sigma\_{r}$, достижимость $\mathbf{1}\_{\infty}$; топологическая энтропия $h\_{top}(\sigma\_{r}) = +\infty$ |
+| 5 | $\mathcal{R}\_{5} \leftarrow \mathcal{R}\_{6}$ (V → VI) | $U\_{5}: \mathbf{UMetDyn} \to \mathbf{Dyn}(\mathbf{Stone})$, $(X, \sigma\_{r}, d) \mapsto (X, \sigma\_{r})$ (забывающий) | $(\partial\mathbb{H}\_{core}, \sigma\_{r}, d)$ и $(\partial\mathbb{H}\_{core}, \sigma\_{r}, d\_{norm})$: $U\_{5}$ одинаково, $\dim\_{H} = +\infty$ vs $\dim\_{H} \in [1/3, s\_{\ast}] \subset (0, 1)$ | $\dim\_{H} = +\infty$ (при $d = 2^{-k}$), мультифрактальное расслоение $\dim\_{H} \in [1/3, s\_{\ast}] < 1 = \dim\_{B}$ (при $d\_{norm}$) |
 
 ***<span class="accent">Доказательство</span>***.
 
-Для каждой смены — предъявлен функтор и пара неизоморфных объектов $\mathcal{R}\_{i+1}$ с изоморфными образами в $\mathcal{R}\_{i}$.
+Для каждой смены — предъявлен функтор и пара неизоморфных объектов $\mathcal{R}\_{a}$ с изоморфными образами в $\mathcal{R}\_{b}$.
 
-(1) $\mathrm{Sem}$: в $B\_{6}$ выполнено $x^{2} = x$, значит $\mathrm{Sem}(\alpha^{(1)}\_{1})(x\_{1}) = x\_{2} \cdot x\_{2} \cdot x\_{4} = x\_{2}x\_{4} = x\_{2} \cdot x\_{4} \cdot x\_{4} = \mathrm{Sem}(\alpha^{(2)}\_{1})(x\_{1})$; тем самым $\mathrm{Sem}(\mathcal{G}\_{1}) = \mathrm{Sem}(\mathcal{G}\_{2})$. В $\mathbf{C}(\mathcal{G}\_{1})$ генератор $\alpha^{(1)}\_{1}$ имеет кодомен-слово $2 \otimes 2 \otimes 4$; в $\mathbf{C}(\mathcal{G}\_{2})$ — слово $2 \otimes 4 \otimes 4$; симметрии $\sigma$ переставляют множители, но не меняют кратностей; мультимножества $\{2,2,4\} \neq \{2,4,4\}$, значит слова неизоморфны в $\mathbf{PROP}\_{\Sigma}$, значит $\mathbf{C}(\mathcal{G}\_{1}) \not\cong \mathbf{C}(\mathcal{G}\_{2})$.
+(1) $\mathrm{Sem}$: в $B\_{6}$ выполнено $x^{2} = x$, значит $\mathrm{Sem}(\alpha^{(1)}\_{1})(x\_{1}) = x\_{2} \cdot x\_{2} \cdot x\_{4} = x\_{2}x\_{4} = x\_{2} \cdot x\_{4} \cdot x\_{4} = \mathrm{Sem}(\alpha^{(2)}\_{1})(x\_{1})$; тем самым $I(\mathbf{C}(\mathcal{G}\_{1})) = I(\mathbf{C}(\mathcal{G}\_{2}))$ и $\mathrm{Sem}(\mathbf{C}(\mathcal{G}\_{1})) = \mathrm{Sem}(\mathbf{C}(\mathcal{G}\_{2}))$. В $\mathbf{C}(\mathcal{G}\_{1})$ генератор $\alpha^{(1)}\_{1}$ имеет кодомен-слово $2 \otimes 2 \otimes 4$; в $\mathbf{C}(\mathcal{G}\_{2})$ — слово $2 \otimes 4 \otimes 4$; симметрии $\sigma$ переставляют множители, но не меняют кратностей; мультимножества $\{2,2,4\} \neq \{2,4,4\}$ (причём орграфы $\mathcal{G}\_{1}$ и $\mathcal{G}\_{2}$ неизоморфны даже без фиксации разметки цветов), значит $\mathbf{C}(\mathcal{G}\_{1}) \not\cong \mathbf{C}(\mathcal{G}\_{2})$.
 
-(2) $U\_{2}$: $(B\_{6}, \alpha) \not\cong (B\_{6}, \alpha\_{\mathrm{triv}})$, так как $\alpha$ инъективно [\[Лемма III.1\]](#lem-III-1)), а $\alpha\_{\mathrm{triv}}$ — нет; инъективность структурного морфизма сохраняется при изоморфизме коалгебр. При этом $U\_{2}(B\_{6}, \alpha) = B\_{6} = U\_{2}(B\_{6}, \alpha\_{\mathrm{triv}})$.
+(2) $U\_{2}$: $(B\_{6}, \alpha) \not\cong (B\_{6}, \alpha\_{\mathrm{triv}})$, так как $\alpha$ инъективно [\[Лемма III.1\]](#lem-III-1), а $\alpha\_{\mathrm{triv}}$ — нет; инъективность структурного морфизма сохраняется при изоморфизме коалгебр. При этом $U\_{2}(B\_{6}, \alpha) = B\_{6} = U\_{2}(B\_{6}, \alpha\_{\mathrm{triv}})$.
 
-(3) $\mathrm{Spec}$ (действующий на объекты как композиция забывающего функтора $\mathbf{Coalg}\_{F}(\mathbf{BoolAlg}) \to \mathbf{BoolAlg}$ и двойственности Стоуна $(H, \omega) \mapsto \mathrm{Spec}(H)$): для счётной $H \cong \mathrm{FreeBool}(\aleph\_{0})$ все коалгебры дают $\mathrm{Spec}(H) \cong 2^{\omega}$ [\[Замечание IV.1\]](#rem-IV-1); $\omega\_{\mathrm{deg}}(a) = \varepsilon(a) \cdot (1\otimes 1\otimes 1)$ — гомоморфизм булевых алгебр с $\ker\varepsilon \neq \{0\}$, не инъективен; $\omega\_{\mathrm{core}}$ инъективен [\[Теорема III.1\]](#thm-III-1)); значит $(H, \omega\_{\mathrm{core}}) \not\cong (H, \omega\_{\mathrm{deg}})$, но их образы в $\mathbf{Stone}$ гомеоморфны $2^{\omega}$.
+(3) $\mathrm{Spec}$ (действующий на объекты как композиция забывающего функтора $\mathbf{Coalg}\_{F}(\mathbf{BoolAlg}) \to \mathbf{BoolAlg}$ и двойственности Стоуна $(H, \omega) \mapsto \mathrm{Spec}(H)$): для счётной $H \cong \mathrm{FreeBool}(\aleph\_{0})$ все коалгебры дают $\mathrm{Spec}(H) \cong 2^{\omega}$ [\[Замечание IV.1\]](#rem-IV-1); $\omega\_{\mathrm{deg}}(a) = \varepsilon(a) \cdot (1\otimes 1\otimes 1)$ — гомоморфизм булевых алгебр с $\ker\varepsilon \neq \{0\}$, не инъективен; $\omega\_{\mathrm{core}}$ инъективен [\[Теорема III.1\]](#thm-III-1); значит $(H, \omega\_{\mathrm{core}}) \not\cong (H, \omega\_{\mathrm{deg}})$, но их образы в $\mathbf{Stone}$ гомеоморфны $2^{\omega}$.
 
 (4) $U\_{4}$: $\mathrm{id}$ на $2^{\omega}$ имеет $h\_{top} = 0$; сдвиги $\sigma\_{r}$ — $h\_{top} = +\infty$ ([\[Теорема VI.1\]](#thm-VI-1), топологический инвариант, метрика не используется); значит $(2^{\omega}, \mathrm{id}) \not\cong (2^{\omega}, \sigma\_{r})$, но $U\_{4}$ стирает сдвиги, давая один и тот же объект $2^{\omega}$ в $\mathbf{Stone}$.
 
-(5) $U\_{5}$: $(\partial\mathbb{H}\_{core}, \sigma\_{r}, d)$ и $(\partial\mathbb{H}\_{core}, \sigma\_{r}, d\_{norm})$ [\[Теорема VI.2\]](#thm-VI-2) имеют разные $\dim\_{H}$ ($+\infty$ vs $1$), значит неизоморфны в $\mathbf{UMetDyn}$; но $U\_{5}$ стирает $d$, давая один и тот же $(\partial\mathbb{H}\_{core}, \sigma\_{r})$. $\square$
+(5) $U\_{5}$: $(\partial\mathbb{H}\_{core}, \sigma\_{r}, d)$ и $(\partial\mathbb{H}\_{core}, \sigma\_{r}, d\_{norm})$ [\[Теорема VI.2\]](#thm-VI-2) имеют разные $\dim\_{H}$ ($+\infty$ при $d$ против $\dim\_{H} \in [1/3, s\_{\ast}] \subset (0, 1)$ при $d\_{norm}$), значит не билипшицево изоморфны в $\mathbf{UMetDyn}$; но $U\_{5}$ стирает $d$, давая один и тот же $(\partial\mathbb{H}\_{core}, \sigma\_{r})$. $\square$
 
 #### <span class="accent">— [Замечание VII.1]</span>
 {: .courier #rem-VII-1}
 
-$h\_{top}$ — инвариант рамки $\mathcal{R}\_{5}$ (топологическая динамика), не $\mathcal{R}\_{6}$: в $\mathbf{Dyn}(\mathbf{Stone})$ уже $h\_{top}(\sigma\_{r}) = +\infty$ ([\[Теорема VI.1\]](#thm-VI-1) не использует метрику). Метрика $d$ в $\mathcal{R}\_{6}$ добавляет только $\dim\_{H}$ (метрический инвариант), зависящий от выбора $d$: $+\infty$ при $d = 2^{-k}$, $1$ при $d\_{norm}$.
+$h\_{top}$ — инвариант рамки $\mathcal{R}\_{5}$ (топологическая динамика), не $\mathcal{R}\_{6}$: в $\mathbf{Dyn}(\mathbf{Stone})$ уже $h\_{top}(\sigma\_{r}) = +\infty$ ([\[Теорема VI.1\]](#thm-VI-1) не использует метрику). Метрика $d$ в $\mathcal{R}\_{6}$ добавляет только $\dim\_{H}$ (метрический инвариант), зависящий от выбора $d$: $+\infty$ при $d = 2^{-k}$, и значение в строгом фрактальном интервале $[1/3, s\_{\ast}] \subset (0, 1)$ при $d\_{norm}$ (при $\dim\_{B} = 1$) [\[Теорема VI.2\]](#thm-VI-2).
 
 #### <span class="accent">— [Теорема VII.2]</span>
 {: .courier #thm-VII-2}
@@ -1114,11 +1114,11 @@ $$
 #### <span class="accent">— [Следствие VII.1]</span>
 {: .courier #cor-VII-1}
 
-Траектория по зигзагу $\mathcal{R}\_{1} \to \dots \to \mathcal{R}\_{6}$ связывает все внутренние уровни конструкции I–VI, оставляя неразрешённым единственное открытое звено: статус выбора исходной сигнатуры $\mathcal{G} = (\Sigma, \mathcal{F})$ в Разделе I (искусственная артикуляция). Выбор $\mathcal{G}$ лежит в основе $\mathcal{R}\_{1}$ и не обосновывается ни одной из рамок $\mathcal{R}\_{1}$–$\mathcal{R}\_{6}$; в рамках I–VI этот выбор не обосновывается.
+При фиксированной архитектуре зигзага $\mathcal{R}\_{1} \leftrightarrow \dots \leftrightarrow \mathcal{R}\_{6}$ (где каждый последующий объект канонически строится по предыдущему с помощью эндофунктора $F(X) = X^{\otimes 3}$, функтора $\mathrm{Spec}$ и послойной фильтрации $\mathcal{L}\_{k}$) единственным свободным входным параметром, не обосновываемым ни одной из рамок $\mathcal{R}\_{1}$–$\mathcal{R}\_{6}$, остаётся выбор исходной сигнатуры $\mathcal{G} = (\Sigma, \mathcal{F})$ в Разделе I (искусственная артикуляция).
 
 ***<span class="accent">Доказательство</span>***.
 
-Ни одна рамка не покрывает цепь [\[Теорема VII.2\]](#thm-VII-2). Выбор $\mathcal{G} = (\Sigma, \mathcal{F})$ определяет $\mathbf{C}$ и тем самым $\mathcal{R}\_{1}$; его обоснование не входит ни в одну из рамок $\mathcal{R}\_{1}$–$\mathcal{R}\_{6}$. $\square$
+Ни одна рамка не покрывает цепь [\[Теорема VII.2\]](#thm-VII-2). Выбор $\mathcal{G} = (\Sigma, \mathcal{F})$ определяет $\mathbf{C}$ и тем самым начальный объект $\mathcal{R}\_{1}$, а последующие уровни наследуются от него; обоснование самого выбора $\mathcal{G}$ не входит ни в одну из рамок $\mathcal{R}\_{1}$–$\mathcal{R}\_{6}$. $\square$
 
 #### <span class="accent">— [Замечание VII.2]</span>
 {: .courier #rem-VII-2}
@@ -1166,7 +1166,7 @@ $$
 #### <span class="accent">— [Определение VIII.1]</span>
 {: .courier #def-VIII-1}
 
-Класс допустимых презентаций $\mathfrak{P}\_{6}$ — все 6-сортовые тернарные сигнатуры $\mathcal{G} = (\Sigma, \mathcal{F})$ ($\vert\Sigma\vert = 6$, $\mathcal{F} = \{\alpha\_{i}: i \to j\_{i} \otimes k\_{i} \otimes l\_{i}\}\_{i \in \Sigma}$), удовлетворяющие:
+Класс допустимых презентаций $\mathfrak{P}\_{6}$ — все 6-сортовые тернарные сигнатуры $\mathcal{G} = (\Sigma, \mathcal{F})$ ($\vert\Sigma\vert = 6$, $\mathcal{F} = \{\alpha\_{i}: i \to j\_{i} \otimes k\_{i} \otimes l\_{i}\}\_{i \in \Sigma}$), удовлетворяющие условиям:
 
 (а) Отсутствие самоссылок и различие множителей в каждом триплете.
 
@@ -1179,12 +1179,14 @@ $$
 #### <span class="accent">— [Замечание VIII.1]</span>
 {: .courier #rem-VIII-1}
 
-Параметры $(6, 3)$ — число сортов и арность — зафиксированы в определении $\mathfrak{P}\_{6}$ как выбор, а не выведены из более общих принципов. Вопрос о минимальности пары $(6, 3)$ (существуют ли сильно связные конъюнктивные сети с меньшим числом сортов или арности 2, допускающие одновременно свидетелей инъективности и нетривиальную динамическую асимметрию) в настоящем разделе не ставится и не решается. Внутри фиксированного класса $\mathfrak{P}\_{6}$ устанавливается единственность $\mathcal{F}$ с точностью до $\mathrm{Sym}\_{\mathrm{ord}}(\mathcal{F})$ [\[Теорема VIII.2\]](#thm-VIII-2).
+Параметры $(6, 3)$ — число сортов и арность — зафиксированы в определении $\mathfrak{P}\_{6}$ как выбор, а не выведены из более общих принципов. Вопрос о минимальности пары $(6, 3)$ (существуют ли сильно связные конъюнктивные сети с меньшим числом сортов или арности 2, допускающие одновременно свидетелей инъективности и нетривиальную динамическую асимметрию) в настоящем разделе не ставится и не решается.
 
 #### <span class="accent">— [Определение VIII.2]</span>
 {: .courier #def-VIII-2}
 
-Обозначим через $\omega\_{core}^{(k)}: \mathbb{H}\_{core}(\mathcal{G}) \to \mathbb{H}\_{core}(\mathcal{G})^{\otimes 3^{k}}$ $k$-кратную итерацию коумножения, заданную индуктивно: $\omega\_{core}^{(0)} := \mathrm{id}$ и $\omega\_{core}^{(k+1)} := \big(\omega\_{core}(\mathcal{G})\big)^{\otimes 3^{k}} \circ \omega\_{core}^{(k)}$. Конечная подкоалгебра $(C, \omega\_{C}) \hookrightarrow (\mathbb{H}\_{core}(\mathcal{G}), \omega\_{core}(\mathcal{G}))$ называется копредельно-порождающей $\mathbb{H}\_{core}(\mathcal{G})$, если
+Обозначим через $\omega\_{core}^{(k)}: \mathbb{H}\_{core}(\mathcal{G}) \to \mathbb{H}\_{core}(\mathcal{G})^{\otimes 3^{k}}$ $k$-кратную итерацию коумножения, заданную индуктивно: $\omega\_{core}^{(0)} := \mathrm{id}$ и $\omega\_{core}^{(k+1)} := \big(\omega\_{core}(\mathcal{G})\big)^{\otimes 3^{k}} \circ \omega\_{core}^{(k)}$.
+
+Конечная подкоалгебра $(C, \omega\_{C}) \hookrightarrow (\mathbb{H}\_{core}(\mathcal{G}), \omega\_{core}(\mathcal{G}))$ называется копредельно-порождающей $\mathbb{H}\_{core}(\mathcal{G})$, если
 
 $$
 \mathbb{H}_{core}(\mathcal{G}) = \bigcup_{k \geq 0} \left(\omega_{core}^{(k)}\right)^{-1}\left(C^{\otimes 3^{k}}\right)
@@ -1205,7 +1207,7 @@ $$
 
 ***<span class="accent">Доказательство</span>***.
 
-(1) [\[Теорема III.2\]](#thm-III-2), [\[Лемма IV.2\]](#lem-IV-2) + теорема Кантора: все счётные безатомные булевы алгебры изоморфны $\mathrm{FreeBool}(\aleph\_{0})$.
+(1) Все счётные безатомные булевы алгебры изоморфны $\mathrm{FreeBool}(\aleph\_{0})$ [\[Теорема III.2\]](#thm-III-2), [\[Лемма IV.2\]](#lem-IV-2) + теорема Кантора.
 
 (2) Зафиксируем $\varepsilon \in \mathrm{Spec}(H)$ для $H = \mathrm{FreeBool}(\aleph\_{0})$; определим $\omega\_{\mathrm{deg}}: H \to H^{\otimes 3}$ правилом $\omega\_{\mathrm{deg}}(a) = \varepsilon(a) \cdot (1 \otimes 1 \otimes 1)$. Гомоморфизм булевых алгебр: $\omega\_{\mathrm{deg}}(a \wedge b) = \varepsilon(a \wedge b)(1\otimes 1\otimes 1) = \varepsilon(a)\varepsilon(b)(1\otimes 1\otimes 1) = \omega\_{\mathrm{deg}}(a)\omega\_{\mathrm{deg}}(b)$; $\omega\_{\mathrm{deg}}(1) = 1$; $\omega\_{\mathrm{deg}}(a \vee b) = \omega\_{\mathrm{deg}}(a) + \omega\_{\mathrm{deg}}(b) + \omega\_{\mathrm{deg}}(a \wedge b)$. Не инъективен: $\ker\varepsilon \neq \{0\}$ (ядро характера в безатомной алгебре бесконечно), $\omega\_{\mathrm{deg}}(\ker\varepsilon) = 0$. При этом $\omega\_{core}(\mathcal{G})$ инъективен [\[Лемма III.1\]](#lem-III-1); инъективность — инвариант изоморфизма коалгебр. Значит $(H, \omega\_{\mathrm{deg}}) \not\cong (\mathbb{H}\_{core}(\mathcal{G}), \omega\_{core}(\mathcal{G}))$.
 
@@ -1230,7 +1232,7 @@ $$
 
 Подставим тождественный характер $\chi\_{\mathbf{1}}^{\otimes 3^{m}}: \mathcal{L}\_{m} \to \mathbb{F}\_{2}$ (переводящий все образующие слоя $m$ в $1$) во все тензорные сомножители $C\_{0}^{\otimes 3^{K}}$, кроме одного сомножителя, соответствующего слову $u \in \{1, 2, 3\}^{K}$: тогда для каждой образующей $x\_{i, w}$ слоя $m$ ($i \in \Sigma$, $w \in \{1, 2, 3\}^{m}$) проекция переводит $\alpha\_{m, m+K}(x\_{i, w}) \in C\_{0}^{\otimes 3^{K}}$ в координатную переменную $x\_{\theta\_{u}(i), w} \in C\_{0}$, где $\theta\_{u}$ — $K$-кратная композиция табличных отображений $(j, k, l)$ вдоль слова $u$.
 
-В силу сильной связности и примитивности $M^{3} > 0$ [\[Определение VIII.1\]](#def-VIII-1)(б) (при необходимости увеличив $K$ до $\max(K, 3)$) множество $\{\theta\_{u}(i) : i \in \Sigma,\; u \in \{1, 2, 3\}^{K}\}$ совпадает со всем $\Sigma$, откуда все образующие $x\_{s, w}$ слоя $m$ лежат в $C\_{0}$, то есть $C\_{0} = \mathcal{L}\_{m}$ и $C = \iota\_{m}(\mathcal{L}\_{m})$.
+В силу сильной связности и примитивности $M^{3} > 0$ [\[Определение VIII.1\]](#def-VIII-1) (при необходимости увеличив $K$ до $\max(K, 3)$) множество $\{\theta\_{u}(i) : i \in \Sigma,\; u \in \{1, 2, 3\}^{K}\}$ совпадает со всем $\Sigma$, откуда все образующие $x\_{s, w}$ слоя $m$ лежат в $C\_{0}$, то есть $C\_{0} = \mathcal{L}\_{m}$ и $C = \iota\_{m}(\mathcal{L}\_{m})$.
 
 (3) При $m \geq 1$ имеем $\dim\_{\mathbb{F}\_{2}}(C) = 64^{3^{m}} > 64$. Минимум размерности (64) достигается единственно при $m = 0$, то есть для $C = \iota\_{0}(B\_{6})$.
 
@@ -1238,7 +1240,7 @@ $$
 
 Далее:
 
-Шаг 1: $\varphi(\mathbf{0}) = \mathbf{0}$, $\varphi(\mathbf{1}) = \mathbf{1}$. В силу сильной связности $\mathcal{G}$ [\[Определение VIII.1\]](#def-VIII-1)(б) выполнено $V(I) = \{\mathbf{0}, \mathbf{1}\}$ [\[Теорема II.1\]](#thm-II-1), и из $T(\varphi(\mathbf{0}), \varphi(\mathbf{0}), \varphi(\mathbf{0})) = \varphi(\mathbf{0})$ следует $\varphi(\mathbf{0}) \in V(I)$. Если $\varphi(\mathbf{0}) = \mathbf{1}$, то для $v^{2}$ с $\varphi(v^{2}) = \mathbf{0}$ (сюръективность) $\mathbf{1} = \varphi(\mathbf{0}) = \varphi(T(\mathbf{0}, v^{2}, \mathbf{1})) = T(\mathbf{1}, \mathbf{0}, \varphi(\mathbf{1})) = \mathbf{0}$ — противоречие.
+Шаг 1: $\varphi(\mathbf{0}) = \mathbf{0}$, $\varphi(\mathbf{1}) = \mathbf{1}$. В силу сильной связности $\mathcal{G}$ [\[Определение VIII.1\]](#def-VIII-1) выполнено $V(I) = \{\mathbf{0}, \mathbf{1}\}$ [\[Теорема II.1\]](#thm-II-1), и из $T(\varphi(\mathbf{0}), \varphi(\mathbf{0}), \varphi(\mathbf{0})) = \varphi(\mathbf{0})$ следует $\varphi(\mathbf{0}) \in V(I)$. Если $\varphi(\mathbf{0}) = \mathbf{1}$, то для $v^{2}$ с $\varphi(v^{2}) = \mathbf{0}$ (сюръективность) $\mathbf{1} = \varphi(\mathbf{0}) = \varphi(T(\mathbf{0}, v^{2}, \mathbf{1})) = T(\mathbf{1}, \mathbf{0}, \varphi(\mathbf{1})) = \mathbf{0}$ — противоречие.
 
 Шаг 2: $\varphi$ коммутирует с $P\_{1}, P\_{2}, P\_{3}$, где $(P\_{1}u)\_{i} = u\_{j\_{i}}$, $(P\_{2}u)\_{i} = u\_{k\_{i}}$, $(P\_{3}u)\_{i} = u\_{l\_{i}}$. Подстановка констант $\mathbf{1}$ на две из трёх позиций в $\varphi(T(v^{1}, v^{2}, v^{3})) = T(\varphi v^{1}, \varphi v^{2}, \varphi v^{3})$ даёт $\varphi(P\_{r} u) = P\_{r}\varphi(u)$ для $r = 1,2,3$.
 
@@ -1289,23 +1291,29 @@ $$
 
 ***<span class="accent">Доказательство</span>***.
 
-(1) Презентация $\mathcal{F}$ удовлетворяет условиям $\mathfrak{P}\_{6}$ по [\[Определению I.2\]](#def-I-2), [\[Лемме III.1\]](#lem-III-1) и [\[Определению VI.1\]](#def-VI-1), а $\mathcal{F}'$ — по [\[Теореме VIII.2\]](#thm-VIII-2).
+(1) Презентация $\mathcal{F}$ удовлетворяет условиям $\mathfrak{P}\_{6}$ по [\[Определению I.2\]](#def-I-2), [\[Лемме III.1\]](#lem-III-1) и [\[Определению VI.1\]](#def-VI-1).
+
+$\mathcal{F}'$ — по [\[Теореме VIII.2\]](#thm-VIII-2).
 
 (2) Прямое следствие [\[Лемма VIII.1\]](#lem-VIII-1).
 
-(3) Уровень $B\_{3}$.
+(3) Рассмотрим уровни $B\_{3}$ и $B\_{6}/I$.
 
-Идеал $J\_{\mathrm{sym}}$ — коидеал: $\alpha\_{0}(x\_{1} + x\_{4}) = x\_{2}\otimes x\_{3}\otimes x\_{4} + x\_{5}\otimes x\_{6}\otimes x\_{1}$; в $B\_{3}^{\otimes 3}$ (где $x\_{1} = x\_{4} = a$, $x\_{2} = x\_{5} = b$, $x\_{3} = x\_{6} = c$) это $b\otimes c\otimes a + b\otimes c\otimes a = 0$, значит $\alpha\_{0}(x\_{1}+x\_{4}) \in J\_{\mathrm{sym}}^{[3]}$; аналогично $\alpha\_{0}(x\_{2}+x\_{5}) = a\otimes c\otimes b + a\otimes c\otimes b = 0$ и $\alpha\_{0}(x\_{3}+x\_{6}) = a\otimes b\otimes c + a\otimes b\otimes c = 0$.
+Уровень $B\_{3}$.
 
-Индуцированное $\alpha\_{\mathrm{sym}}: B\_{3} \to B\_{3}^{\otimes 3}$: $\alpha\_{\mathrm{sym}}(a) = b\otimes c\otimes a$, $\alpha\_{\mathrm{sym}}(b) = a\otimes c\otimes b$, $\alpha\_{\mathrm{sym}}(c) = a\otimes b\otimes c$.
+— Идеал $J\_{\mathrm{sym}}$ — коидеал: $\alpha\_{0}(x\_{1} + x\_{4}) = x\_{2}\otimes x\_{3}\otimes x\_{4} + x\_{5}\otimes x\_{6}\otimes x\_{1}$; в $B\_{3}^{\otimes 3}$ (где $x\_{1} = x\_{4} = a$, $x\_{2} = x\_{5} = b$, $x\_{3} = x\_{6} = c$) это $b\otimes c\otimes a + b\otimes c\otimes a = 0$, значит $\alpha\_{0}(x\_{1}+x\_{4}) \in J\_{\mathrm{sym}}^{[3]}$; аналогично $\alpha\_{0}(x\_{2}+x\_{5}) = a\otimes c\otimes b + a\otimes c\otimes b = 0$ и $\alpha\_{0}(x\_{3}+x\_{6}) = a\otimes b\otimes c + a\otimes b\otimes c = 0$.
 
-Автоморфизмы: $(a\,b)^{\otimes 3}(a\otimes b\otimes c) = b\otimes a\otimes c \neq \alpha\_{\mathrm{sym}}(c) = a\otimes b\otimes c$; $(a\,c)$, $(b\,c)$ аналогично; 3-циклы $(a\,b\,c)$ дают $(a\,b\,c)^{\otimes 3}(b\otimes c\otimes a) = c\otimes a\otimes b \neq \alpha\_{\mathrm{sym}}(b) = a\otimes c\otimes b$; аналогично $(a\,c\,b)$. Единственный — $\{\mathrm{id}\}$.
+— Индуцированное $\alpha\_{\mathrm{sym}}: B\_{3} \to B\_{3}^{\otimes 3}$: $\alpha\_{\mathrm{sym}}(a) = b\otimes c\otimes a$, $\alpha\_{\mathrm{sym}}(b) = a\otimes c\otimes b$, $\alpha\_{\mathrm{sym}}(c) = a\otimes b\otimes c$.
 
-(4) Уровень $B\_{6}/I$.
+— Автоморфизмы: $(a\,b)^{\otimes 3}(a\otimes b\otimes c) = b\otimes a\otimes c \neq \alpha\_{\mathrm{sym}}(c) = a\otimes b\otimes c$; $(a\,c)$, $(b\,c)$ аналогично; 3-циклы $(a\,b\,c)$ дают $(a\,b\,c)^{\otimes 3}(b\otimes c\otimes a) = c\otimes a\otimes b \neq \alpha\_{\mathrm{sym}}(b) = a\otimes c\otimes b$; аналогично $(a\,c\,b)$. Единственный — $\{\mathrm{id}\}$.
 
-Атомы $B\_{6}/I$ обозначим $e\_{\mathbf{0}}, e\_{\mathbf{1}}$ (индикаторы точек $\mathbf{0}, \mathbf{1}$). $\bar\alpha\_{0}(e\_{\mathbf{1}}) = e\_{\mathbf{1}} \otimes e\_{\mathbf{1}} \otimes e\_{\mathbf{1}}$ (моном), $\bar\alpha\_{0}(e\_{\mathbf{0}}) = 1 - e\_{\mathbf{1}} \otimes e\_{\mathbf{1}} \otimes e\_{\mathbf{1}}$ (сумма 7 атомов).
+Уровень $B\_{6}/I$.
 
-Инверсия $\tau: e\_{\mathbf{0}} \leftrightarrow e\_{\mathbf{1}}$ на $B\_{6}/I$: $\bar\alpha\_{0}(\tau(e\_{\mathbf{1}})) = \bar\alpha\_{0}(e\_{\mathbf{0}}) = 1 - e\_{\mathbf{1}} \otimes e\_{\mathbf{1}} \otimes e\_{\mathbf{1}}$, тогда как $\tau^{\otimes 3}(\bar\alpha\_{0}(e\_{\mathbf{1}})) = \tau^{\otimes 3}(e\_{\mathbf{1}} \otimes e\_{\mathbf{1}} \otimes e\_{\mathbf{1}}) = e\_{\mathbf{0}} \otimes e\_{\mathbf{0}} \otimes e\_{\mathbf{0}}$. В $(B\_{6}/I)^{\otimes 3}$: первое — сумма 7 атомов, второе — один атом $e\_{(\mathbf{0},\mathbf{0},\mathbf{0})}$; различны. Значит $\mathrm{Aut}(B\_{6}/I, \bar\alpha\_{0}) = \{\mathrm{id}\}$.
+— Атомы $B\_{6}/I$ обозначим $e\_{\mathbf{0}}, e\_{\mathbf{1}}$ (индикаторы точек $\mathbf{0}, \mathbf{1}$). $\bar\alpha\_{0}(e\_{\mathbf{1}}) = e\_{\mathbf{1}} \otimes e\_{\mathbf{1}} \otimes e\_{\mathbf{1}}$ (моном), $\bar\alpha\_{0}(e\_{\mathbf{0}}) = 1 - e\_{\mathbf{1}} \otimes e\_{\mathbf{1}} \otimes e\_{\mathbf{1}}$ (сумма 7 атомов).
+
+— Инверсия $\tau: e\_{\mathbf{0}} \leftrightarrow e\_{\mathbf{1}}$ на $B\_{6}/I$: $\bar\alpha\_{0}(\tau(e\_{\mathbf{1}})) = \bar\alpha\_{0}(e\_{\mathbf{0}}) = 1 - e\_{\mathbf{1}} \otimes e\_{\mathbf{1}} \otimes e\_{\mathbf{1}}$, тогда как $\tau^{\otimes 3}(\bar\alpha\_{0}(e\_{\mathbf{1}})) = \tau^{\otimes 3}(e\_{\mathbf{1}} \otimes e\_{\mathbf{1}} \otimes e\_{\mathbf{1}}) = e\_{\mathbf{0}} \otimes e\_{\mathbf{0}} \otimes e\_{\mathbf{0}}$. В $(B\_{6}/I)^{\otimes 3}$: первое — сумма 7 атомов, второе — один атом $e\_{(\mathbf{0},\mathbf{0},\mathbf{0})}$; различны.
+
+Значит $\mathrm{Aut}(B\_{6}/I, \bar\alpha\_{0}) = \{\mathrm{id}\}$.
 
 (5) В обоих случаях фактор-морфизмы не обратимы, информация о $\mathcal{F}$ стирается. В категории $\mathbf{BoolAlg}$ единственными собственными нетривиальными факторами $B\_{6}/I \cong \mathbb{F}\_{2}\times\mathbb{F}\_{2}$ являются координатные проекции $\pi\_{\mathbf{0}}(u, v) = u$ (идеал $\langle e\_{\mathbf{1}}\rangle$, оставляющий только полюс $V = \{\mathbf{0}\}$) и $\pi\_{\mathbf{1}}(u, v) = v$ (идеал $\langle e\_{\mathbf{0}}\rangle$, оставляющий только полюс $V = \{\mathbf{1}\}$), каждая из которых уничтожает биполярность многообразия $V(I)$; склейка же обоих полюсов ($e\_{\mathbf{0}} + e\_{\mathbf{1}} = 0$ при $e\_{\mathbf{0}} + e\_{\mathbf{1}} = 1$) влечёт $1 = 0$, превращая алгебру в вырожденное нулевое кольцо $\{0\}$. $\square$
 
