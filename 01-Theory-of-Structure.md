@@ -750,15 +750,15 @@ $\{\mathbf{1}\_{\infty}\}$ инвариантно вперёд, но не наз
 #### <span class="accent">— [Лемма V.5]</span>
 {: .courier #lem-V-5}
 
-$K\_{coll}$ не имеет изолированных точек.
+$K\_{\mathrm{coll}}$ не имеет изолированных точек.
 
 ***<span class="accent">Доказательство</span>***.
 
-(1) Пусть $\pi \in K\_{coll}$ изолирована в $K\_{coll}$. Тогда существует $V \subseteq \partial\mathbb{H}\_{brunn}$ открытое с $V \cap K\_{coll} = \{\pi\}$, значит $V \subseteq \{\pi, \mathbf{1}\_{\infty}\}$ (поскольку $\partial\mathbb{H}\_{brunn} = K\_{coll} \sqcup \{\mathbf{1}\_{\infty}\}$).
+(1) Пусть $\pi \in K\_{\mathrm{coll}}$ изолирована в $K\_{\mathrm{coll}}$. Тогда существует $V \subseteq \partial\mathbb{H}\_{\mathrm{brunn}}$ открытое с $V \cap K\_{\mathrm{coll}} = \{\pi\}$, значит $V \subseteq \{\pi, \mathbf{1}\_{\infty}\}$ (поскольку $\partial\mathbb{H}\_{\mathrm{brunn}} = K\_{\mathrm{coll}} \sqcup \{\mathbf{1}\_{\infty}\}$).
 
-Если $V = \{\pi\}$, то $\pi$ изолирована в $\partial\mathbb{H}\_{brunn}$ — противоречие: [\[Следствие IV.2\]](#cor-IV-2).
+Если $V = \{\pi\}$, то $\pi$ изолирована в $\partial\mathbb{H}\_{\mathrm{brunn}}$ — противоречие: [\[Следствие IV.2\]](#cor-IV-2).
 
-(2) Если $V = \{\pi, \mathbf{1}\_{\infty}\}$, то $\{\mathbf{1}\_{\infty}\}$ открыто [\[Следствие IV.2\]](#cor-IV-2)), следовательно $\{\pi\} = V \setminus \{\mathbf{1}\_{\infty}\}$ открыто как разность открытых, значит $\pi$ изолирована в $\partial\mathbb{H}\_{brunn}$ — противоречие: [\[Следствие IV.2\]](#cor-IV-2). $\square$
+(2) Если $V = \{\pi, \mathbf{1}\_{\infty}\}$, то $\{\mathbf{1}\_{\infty}\}$ открыто [\[Следствие IV.2\]](#cor-IV-2), следовательно $\{\pi\} = V \setminus \{\mathbf{1}\_{\infty}\}$ открыто, поскольку $\{\mathbf{1}\_{\infty}\}$ замкнуто (clopen), значит $\pi$ изолирована в $\partial\mathbb{H}\_{\mathrm{brunn}}$ — противоречие: [\[Следствие IV.2\]](#cor-IV-2). $\square$
 
 #### <span class="accent">— [Теорема V.1]</span>
 {: .courier #thm-V-1}
