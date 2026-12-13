@@ -1006,120 +1006,92 @@ $$
 
 Шесть рамок:
 
-(а) $\mathcal{R}\_{1} = \mathbf{PROP}\_{\Sigma}^{\mathrm{mark}}$: свободные строгие $\Sigma$-цветные симметричные моноидальные PROP, оснащённые выделенным набором порождающих $1$-ячеек $\{\alpha\_{i}: i \to w\_{i}\}\_{i \in \Sigma}$ ($w\_{i} \in \Sigma^{\ast}$), с цветосохраняющими морфизмами PROP ([Раздел I](#prt-I)).
+(а) $\mathcal{R}\_{1} = \mathbf{PROP}\_{\Sigma}^{\mathrm{mark}}$: свободные строгие $\Sigma$-цветные симметричные моноидальные PROP, оснащённые выделенным набором порождающих $1$-ячеек $\{\alpha\_{i}: i \to w\_{i}\}\_{i \in \Sigma}$ ($w\_{i} \in \Sigma^{\ast}$), с морфизмами PROP, сохраняющими цвета $\Sigma$ и выделенную маркировку генераторов ($\alpha\_{i} \mapsto \alpha\_{i}^{\prime}$) [\[Раздел I\]](#prt-I).
 
-(б) $\mathcal{R}\_{2} = \mathbf{BoolAlg}$: коммутативные идемпотентные $\mathbb{F}\_{2}$-алгебры с единицей ([Раздел II](#prt-II)).
+(б) $\mathcal{R}\_{2} = \mathbf{BoolAlg}$: коммутативные идемпотентные $\mathbb{F}\_{2}$-алгебры с единицей [\[Раздел II\]](#prt-II).
 
-(в) $\mathcal{R}\_{3} = \mathbf{Coalg}\_{F}(\mathbf{BoolAlg})$: $F$-коалгебры в $\mathbf{BoolAlg}$ ([Раздел III](#prt-III)).
+(в) $\mathcal{R}\_{3} = \mathbf{Coalg}\_{F}(\mathbf{BoolAlg})$: $F$-коалгебры в $\mathbf{BoolAlg}$ [\[Раздел III\]](#prt-III).
 
-(г) $\mathcal{R}\_{4} = \mathbf{Stone}$: компактные хаусдорфовы нульмерные пространства ([Раздел IV](#prt-IV)).
+(г) $\mathcal{R}\_{4} = \mathbf{Stone}$: компактные хаусдорфовы нульмерные пространства [\[Раздел IV\]](#prt-IV).
 
-(д) $\mathcal{R}\_{5} = \mathbf{Dyn}(\mathbf{Stone})$: пары $(X, (\sigma\_{1}, \sigma\_{2}, \sigma\_{3}))$ с непрерывными $\sigma\_{r}: X \to X$ ([Раздел V](#prt-V)).
+(д) $\mathcal{R}\_{5} = \mathbf{Dyn}(\mathbf{Stone})$: пары $(X, (\sigma\_{1}, \sigma\_{2}, \sigma\_{3}))$ с непрерывными $\sigma\_{r}: X \to X$ [\[Раздел V\]](#prt-V).
 
-(е) $\mathcal{R}\_{6} = \mathbf{UMetDyn}$: тройки $(X, (\sigma\_{1}, \sigma\_{2}, \sigma\_{3}), d)$ с ультраметрикой $d$, согласованной с топологией, и билипшицевыми (в частности, изометрическими) отображениями, коммутирующими со сдвигами $\sigma\_{r}$, в качестве морфизмов ([Раздел VI](#prt-VI)).
+(е) $\mathcal{R}\_{6} = \mathbf{UMetDyn}$: тройки $(X, (\sigma\_{1}, \sigma\_{2}, \sigma\_{3}), d)$ с ультраметрикой $d$, согласованной с топологией, и билипшицевыми (в частности, изометрическими) отображениями, коммутирующими со сдвигами $\sigma\_{r}$, в качестве морфизмов [\[Раздел VI\]](#prt-VI).
 
 #### <span class="accent">— [Определение VII.2]</span>
 {: .courier #def-VII-2}
 
-Смена рамки между $\mathcal{R}\_{i}$ и $\mathcal{R}\_{i+1}$ — функтор $F: \mathcal{R}\_{a} \to \mathcal{R}\_{b}$ ($\{a, b\} = \{i, i+1\}$, направление указано в таблице [\[Теорема VII.1\]](#thm-VII-1)), который не отражает изоморфизмы: существуют объекты $A, A' \in \mathcal{R}\_{a}$ с $A \not\cong A'$, но $F(A) \cong F(A')$ в $\mathcal{R}\_{b}$.
+Смена рамки между $\mathcal{R}\_{i}$ и $\mathcal{R}\_{i+1}$ — функтор $F: \mathcal{R}\_{a} \to \mathcal{R}\_{b}$ ($\{a, b\} = \{i, i+1\}$, направление указано в таблице [\[Теорема VII.1\]](#thm-VII-1)), который не отражает изоморфизмы: существуют объекты $A, A^{\prime} \in \mathcal{R}\_{a}$ с $A \not\cong A^{\prime}$, но $F(A) \cong F(A^{\prime})$ в $\mathcal{R}\_{b}$.
 
-Инвариант $I$ уровня $\mathcal{R}\_{a}$ невыразим в $\mathcal{R}\_{b}$, если $I(A) \neq I(A')$ для таких $A, A'$.
+Инвариант изоморфизма $I$ на $\mathcal{R}\_{a}$ не восстанавливается после применения $F$, если не существует инварианта $J$ на $\mathcal{R}\_{b}$ такого, что $I = J \circ F$; это доказывается предъявлением пары $A, A^{\prime} \in \mathcal{R}\_{a}$ с $F(A) \cong F(A^{\prime})$ и $I(A) \neq I(A^{\prime})$.
 
 #### <span class="accent">— [Теорема VII.1]</span>
 {: .courier #thm-VII-1}
 
-Конструкция Разделов I–VI реализуется как зигзаг из пяти функторов между шестью рамками. Каждый функтор не отражает изоморфизмы (примеры в таблице). Ни один из пяти функторов не запрещён в ZF; ни один не вынуждается внутренней дедукцией предыдущей рамки.
+Конструкция Разделов I–VI реализуется как двухветвевой зигзаг из пяти функторов между шестью рамками (связывающий ветвь индивидуального ядра $B\_{6} \leftarrow (B\_{6}, \alpha) \leadsto \mathbb{H}\_{\mathrm{core}} \to \partial\mathbb{H}\_{\mathrm{core}}$ и факторную брунновскую ветвь $B\_{6}/I \leftarrow (B\_{6}/I, \bar\alpha) \leadsto \mathbb{H}\_{\mathrm{brunn}} \to \partial\mathbb{H}\_{\mathrm{brunn}}$ через факторизацию $q\_{0}: B\_{6} \twoheadrightarrow B\_{6}/I$, рекурсивную проекцию $\pi\_{\infty}: \mathbb{H}\_{\mathrm{core}} \twoheadrightarrow \mathbb{H}\_{\mathrm{brunn}}$ и двойственное $\sigma\_{r}$-эквивариантное вложение $\pi\_{\infty}^{\ast}: \partial\mathbb{H}\_{\mathrm{brunn}} \hookrightarrow \partial\mathbb{H}\_{\mathrm{core}}$). Каждый функтор не отражает изоморфизмы (примеры в таблице). Ни один из пяти функторов не запрещён в ZF; ни один не вынуждается внутренней дедукцией предыдущей рамки.
 
-| Смена | Переход | Функтор | Пример склейки | Инвариант, невыразимый в $\mathcal{R}\_{b}$ |
+| Смена | Переход | Функтор | Пример склейки | Инвариант, не восстанавливаемый в $\mathcal{R}\_{b}$ |
 |---|---|---|---|---|
-| 1 | $\mathcal{R}\_{1} \to \mathcal{R}\_{2}$ (I → II) | $\mathrm{Sem}: \mathbf{PROP}\_{\Sigma}^{\mathrm{mark}} \to \mathbf{BoolAlg}$ (ковариантный, $\mathbf{C} \mapsto B\_{6}/I(\mathbf{C})$) | $\mathcal{G}\_{1}$ с $\alpha^{(1)}\_{1}: 1 \to 2\otimes 2\otimes 4$ и $\mathcal{G}\_{2}$ с $\alpha^{(2)}\_{1}: 1 \to 2\otimes 4\otimes 4$: в $B\_{6}$ оба дают $x\_{2}x\_{4}$ (по идемпотентности $x^{2} = x$), но мультимножества $\{2,2,4\} \neq \{2,4,4\}$ не эквивалентны никакой симметрией, значит $\mathbf{C}(\mathcal{G}\_{1}) \not\cong \mathbf{C}(\mathcal{G}\_{2})$ в $\mathbf{PROP}\_{\Sigma}^{\mathrm{mark}}$ | Булева структура (аксиома $x\_{i}^{2} = x\_{i}$); свойства объекта: $V(I) = \{\mathbf{0}, \mathbf{1}\}$, $I + \langle x\_{i}\rangle = \mathfrak{m}\_{\mathbf{0}}$ |
-| 2 | $\mathcal{R}\_{2} \leftarrow \mathcal{R}\_{3}$ (II → III) | $U\_{2}: \mathbf{Coalg}\_{F}(\mathbf{BoolAlg}) \to \mathbf{BoolAlg}$, $(H, \omega) \mapsto H$ (забывающий) | $(B\_{6}, \alpha)$ с $\alpha$ [\[Определение III.2\]](#def-III-2) (инъективно, [\[Лемма III.1\]](#lem-III-1)) и $(B\_{6}, \alpha\_{\mathrm{triv}})$ с $\alpha\_{\mathrm{triv}}(x\_{i}) = x\_{1} \otimes x\_{1} \otimes x\_{1}$ (не инъективно: $\alpha\_{\mathrm{triv}}(x\_{1} + x\_{2}) = 0$); инъективность $\omega$ — инвариант изоморфизма коалгебр, значит $(B\_{6}, \alpha) \not\cong (B\_{6}, \alpha\_{\mathrm{triv}})$ | Копредел $\mathbb{H}\_{core}$, изоморфизм $\mathbb{H} \cong \mathbb{H}^{\otimes 3}$ |
+| 1 | $\mathcal{R}\_{1} \to \mathcal{R}\_{2}$ (I → II) | $\mathrm{Sem}: \mathbf{PROP}\_{\Sigma}^{\mathrm{mark}} \to \mathbf{BoolAlg}$ (ковариантный, $\mathbf{C} \mapsto B\_{6}/I(\mathbf{C})$) | $\mathcal{G}\_{1}$ с $\alpha\_{1}^{(1)}: 1 \to 2\otimes 2\otimes 4$ и $\mathcal{G}\_{2}$ с $\alpha\_{1}^{(2)}: 1 \to 2\otimes 4\otimes 4$: в $B\_{6}$ оба дают $x\_{2}x\_{4}$ (по идемпотентности $x^{2} = x$), но мультимножества $\{2,2,4\} \neq \{2,4,4\}$ не эквивалентны никакой симметрией, значит $\mathbf{C}(\mathcal{G}\_{1}) \not\cong \mathbf{C}(\mathcal{G}\_{2})$ в $\mathbf{PROP}\_{\Sigma}^{\mathrm{mark}}$ | Булева структура (аксиома $x\_{i}^{2} = x\_{i}$); свойства объекта: $V(I) = \{\mathbf{0}, \mathbf{1}\}$, $I + \langle x\_{i}\rangle = \mathfrak{m}\_{\mathbf{0}}$ |
+| 2 | $\mathcal{R}\_{2} \leftarrow \mathcal{R}\_{3}$ (II → III) | $U\_{2}: \mathbf{Coalg}\_{F}(\mathbf{BoolAlg}) \to \mathbf{BoolAlg}$, $(H, \omega) \mapsto H$ (забывающий) | $(B\_{6}, \alpha)$ с $\alpha$ [\[Определение III.2\]](#def-III-2) (инъективно, [\[Лемма III.1\]](#lem-III-1)) и $(B\_{6}, \alpha\_{\mathrm{triv}})$ с $\alpha\_{\mathrm{triv}}(x\_{i}) = x\_{1} \otimes x\_{1} \otimes x\_{1}$ (не инъективно: $\alpha\_{\mathrm{triv}}(x\_{1} + x\_{2}) = 0$); инъективность $\omega$ — инвариант изоморфизма коалгебр, значит $(B\_{6}, \alpha) \not\cong (B\_{6}, \alpha\_{\mathrm{triv}})$ | Копредел $\mathbb{H}\_{\mathrm{core}}$, изоморфизм $\mathbb{H} \cong \mathbb{H}^{\otimes 3}$ |
 | 3 | $\mathcal{R}\_{3} \to \mathcal{R}\_{4}$ (III → IV) | $\mathrm{Spec}: \mathbf{Coalg}\_{F}(\mathbf{BoolAlg})^{\mathrm{op}} \to \mathbf{Stone}$, $(H, \omega) \mapsto \mathrm{Spec}(H)$ (контравариантный: забывание $\omega$ + двойственность Стоуна) | $(H, \omega\_{\mathrm{core}})$ и $(H, \omega\_{\mathrm{deg}})$ на $H \cong \mathrm{FreeBool}(\aleph\_{0})$, где $\omega\_{\mathrm{deg}}(a) = \varepsilon(a) \cdot (1 \otimes 1 \otimes 1)$ для $\varepsilon \in \mathrm{Spec}(H)$; $\omega\_{\mathrm{deg}}$ не инъективно ($\ker\varepsilon \neq \{0\}$), значит $(H, \omega\_{\mathrm{core}}) \not\cong (H, \omega\_{\mathrm{deg}})$ | Глобальные оценки, $\partial\mathbb{H}\_{\mathrm{core}}$; единственный атом $e\_{\mathbf{1}}$ в $\mathbb{H}\_{\mathrm{brunn}}$ и соответствующая изолированная точка $\mathbf{1}\_{\infty}$ в $\partial\mathbb{H}\_{\mathrm{brunn}}$ |
-| 4 | $\mathcal{R}\_{4} \leftarrow \mathcal{R}\_{5}$ (IV → V) | $U\_{4}: \mathbf{Dyn}(\mathbf{Stone}) \to \mathbf{Stone}$, $(X, \sigma\_{r}) \mapsto X$ (забывающий) | $(2^{\omega}, \mathrm{id})$ и $(2^{\omega}, \sigma\_{r})$: $U\_{4}$ одинаково, но $h\_{top}(\mathrm{id}) = 0 \neq +\infty = h\_{top}(\sigma\_{r})$, значит динамики неизоморфны | Необратимые сюръекции $\sigma\_{r}$, достижимость $\mathbf{1}\_{\infty}$; топологическая энтропия $h\_{top}(\sigma\_{r}) = +\infty$ |
-| 5 | $\mathcal{R}\_{5} \leftarrow \mathcal{R}\_{6}$ (V → VI) | $U\_{5}: \mathbf{UMetDyn} \to \mathbf{Dyn}(\mathbf{Stone})$, $(X, \sigma\_{r}, d) \mapsto (X, \sigma\_{r})$ (забывающий) | $(\partial\mathbb{H}\_{core}, \sigma\_{r}, d)$ и $(\partial\mathbb{H}\_{core}, \sigma\_{r}, d\_{norm})$: $U\_{5}$ одинаково, $\dim\_{H} = +\infty$ vs $\dim\_{H} \in [1/3, s\_{\ast}] \subset (0, 1)$ | $\dim\_{H} = +\infty$ (при $d = 2^{-k}$), мультифрактальное расслоение $\dim\_{H} \in [1/3, s\_{\ast}] < 1 = \dim\_{B}$ (при $d\_{norm}$) |
+| 4 | $\mathcal{R}\_{4} \leftarrow \mathcal{R}\_{5}$ (IV → V) | $U\_{4}: \mathbf{Dyn}(\mathbf{Stone}) \to \mathbf{Stone}$, $(X, (\sigma\_{1}, \sigma\_{2}, \sigma\_{3})) \mapsto X$ (забывающий) | $(2^{\omega}, (\mathrm{id}, \mathrm{id}, \mathrm{id}))$ и $(2^{\omega}, (\sigma\_{1}, \sigma\_{2}, \sigma\_{3}))$: $U\_{4}$ одинаково, но $h\_{\mathrm{top}}(\mathrm{id}) = 0 \neq +\infty = h\_{\mathrm{top}}(\sigma\_{r})$, значит динамики неизоморфны | Необратимые сюръекции $\sigma\_{r}$, достижимость $\mathbf{1}\_{\infty}$; топологическая энтропия $h\_{\mathrm{top}}(\sigma\_{r}) = +\infty$ |
+| 5 | $\mathcal{R}\_{5} \leftarrow \mathcal{R}\_{6}$ (V → VI) | $U\_{5}: \mathbf{UMetDyn} \to \mathbf{Dyn}(\mathbf{Stone})$, $(X, (\sigma\_{1}, \sigma\_{2}, \sigma\_{3}), d) \mapsto (X, (\sigma\_{1}, \sigma\_{2}, \sigma\_{3}))$ (забывающий) | $(\partial\mathbb{H}\_{\mathrm{core}}, (\sigma\_{r}), d)$ и $(\partial\mathbb{H}\_{\mathrm{core}}, (\sigma\_{r}), d\_{\mathrm{norm}})$: $U\_{5}$ одинаково, $\dim\_{H} = +\infty$ vs $\dim\_{H} \in [1/9, s\_{\ast}/3] \subset (0, 1/3)$ | $\dim\_{H} = +\infty$ (при $d = 2^{-k}$), мультифрактальное расслоение $\dim\_{H} \in [1/9, s\_{\ast}/3] < \underline{\dim}\_{B} = 1/3 < 1 = \overline{\dim}\_{B}$ (при $d\_{\mathrm{norm}}$) |
 
 ***<span class="accent">Доказательство</span>***.
 
 Для каждой смены — предъявлен функтор и пара неизоморфных объектов $\mathcal{R}\_{a}$ с изоморфными образами в $\mathcal{R}\_{b}$.
 
-(1) $\mathrm{Sem}$: в $B\_{6}$ выполнено $x^{2} = x$, значит $\mathrm{Sem}(\alpha^{(1)}\_{1})(x\_{1}) = x\_{2} \cdot x\_{2} \cdot x\_{4} = x\_{2}x\_{4} = x\_{2} \cdot x\_{4} \cdot x\_{4} = \mathrm{Sem}(\alpha^{(2)}\_{1})(x\_{1})$; тем самым $I(\mathbf{C}(\mathcal{G}\_{1})) = I(\mathbf{C}(\mathcal{G}\_{2}))$ и $\mathrm{Sem}(\mathbf{C}(\mathcal{G}\_{1})) = \mathrm{Sem}(\mathbf{C}(\mathcal{G}\_{2}))$. В $\mathbf{C}(\mathcal{G}\_{1})$ генератор $\alpha^{(1)}\_{1}$ имеет кодомен-слово $2 \otimes 2 \otimes 4$; в $\mathbf{C}(\mathcal{G}\_{2})$ — слово $2 \otimes 4 \otimes 4$; симметрии $\sigma$ переставляют множители, но не меняют кратностей; мультимножества $\{2,2,4\} \neq \{2,4,4\}$ (причём орграфы $\mathcal{G}\_{1}$ и $\mathcal{G}\_{2}$ неизоморфны даже без фиксации разметки цветов), значит $\mathbf{C}(\mathcal{G}\_{1}) \not\cong \mathbf{C}(\mathcal{G}\_{2})$.
+(1) $\mathrm{Sem}$: для морфизмов маркированных PROP $f: \mathbf{C} \to \mathbf{D}$, сохраняющих цвета и выделенные генераторы, профили $w\_{i}$ совпадают и $I(\mathbf{C}) = I(\mathbf{D})$, так что $\mathrm{Sem}(f) = \mathrm{id}\_{B\_{6}/I(\mathbf{C})}$ корректно определён. В $B\_{6}$ выполнено $x^{2} = x$, значит $\mathrm{Sem}(\alpha\_{1}^{(1)})(x\_{1}) = x\_{2} \cdot x\_{2} \cdot x\_{4} = x\_{2}x\_{4} = x\_{2} \cdot x\_{4} \cdot x\_{4} = \mathrm{Sem}(\alpha\_{1}^{(2)})(x\_{1})$; тем самым $I(\mathbf{C}(\mathcal{G}\_{1})) = I(\mathbf{C}(\mathcal{G}\_{2}))$ и $\mathrm{Sem}(\mathbf{C}(\mathcal{G}\_{1})) = \mathrm{Sem}(\mathbf{C}(\mathcal{G}\_{2}))$. В $\mathbf{C}(\mathcal{G}\_{1})$ генератор $\alpha\_{1}^{(1)}$ имеет кодомен-слово $2 \otimes 2 \otimes 4$; в $\mathbf{C}(\mathcal{G}\_{2})$ — слово $2 \otimes 4 \otimes 4$; симметрии $\sigma$ переставляют множители, но не меняют кратностей; мультимножества $\{2,2,4\} \neq \{2,4,4\}$, значит $\mathbf{C}(\mathcal{G}\_{1}) \not\cong \mathbf{C}(\mathcal{G}\_{2})$.
 
 (2) $U\_{2}$: $(B\_{6}, \alpha) \not\cong (B\_{6}, \alpha\_{\mathrm{triv}})$, так как $\alpha$ инъективно [\[Лемма III.1\]](#lem-III-1), а $\alpha\_{\mathrm{triv}}$ — нет; инъективность структурного морфизма сохраняется при изоморфизме коалгебр. При этом $U\_{2}(B\_{6}, \alpha) = B\_{6} = U\_{2}(B\_{6}, \alpha\_{\mathrm{triv}})$.
 
 (3) $\mathrm{Spec}$ (действующий на объекты как композиция забывающего функтора $\mathbf{Coalg}\_{F}(\mathbf{BoolAlg}) \to \mathbf{BoolAlg}$ и двойственности Стоуна $(H, \omega) \mapsto \mathrm{Spec}(H)$): для счётной $H \cong \mathrm{FreeBool}(\aleph\_{0})$ все коалгебры дают $\mathrm{Spec}(H) \cong 2^{\omega}$ [\[Замечание IV.1\]](#rem-IV-1); $\omega\_{\mathrm{deg}}(a) = \varepsilon(a) \cdot (1\otimes 1\otimes 1)$ — гомоморфизм булевых алгебр с $\ker\varepsilon \neq \{0\}$, не инъективен; $\omega\_{\mathrm{core}}$ инъективен [\[Теорема III.1\]](#thm-III-1); значит $(H, \omega\_{\mathrm{core}}) \not\cong (H, \omega\_{\mathrm{deg}})$, но их образы в $\mathbf{Stone}$ гомеоморфны $2^{\omega}$.
 
-(4) $U\_{4}$: $\mathrm{id}$ на $2^{\omega}$ имеет $h\_{top} = 0$; сдвиги $\sigma\_{r}$ — $h\_{top} = +\infty$ ([\[Теорема VI.1\]](#thm-VI-1), топологический инвариант, метрика не используется); значит $(2^{\omega}, \mathrm{id}) \not\cong (2^{\omega}, \sigma\_{r})$, но $U\_{4}$ стирает сдвиги, давая один и тот же объект $2^{\omega}$ в $\mathbf{Stone}$.
+(4) $U\_{4}$: $(\mathrm{id}, \mathrm{id}, \mathrm{id})$ на $2^{\omega}$ имеет $h\_{\mathrm{top}} = 0$; сдвиги $(\sigma\_{1}, \sigma\_{2}, \sigma\_{3})$ — $h\_{\mathrm{top}} = +\infty$ ( [\[Теорема VI.1\]](#thm-VI-1), топологический инвариант, метрика не используется); значит $(2^{\omega}, (\mathrm{id}, \mathrm{id}, \mathrm{id})) \not\cong (2^{\omega}, (\sigma\_{1}, \sigma\_{2}, \sigma\_{3}))$, но $U\_{4}$ стирает сдвиги, давая один и тот же объект $2^{\omega}$ в $\mathbf{Stone}$.
 
-(5) $U\_{5}$: $(\partial\mathbb{H}\_{core}, \sigma\_{r}, d)$ и $(\partial\mathbb{H}\_{core}, \sigma\_{r}, d\_{norm})$ [\[Теорема VI.2\]](#thm-VI-2) имеют разные $\dim\_{H}$ ($+\infty$ при $d$ против $\dim\_{H} \in [1/3, s\_{\ast}] \subset (0, 1)$ при $d\_{norm}$), значит не билипшицево изоморфны в $\mathbf{UMetDyn}$; но $U\_{5}$ стирает $d$, давая один и тот же $(\partial\mathbb{H}\_{core}, \sigma\_{r})$. $\square$
+(5) $U\_{5}$: $(\partial\mathbb{H}\_{\mathrm{core}}, (\sigma\_{r}), d)$ и $(\partial\mathbb{H}\_{\mathrm{core}}, (\sigma\_{r}), d\_{\mathrm{norm}})$ [\[Теорема VI.2\]](#thm-VI-2) имеют разные $\dim\_{H}$ ($+\infty$ при $d$ против $\dim\_{H} \in [1/9, s\_{\ast}/3] \subset (0, 1/3)$ при $d\_{\mathrm{norm}}$), значит не билипшицево изоморфны в $\mathbf{UMetDyn}$; но $U\_{5}$ стирает $d$, давая один и тот же $(\partial\mathbb{H}\_{\mathrm{core}}, (\sigma\_{r}))$. $\square$
+
 
 #### <span class="accent">— [Замечание VII.1]</span>
 {: .courier #rem-VII-1}
 
-$h\_{top}$ — инвариант рамки $\mathcal{R}\_{5}$ (топологическая динамика), не $\mathcal{R}\_{6}$: в $\mathbf{Dyn}(\mathbf{Stone})$ уже $h\_{top}(\sigma\_{r}) = +\infty$ ([\[Теорема VI.1\]](#thm-VI-1) не использует метрику). Метрика $d$ в $\mathcal{R}\_{6}$ добавляет только $\dim\_{H}$ (метрический инвариант), зависящий от выбора $d$: $+\infty$ при $d = 2^{-k}$, и значение в строгом фрактальном интервале $[1/3, s\_{\ast}] \subset (0, 1)$ при $d\_{norm}$ (при $\dim\_{B} = 1$) [\[Теорема VI.2\]](#thm-VI-2).
+Пять переходов зигзага не сводятся к однотипному «стиранию данных»: $\mathrm{Sem}$ осуществляет необратимое семантическое сжатие; $U\_{2}, U\_{4}, U\_{5}$ забывают добавленные структуры; $\mathrm{Spec}$ представляет собой двойственную смену языка представления между $\mathbf{BoolAlg}$ и $\mathbf{Stone}^{\mathrm{op}}$.
+
+Инвариант $h\_{\mathrm{top}}$ относится к рамке $\mathcal{R}\_{5}$ (топологическая динамика), а метрика $d$ в $\mathcal{R}\_{6}$ добавляет $\dim\_{H}$, зависящую от выбора шкалы: $+\infty$ при $d = 2^{-k}$ и значение в $[1/9, s\_{\ast}/3] \subset (0, 1/3)$ при $d\_{\mathrm{norm}}$ (при $\underline{\dim}\_{B} = 1/3 < 1 = \overline{\dim}\_{B}$) [\[Теорема VI.2\]](#thm-VI-2).
 
 #### <span class="accent">— [Теорема VII.2]</span>
 {: .courier #thm-VII-2}
 
-Ни одна из шести рамок $\mathcal{R}\_{1}, \dots, \mathcal{R}\_{6}$ не покрывает цепь I–VI целиком: ни один из пяти функторов зигзага
-
-$$
-\mathcal{R}_{1} \xrightarrow{\ \mathrm{Sem}\ } \mathcal{R}_{2} \xleftarrow{\ U_{2}\ } \mathcal{R}_{3} \xrightarrow{\ \mathrm{Spec}\ } \mathcal{R}_{4} \xleftarrow{\ U_{4}\ } \mathcal{R}_{5} \xleftarrow{\ U_{5}\ } \mathcal{R}_{6}
-$$
-
-не является эквивалентностью категорий; $\mathcal{R}\_{6}$ не покрывает $\mathcal{R}\_{1}$–$\mathcal{R}\_{3}$ (в $\mathcal{R}\_{6}$ нет ни синтаксиса $\mathbf{PROP}\_{\Sigma}$, ни алгебраических операций $\mathbf{BoolAlg}$, ни коалгебраической структуры $\omega$).
+Ни одна из шести рамок $\mathcal{R}\_{1}, \dots, \mathcal{R}\_{6}$ не отражает изоморфизмы полной двухветвевой диаграммы реализаций $\mathfrak{A}$ (содержащей отмеченные компоненты $\mathfrak{A}\_{i} \in \mathcal{R}\_{i}$ вдоль ветвей ядра и фактора, связанные факторизацией $q\_{0}: B\_{6} \twoheadrightarrow B\_{6}/I$, рекурсивной проекцией $\pi\_{\infty}: \mathbb{H}\_{\mathrm{core}} \twoheadrightarrow \mathbb{H}\_{\mathrm{brunn}}$ и $\sigma\_{r}$-эквивариантным вложением $\pi\_{\infty}^{\ast}: \partial\mathbb{H}\_{\mathrm{brunn}} \hookrightarrow \partial\mathbb{H}\_{\mathrm{core}}$, где изоморфизм диаграмм сохраняет все отмеченные компоненты и коммутирует со структурными стрелками): для каждой проекции $P\_{i}(\mathfrak{A}) := \mathfrak{A}\_{i}$ существуют допустимые полные диаграммы $\mathfrak{A} \not\cong \mathfrak{A}^{\prime}$ с $P\_{i}(\mathfrak{A}) \cong P\_{i}(\mathfrak{A}^{\prime})$ в $\mathcal{R}\_{i}$.
 
 ***<span class="accent">Доказательство</span>***.
 
-Каждый функтор зигзага не отражает изоморфизмы [\[Теорема VII.1\]](#thm-VII-1), значит не является эквивалентностью. Каждая рамка $\mathcal{R}\_{1}$–$\mathcal{R}\_{6}$ теряет при переходе к соседней хотя бы один инвариант.
+(1) Для проекций $P\_{2}, \dots, P\_{6}$: пусть $\mathcal{G}\_{1} = (\Sigma, \mathcal{F}\_{1})$ — каноническая лексикографическая презентация над призмой $P\_{3}$ [\[Определение I.2\]](#def-I-2), а $\mathcal{G}\_{2} = g \cdot \mathcal{G}\_{1}$ получена действием отражения $g = (2\,3)(5\,6) \in \mathrm{Aut}(P\_{3})$ на цвета $\Sigma$ без перестановки выходных столбцов ($w\_{i}^{\prime} = (g(j\_{g^{-1}(i)}), g(k\_{g^{-1}(i)}), g(l\_{g^{-1}(i)}))$). В $\mathcal{G}\_{2}$ имеем $w\_{1}^{\prime} = (3, 2, 4) \neq (2, 3, 4) = w\_{1}$ и $w\_{4}^{\prime} = (6, 5, 1) \neq (5, 6, 1) = w\_{4}$, поэтому в $\mathcal{R}\_{1} = \mathbf{PROP}\_{\Sigma}^{\mathrm{mark}}$ имеем $\mathbf{C}(\mathcal{G}\_{1}) \not\cong \mathbf{C}(\mathcal{G}\_{2})$, откуда $\mathfrak{A}(\mathcal{G}\_{1}) \not\cong \mathfrak{A}(\mathcal{G}\_{2})$ как полные диаграммы.
 
-Композиция функторов зигзага не определена (направления стрелок несовместимы); цепь I–VI существует как путь по зигзагу, а не как один функтор. $\square$
+Однако перестановка цветов $g$ задаёт изоморфизм $\varphi\_{0}: B\_{6} \xrightarrow{\sim} B\_{6}$ ($\varphi\_{0}(x\_{i}) = x\_{g(i)}$), сохраняющий идеал $I$ и сплетающий развёртки $\alpha^{(2)} \circ \varphi\_{0} = \varphi\_{0}^{\otimes 3} \circ \alpha^{(1)}$ без перестановки тензорных сомножителей. Продолжение по слоям даёт изоморфизмы коалгебр $\mathbb{H}\_{\mathrm{core}}^{(1)} \cong \mathbb{H}\_{\mathrm{core}}^{(2)}$ и $\mathbb{H}\_{\mathrm{brunn}}^{(1)} \cong \mathbb{H}\_{\mathrm{brunn}}^{(2)}$, а двойственный гомеоморфизм Стоуна сохраняет фильтрацию (являясь изометрией для $d$ и $d\_{\mathrm{norm}}$) и коммутирует с каждым сдвигом $\sigma\_{r}$ ($r = 1, 2, 3$) и вложением $\pi\_{\infty}^{\ast}$. Тем самым $P\_{i}(\mathfrak{A}(\mathcal{G}\_{1})) \cong P\_{i}(\mathfrak{A}(\mathcal{G}\_{2}))$ для всех $i = 2, \dots, 6$.
+
+(2) Для проекции $P\_{1}$: возьмём две полные диаграммы $\mathfrak{A}(\mathcal{G}\_{1}, d)$ и $\mathfrak{A}(\mathcal{G}\_{1}, d\_{\mathrm{norm}})$ с общей сигнатурой $\mathcal{G}\_{1}$, но с ультраметриками $d = 2^{-k}$ и $d\_{\mathrm{norm}}$ на уровне $\mathcal{R}\_{6}$ [\[Теорема VI.2\]](#thm-VI-2). Их компоненты в $\mathcal{R}\_{1}$ совпадают ($P\_{1}(\mathfrak{A}(\mathcal{G}\_{1}, d)) = \mathbf{C}(\mathcal{G}\_{1}) = P\_{1}(\mathfrak{A}(\mathcal{G}\_{1}, d\_{\mathrm{norm}}))$), но в $\mathcal{R}\_{6}$ они не изоморфны в силу различия хаусдорфовых размерностей ($+\infty$ против $\dim\_{H} < 1/3$), откуда $\mathfrak{A}(\mathcal{G}\_{1}, d) \not\cong \mathfrak{A}(\mathcal{G}\_{1}, d\_{\mathrm{norm}})$. Композиция стрелок зигзага не определена из-за несовместимости направлений функторов; цепь I–VI удерживается только как согласованная двухветвевая диаграмма. $\square$
 
 #### <span class="accent">— [Следствие VII.1]</span>
 {: .courier #cor-VII-1}
 
-При фиксированной архитектуре зигзага $\mathcal{R}\_{1} \leftrightarrow \dots \leftrightarrow \mathcal{R}\_{6}$ (где каждый последующий объект канонически строится по предыдущему с помощью эндофунктора $F(X) = X^{\otimes 3}$, функтора $\mathrm{Spec}$ и послойной фильтрации $\mathcal{L}\_{k}$) единственным свободным входным параметром, не обосновываемым ни одной из рамок $\mathcal{R}\_{1}$–$\mathcal{R}\_{6}$, остаётся выбор исходной сигнатуры $\mathcal{G} = (\Sigma, \mathcal{F})$ в Разделе I (искусственная артикуляция).
+При фиксированной архитектуре переходов зигзага (включающей семантическую проекцию $\mathrm{Sem}$, рекурсивный эндофунктор $F(X) = X^{\otimes 3}$, копредел, двойственность Стоуна $\mathrm{Spec}$, адресные сдвиги $\sigma\_{r}$ и конкретное правило послойной ультраметризации $d\_{\mathrm{norm}}$) все объекты всех шести уровней определяются в чистом ZF с точностью до канонических изоморфизмов одним свободным входным параметром — выбором исходной маркированной сигнатуры $\mathcal{G} = (\Sigma, \mathcal{F})$ в Разделе I (искусственная артикуляция), не обосновываемым ни одной из рамок $\mathcal{R}\_{1}\text{–}\mathcal{R}\_{6}$.
 
 ***<span class="accent">Доказательство</span>***.
 
-Ни одна рамка не покрывает цепь [\[Теорема VII.2\]](#thm-VII-2). Выбор $\mathcal{G} = (\Sigma, \mathcal{F})$ определяет $\mathbf{C}$ и тем самым начальный объект $\mathcal{R}\_{1}$, а последующие уровни наследуются от него; обоснование самого выбора $\mathcal{G}$ не входит ни в одну из рамок $\mathcal{R}\_{1}$–$\mathcal{R}\_{6}$. $\square$
+Ни одна рамка не отражает изоморфизмы полной диаграммы [\[Теорема VII.2\]](#thm-VII-2). После фиксации правила метризации и остальных конструкторов перехода каждая последующая компонента канонически наследуется от $\mathcal{G} = (\Sigma, \mathcal{F})$ с точностью до канонических изоморфизмов в ZF; обоснование самой архитектуры переходов и выбора $\mathcal{G}$ не входит ни в одну из рамок $\mathcal{R}\_{1}\text{–}\mathcal{R}\_{6}$. $\square$
 
 #### <span class="accent">— [Замечание VII.2]</span>
 {: .courier #rem-VII-2}
 
-Раздел VII не утверждает логического противоречия вида $A \wedge \neg A$ (метатеория ZF остаётся непротиворечивой) и не утверждает замыкание цепи. Его предмет:
+Раздел VII не утверждает логического противоречия вида $A \wedge \neg A$ (метатеория ZF остаётся непротиворечивой) и не утверждает невозможности построения иных собственных языков вне шести классических рамок. Его предмет — структурное противоречие требований к представлению единого объекта:
 
-(а) Зигзаг из пяти функторов, не отражающих изоморфизмы.
+(а) Зигзаг из пяти функторов разных типов (сжатие $\mathrm{Sem}$, забывания $U\_{2}, U\_{4}, U\_{5}$ и двойственность $\mathrm{Spec}$), не отражающих изоморфизмы.
 
-(б) Невозможность удержания всей структуры внутри одной классической рамки.
+(б) Невозможность удержать полную двухветвевую диаграмму реализаций внутри одной из шести классических рамок без потери различимости других уровней.
 
-(в) Открытое звено — выбор $\mathcal{G}$ (искусственная артикуляция, Раздел I), не обоснованный в I–VI.
-
----
-
-#### <span class="accent">— [Интуитивное описание VII]</span>
-{: .courier}
-
-**1. <span class="accent">С чего начали и почему</span>?**
-
-С цепи I–VI. Формализм не запрещает взять всю цепь как единый объект и рассмотреть её структуру.
-
-**2. <span class="accent">Какие шаги выполнили</span>?**
-
-(а) Определили рамки $\mathcal{R}\_{1}$–$\mathcal{R}\_{6}$ [\[Определение VII.1\]](#def-VII-1) и смены рамок как функторы, не отражающие изоморфизмы [\[Определение VII.2\]](#def-VII-2).
-
-(б) Доказали: зигзаг из пяти функторов с явными примерами склейки [\[Теорема VII.1\]](#thm-VII-1);
-
-ни одна рамка не покрывает цепь [\[Теорема VII.2\]](#thm-VII-2);
-
-открытое звено — выбор $\mathcal{G}$ (искусственная артикуляция) [\[Следствие VII.1\]](#cor-VII-1).
-
-**3. <span class="accent">К чему пришли</span>?**
-
-Цепь I–VI реализуется как зигзаг пяти функторов $\mathrm{Sem}$, $U\_{2}$, $\mathrm{Spec}$, $U\_{4}$, $U\_{5}$, каждый не отражает изоморфизмы. Ни одна рамка не покрывает цепь. Открытое звено — выбор $\mathcal{G}$.
-
-**4. <span class="accent">Что это значит сейчас</span>?**
-
-Получили точную картину цепи I–VI как зигзага функторов с открытым звеном.
+(в) Открытое звено — выбор $\mathcal{G}$ (искусственная артикуляция, [\[Раздел I\]](#prt-I)) и архитектуры переходов, не обоснованные внутри I–VI.
 
 ---
 
