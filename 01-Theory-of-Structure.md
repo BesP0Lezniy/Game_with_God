@@ -1101,185 +1101,168 @@ $$
 #### <span class="accent">— [Определение VIII.1]</span>
 {: .courier #def-VIII-1}
 
-Класс допустимых презентаций $\mathfrak{P}\_{6}$ — все 6-сортовые тернарные сигнатуры $\mathcal{G} = (\Sigma, \mathcal{F})$ ($\vert\Sigma\vert = 6$, $\mathcal{F} = \{\alpha\_{i}: i \to j\_{i} \otimes k\_{i} \otimes l\_{i}\}\_{i \in \Sigma}$), удовлетворяющие условиям:
+Класс допустимых презентаций $\mathfrak{P}\_{6}$ — все упорядоченные $6$-сортовые тернарные сигнатуры $\mathcal{G} = (\Sigma, \mathcal{F})$ ($\Sigma = \{1, \dots, 6\}$, $\mathcal{F} = \{\alpha\_{i}: i \to j\_{i} \otimes k\_{i} \otimes l\_{i}\}\_{i \in \Sigma}$, с позиционными отображениями $\theta\_{1}(i) = j\_{i}$, $\theta\_{2}(i) = k\_{i}$, $\theta\_{3}(i) = l\_{i}$ и индуцированными отображениями куба $V = \mathbb{F}\_{2}^{6}$ правилом $P\_{r}(v)\_{i} = v\_{\theta\_{r}(i)}$, так что $\Phi\_{\mathcal{G}}(u, v, w) = P\_{1}(u) \wedge P\_{2}(v) \wedge P\_{3}(w)$), удовлетворяющие:
 
-(а) Отсутствие самоссылок и различие множителей в каждом триплете.
+(а) Отсутствие самоссылок и различие множителей в каждом триплете: $j\_{i}, k\_{i}, l\_{i}$ попарно различны и $i \notin \{j\_{i}, k\_{i}, l\_{i}\}$ для всех $i \in \Sigma$.
 
 (б) Сильная связность и примитивность матрицы инцидентности $M$ ($M^{3} > 0$).
 
-(в) Наличие уникальных свидетелей координат: для каждого $i \in \Sigma$ существует позиция $c(i) \in \{1, 2, 3\}$ (соответствующая позициям $j, k, l$ в триплете) такая, что значение $c(i)$-й координаты выходного триплета $(j\_{i}, k\_{i}, l\_{i})$ отлично от значений $c(i)$-й координаты всех остальных триплетов $(j\_{i'}, k\_{i'}, l\_{i'})$ при $i' \neq i$.
+(в) Наличие уникальных свидетелей координат: для каждого $i \in \Sigma$ существует позиция $r(i) \in \{1, 2, 3\}$ такая, что значение $\theta\_{r(i)}(i)$ не встречается в той же позиции ни в одной другой строке.
 
-Для $\mathcal{G} \in \mathfrak{P}\_{6}$ через $\mathrm{Sym}\_{\mathrm{ord}}(\mathcal{F}) \leq S\_{6}$ обозначим группу перестановок, сохраняющих упорядоченные тройки $(j\_{i}, k\_{i}, l\_{i})$.
+(г) Позиционное ветвление и порождение атомов: существуют три различные позиции $r\_{0}, r\_{1}, r\_{2} \in \{1, 2, 3\}$, для которых: (1) $P\_{r\_{0}}: V \to V$ биективно; (2) $P\_{r\_{1}}$ не биективно, то есть существует координата $m\_{0} \in \Sigma \setminus \mathrm{Im}(\theta\_{r\_{1}})$; (3) meet-подполурешётка $(V, \wedge)$, порождённая объединением $\mathrm{Im}(P\_{r\_{1}}) \cup \mathrm{Im}(P\_{r\_{2}})$, содержит все шесть единичных векторов $e\_{1}, \dots, e\_{6}$.
+
+Для $\mathcal{G} \in \mathfrak{P}\_{6}$ через $\mathrm{Sym}\_{\mathrm{ord}}(\mathcal{F}) \leq S\_{6}$ обозначим группу перестановок, сохраняющих упорядоченные тройки $(j\_{i}, k\_{i}, l\_{i})$, то есть $\pi(\theta\_{r}(i)) = \theta\_{r}(\pi(i))$ для всех $i \in \Sigma$ и $r = 1, 2, 3$.
 
 #### <span class="accent">— [Замечание VIII.1]</span>
 {: .courier #rem-VIII-1}
 
-Параметры $(6, 3)$ — число сортов и арность — зафиксированы в определении $\mathfrak{P}\_{6}$ как выбор, а не выведены из более общих принципов. Вопрос о минимальности пары $(6, 3)$ (существуют ли сильно связные конъюнктивные сети с меньшим числом сортов или арности 2, допускающие одновременно свидетелей инъективности и нетривиальную динамическую асимметрию) в настоящем разделе не ставится и не решается.
+Параметры $(6, 3)$ — число сортов и арность — зафиксированы в определении $\mathfrak{P}\_{6}$ как выбор, а не выведены из более общих принципов. Внутри принятого определения $\mathfrak{P}\_{6}$ условие сильной связности в (б) является следствием примитивности $M^{3} > 0$, а условие уникальных свидетелей (в) следует из биективности позиционной проекции $P\_{r\_{0}}$ в условии (г).
+
+Оба пункта сохранены в формулировке для явной преемственности с предыдущими разделами. Вопрос о минимальности пары $(6, 3)$ (существуют ли сильно связные конъюнктивные сети с меньшим числом сортов или арности 2, допускающие одновременно свидетелей инъективности и нетривиальную динамическую асимметрию) в настоящем разделе не ставится и не решается.
+
+Условие (г) объединяет минимальное ветвление ($\lvert\Phi\_{\mathcal{G}}^{-1}(w)\rvert \ge 2$) и достаточную позиционную различимость для реконструкции; вопрос о том, является ли оно минимально необходимым среди всех тернарных таблиц с тривиальным нелинейным централизатором, остаётся внешней по отношению к текущему построению границей.
 
 #### <span class="accent">— [Определение VIII.2]</span>
 {: .courier #def-VIII-2}
 
-Обозначим через $\omega\_{core}^{(k)}: \mathbb{H}\_{core}(\mathcal{G}) \to \mathbb{H}\_{core}(\mathcal{G})^{\otimes 3^{k}}$ $k$-кратную итерацию коумножения, заданную индуктивно: $\omega\_{core}^{(0)} := \mathrm{id}$ и $\omega\_{core}^{(k+1)} := \big(\omega\_{core}(\mathcal{G})\big)^{\otimes 3^{k}} \circ \omega\_{core}^{(k)}$.
-
-Конечная подкоалгебра $(C, \omega\_{C}) \hookrightarrow (\mathbb{H}\_{core}(\mathcal{G}), \omega\_{core}(\mathcal{G}))$ называется копредельно-порождающей $\mathbb{H}\_{core}(\mathcal{G})$, если
+Пусть $(H, \omega\_{H})$ — $F$-коалгебра с изоморфизмом $\omega\_{H}: H \xrightarrow{\sim} H^{\otimes 3}$, и пусть $\omega\_{H}^{(0)} := \mathrm{id}\_{H}$, $\omega\_{H}^{(k+1)} := \omega\_{H}^{\otimes 3^{k}} \circ \omega\_{H}^{(k)}$. Для любой конечной подкоалгебры $f\_{0}: (C, \omega\_{C}) \hookrightarrow (H, \omega\_{H})$ семейство гомоморфизмов
 
 $$
-\mathbb{H}_{core}(\mathcal{G}) = \bigcup_{k \geq 0} \left(\omega_{core}^{(k)}\right)^{-1}\left(C^{\otimes 3^{k}}\right)
+f_{k} := \left(\omega_{H}^{(k)}\right)^{-1} \circ f_{0}^{\otimes 3^{k}}: C^{\otimes 3^{k}} \longrightarrow H \qquad (k \geq 0)
 $$
 
-То есть индуктивный предел цепи $C \to C^{\otimes 3} \to C^{\otimes 9} \to \cdots$ (с морфизмами $\omega\_{C}, \omega\_{C}^{\otimes 3}, \ldots$) канонически изоморфен $(\mathbb{H}\_{core}(\mathcal{G}), \omega\_{core}(\mathcal{G}))$.
+однозначно задаёт совместимый коконус ($f\_{k+1} \circ \omega\_{C}^{\otimes 3^{k}} = f\_{k}$ в силу $\omega\_{H} \circ f\_{0} = f\_{0}^{\otimes 3} \circ \omega\_{C}$) и канонический морфизм коалгебр $\Phi\_{C}: \varinjlim\_{k \geq 0} C^{\otimes 3^{k}} \to H$.
+
+Подкоалгебра $C \subseteq H$ называется копредельно-порождающей $H$, если $\Phi\_{C}$ является изоморфизмом $F$-коалгебр.
 
 #### <span class="accent">— [Теорема VIII.1]</span>
 {: .courier #thm-VIII-1}
 
-В $\mathbf{BoolAlg}$ счётная безатомная булева алгебра $\mathrm{FreeBool}(\aleph\_{0})$ (любой объект, изоморфный $\mathbb{H}\_{core}(\mathcal{G})$) не определяет канонического коалгебраического эндоморфизма $\omega: \mathrm{FreeBool}(\aleph\_{0}) \to F(\mathrm{FreeBool}(\aleph\_{0}))$, порождающего структуру I–VI:
+В $\mathbf{BoolAlg}$ счётная безатомная булева алгебра $\mathrm{FreeBool}(\aleph\_{0})$ (любой объект, изоморфный $\mathbb{H}\_{\mathrm{core}}(\mathcal{G})$) не определяет канонического коалгебраического эндоморфизма $\omega: \mathrm{FreeBool}(\aleph\_{0}) \to F(\mathrm{FreeBool}(\aleph\_{0}))$, порождающего структуру I–VI:
 
-(1) Любые две $\mathcal{G}, \mathcal{G}' \in \mathfrak{P}\_{6}$ дают $\mathbb{H}\_{core}(\mathcal{G}) \cong \mathbb{H}\_{core}(\mathcal{G}') \cong \mathrm{FreeBool}(\aleph\_{0})$;
+(1) Любые две $\mathcal{G}, \mathcal{G}^{\prime} \in \mathfrak{P}\_{6}$ дают $\mathbb{H}\_{\mathrm{core}}(\mathcal{G}) \cong \mathbb{H}\_{\mathrm{core}}(\mathcal{G}^{\prime}) \cong \mathrm{FreeBool}(\aleph\_{0})$ в чистом ZF;
 
-(2) На $\mathrm{FreeBool}(\aleph\_{0})$ существуют коалгебраические структуры, не изоморфные ни одной $(\mathbb{H}\_{core}(\mathcal{G}), \omega\_{core}(\mathcal{G}))$;
+(2) На $\mathrm{FreeBool}(\aleph\_{0})$ существуют коалгебраические структуры, не изоморфные ни одной $(\mathbb{H}\_{\mathrm{core}}(\mathcal{G}), \omega\_{\mathrm{core}}(\mathcal{G}))$;
 
 (3) Без выбора $\mathcal{G} \in \mathfrak{P}\_{6}$ коалгебраическая динамика I–VI не определена.
 
 ***<span class="accent">Доказательство</span>***.
 
-(1) Все счётные безатомные булевы алгебры изоморфны $\mathrm{FreeBool}(\aleph\_{0})$ [\[Теорема III.2\]](#thm-III-2), [\[Лемма IV.2\]](#lem-IV-2) + теорема Кантора.
+(1) Условие уникальных свидетелей [\[Определение VIII.1\]](#def-VIII-1) обеспечивает сюръективность $\Phi\_{\mathcal{G}}$ и инъективность начального гомоморфизма $\alpha\_{0}$ [\[Лемма III.1\]](#lem-III-1). По условию [\[Определения VIII.1\]](#def-VIII-1) одна проекция $P\_{r\_{0}}$ биективна, а проекция $P\_{r\_{1}}$ пропускает координату $m\_{0}$; для произвольного $w \in V$, полагая $v^{r\_{2}} = \mathbf{1}$, задавая единицы на всех используемых координатах $v^{r\_{1}}$ при свободном выборе бита $v\_{m\_{0}}^{r\_{1}} \in \{0, 1\}$ и определяя $v^{r\_{0}} = P\_{r\_{0}}^{-1}(w)$, получаем $\lvert\Phi\_{\mathcal{G}}^{-1}(w)\rvert \ge 2$ для каждого $w \in V$.
 
-(2) Зафиксируем $\varepsilon \in \mathrm{Spec}(H)$ для $H = \mathrm{FreeBool}(\aleph\_{0})$; определим $\omega\_{\mathrm{deg}}: H \to H^{\otimes 3}$ правилом $\omega\_{\mathrm{deg}}(a) = \varepsilon(a) \cdot (1 \otimes 1 \otimes 1)$. Гомоморфизм булевых алгебр: $\omega\_{\mathrm{deg}}(a \wedge b) = \varepsilon(a \wedge b)(1\otimes 1\otimes 1) = \varepsilon(a)\varepsilon(b)(1\otimes 1\otimes 1) = \omega\_{\mathrm{deg}}(a)\omega\_{\mathrm{deg}}(b)$; $\omega\_{\mathrm{deg}}(1) = 1$; $\omega\_{\mathrm{deg}}(a \vee b) = \omega\_{\mathrm{deg}}(a) + \omega\_{\mathrm{deg}}(b) + \omega\_{\mathrm{deg}}(a \wedge b)$. Не инъективен: $\ker\varepsilon \neq \{0\}$ (ядро характера в безатомной алгебре бесконечно), $\omega\_{\mathrm{deg}}(\ker\varepsilon) = 0$. При этом $\omega\_{core}(\mathcal{G})$ инъективен [\[Лемма III.1\]](#lem-III-1); инъективность — инвариант изоморфизма коалгебр. Значит $(H, \omega\_{\mathrm{deg}}) \not\cong (\mathbb{H}\_{core}(\mathcal{G}), \omega\_{core}(\mathcal{G}))$.
+Следовательно, каждый атом слоя $k$ расщепляется не менее чем на $2^{3^{k}} \ge 2$ атомов следующего слоя, так что копредел $\mathbb{H}\_{\mathrm{core}}(\mathcal{G}) = \varinjlim\_{k} \mathcal{L}\_{k}$ счётен, бесконечен и безатомен; конструктивное челночное построение Кантора по явной нумерации конечных слоёв даёт изоморфизм носителей $\mathbb{H}\_{\mathrm{core}}(\mathcal{G}) \cong \mathrm{FreeBool}(\aleph\_{0})$ в чистом ZF без Аксиомы Выбора [\[Теорема III.2\]](#thm-III-2).
 
-(3) Из (1) и (2): $\mathrm{FreeBool}(\aleph\_{0})$ не выделяет $\omega\_{core}(\mathcal{G})$ без $\mathcal{G} \in \mathfrak{P}\_{6}$. $\square$
+(2) Зафиксируем $\varepsilon \in \mathrm{Spec}(H)$ для $H = \mathrm{FreeBool}(\aleph\_{0})$; определим $\omega\_{\mathrm{deg}}: H \to H^{\otimes 3}$ правилом $\omega\_{\mathrm{deg}}(a) = \varepsilon(a) \cdot (1 \otimes 1 \otimes 1)$. Гомоморфизм булевых алгебр: $\omega\_{\mathrm{deg}}(a \wedge b) = \varepsilon(a \wedge b)(1\otimes 1\otimes 1) = \varepsilon(a)\varepsilon(b)(1\otimes 1\otimes 1) = \omega\_{\mathrm{deg}}(a)\omega\_{\mathrm{deg}}(b)$; $\omega\_{\mathrm{deg}}(1) = 1$; $\omega\_{\mathrm{deg}}(a \vee b) = \omega\_{\mathrm{deg}}(a) + \omega\_{\mathrm{deg}}(b) + \omega\_{\mathrm{deg}}(a \wedge b)$.
+
+Не инъективен: $\ker\varepsilon \neq \{0\}$ (ядро характера в безатомной алгебре бесконечно), $\omega\_{\mathrm{deg}}(\ker\varepsilon) = 0$. При этом $\omega\_{\mathrm{core}}(\mathcal{G})$ инъективен [\[Лемма III.1\]](#lem-III-1); инъективность — инвариант изоморфизма коалгебр. Значит $(H, \omega\_{\mathrm{deg}}) \not\cong (\mathbb{H}\_{\mathrm{core}}(\mathcal{G}), \omega\_{\mathrm{core}}(\mathcal{G}))$.
+
+(3) Из (1) и (2): носитель $\mathrm{FreeBool}(\aleph\_{0})$ не выделяет $\omega\_{\mathrm{core}}(\mathcal{G})$ без $\mathcal{G} \in \mathfrak{P}\_{6}$. $\square$
 
 #### <span class="accent">— [Лемма VIII.1]</span>
 {: .courier #lem-VIII-1}
 
 Для любой $\mathcal{G} \in \mathfrak{P}\_{6}$:
 
-(а) В $(\mathbb{H}\_{core}(\mathcal{G}), \omega\_{core}(\mathcal{G}))$ подкоалгебра $\iota\_{0}(B\_{6})$ — единственная конечная копредельно-порождающая подкоалгебра минимальной размерности ($\dim\_{\mathbb{F}\_{2}} = 64$).
+(а) В $(\mathbb{H}\_{\mathrm{core}}(\mathcal{G}), \omega\_{\mathrm{core}}(\mathcal{G}))$ подкоалгебра $\iota\_{0}(B\_{6})$ — единственная конечная копредельно-порождающая подкоалгебра минимальной размерности ($\dim\_{\mathbb{F}\_{2}} = 64$).
 
-(б) $\mathrm{Aut}(\mathbb{H}\_{core}(\mathcal{G}), \omega\_{core}(\mathcal{G})) \cong \mathrm{Aut}(B\_{6}, \alpha\_{0}) \cong \mathrm{Sym}\_{\mathrm{ord}}(\mathcal{F})$.
+(б) $\mathrm{Aut}(\mathbb{H}\_{\mathrm{core}}(\mathcal{G}), \omega\_{\mathrm{core}}(\mathcal{G})) \cong \mathrm{Aut}(B\_{6}, \alpha\_{0}) \cong \mathrm{Sym}\_{\mathrm{ord}}(\mathcal{F})$.
 
 ***<span class="accent">Доказательство</span>***.
 
-(1) Сама $\iota\_{0}(B\_{6})$ является конечной подкоалгеброй размерности 64: $\omega\_{core}(\iota\_{0}(x)) = \iota\_{1}(\alpha\_{0}(x)) \in \iota\_{1}(B\_{6}^{\otimes 3}) = \iota\_{0}(B\_{6})^{\otimes 3}$ [\[Следствие III.3\]](#cor-III-3), и по определению $\mathbb{H}\_{core} = \varinjlim \mathcal{L}\_{k}$ она копредельно-порождает всю $\mathbb{H}\_{core}$.
+(1) Для $C = \iota\_{0}(B\_{6})$ имеем $\dim\_{\mathbb{F}\_{2}}(C) = 64$, замкнутость относительно $\omega\_{\mathrm{core}}$ ($\omega\_{\mathrm{core}}(\iota\_{0}(x)) = \iota\_{1}(\alpha\_{0}(x)) \in \iota\_{0}(B\_{6})^{\otimes 3}$) [\[Следствие III.3\]](#cor-III-3) и совпадение $f\_{k} = \iota\_{k}$ после отождествления $B\_{6}^{\otimes 3^{k}} = \mathcal{L}\_{k}$, поэтому $\Phi\_{\iota\_{0}(B\_{6})}: \varinjlim\_{k} B\_{6}^{\otimes 3^{k}} \xrightarrow{\sim} \mathbb{H}\_{\mathrm{core}}(\mathcal{G})$ является изоморфизмом [\[Теорема III.1\]](#thm-III-1).
 
-(2) Пусть $C \subset \mathbb{H}\_{core}$ — произвольная конечная копредельно-порождающая подкоалгебра. В силу конечности $C = \iota\_{m}(C\_{0}) \subseteq \iota\_{m}(\mathcal{L}\_{m})$ для некоторого минимального $m \geq 0$ и некоторой булевой подалгебры $C\_{0} \subseteq \mathcal{L}\_{m}$.
+(2) Пусть $f\_{0}: (C, \omega\_{C}) \hookrightarrow (H, \omega\_{H})$ ($H = \mathbb{H}\_{\mathrm{core}}(\mathcal{G})$) — произвольная конечная копредельно-порождающая подкоалгебра. В силу конечности $C$ существует минимальный индекс $m \geq 0$ такой, что $f\_{0}(C) = \iota\_{m}(C\_{0}) \subseteq \iota\_{m}(\mathcal{L}\_{m})$ для некоторой булевой подалгебры $C\_{0} \subseteq \mathcal{L}\_{m}$. Из замкнутости подкоалгебры $f\_{0}(C)$ относительно $\omega\_{H}$ и инъективности $\iota\_{m}$ следует $\alpha\_{m, m+1}(C\_{0}) \subseteq C\_{0}^{\otimes 3}$. По построению копредела $\omega\_{H}^{(K)} \circ \iota\_{m+K} = \iota\_{m}^{\otimes 3^{K}}$ [\[Следствие III.3\]](#cor-III-3) при отождествлении $\mathcal{L}\_{m+K} = \mathcal{L}\_{m}^{\otimes 3^{K}}$, откуда $f\_{K}(C^{\otimes 3^{K}}) = (\omega\_{H}^{(K)})^{-1}(\iota\_{m}(C\_{0})^{\otimes 3^{K}}) = \iota\_{m+K}(C\_{0}^{\otimes 3^{K}})$.
 
-Поскольку конечномерное пространство $\iota\_{m}(\mathcal{L}\_{m})$ покрывается возрастающим объединением $\bigcup\_{K \geq 0} (\omega\_{core}^{(K)})^{-1}(C^{\otimes 3^{K}})$, существует $K \geq 1$, такое что $\iota\_{m}(\mathcal{L}\_{m}) \subseteq (\omega\_{core}^{(K)})^{-1}(C^{\otimes 3^{K}})$. Применяя $\omega\_{core}^{(K)}$ и используя согласованность $\omega\_{core}^{(K)} \circ \iota\_{m} = \iota\_{m}^{\otimes 3^{K}} \circ \alpha\_{m, m+K}$ [\[Следствие III.3\]](#cor-III-3) вместе с инъективностью $\iota\_{m}^{\otimes 3^{K}}$ (точность тензора над полем $\mathbb{F}\_{2}$), получаем $\alpha\_{m, m+K}(\mathcal{L}\_{m}) \subseteq C\_{0}^{\otimes 3^{K}}$ в $\mathcal{L}\_{m}^{\otimes 3^{K}} = \mathcal{L}\_{m+K}$.
+Поскольку $\Phi\_{C}$ сюръективен, а конечномерное пространство $\iota\_{m}(\mathcal{L}\_{m})$ покрывается возрастающей цепью $\bigcup\_{K \geq 0} \iota\_{m+K}(C\_{0}^{\otimes 3^{K}})$, существует $K\_{0} \geq 1$ такое, что $\iota\_{m}(\mathcal{L}\_{m}) \subseteq \iota\_{m+K\_{0}}(C\_{0}^{\otimes 3^{K\_{0}}})$, то есть $\alpha\_{m, m+K\_{0}}(\mathcal{L}\_{m}) \subseteq C\_{0}^{\otimes 3^{K\_{0}}}$. В силу подкоалгебраической замкнутости $\alpha\_{m, m+1}(C\_{0}) \subseteq C\_{0}^{\otimes 3}$ это включение сохраняется при переходе к любому большему $K \geq \max(K\_{0}, 3)$: $\alpha\_{m, m+K}(\mathcal{L}\_{m}) \subseteq C\_{0}^{\otimes 3^{K}}$ в $\mathcal{L}\_{m}^{\otimes 3^{K}}$.
 
-Подставим тождественный характер $\chi\_{\mathbf{1}}^{\otimes 3^{m}}: \mathcal{L}\_{m} \to \mathbb{F}\_{2}$ (переводящий все образующие слоя $m$ в $1$) во все тензорные сомножители $C\_{0}^{\otimes 3^{K}}$, кроме одного сомножителя, соответствующего слову $u \in \{1, 2, 3\}^{K}$: тогда для каждой образующей $x\_{i, w}$ слоя $m$ ($i \in \Sigma$, $w \in \{1, 2, 3\}^{m}$) проекция переводит $\alpha\_{m, m+K}(x\_{i, w}) \in C\_{0}^{\otimes 3^{K}}$ в координатную переменную $x\_{\theta\_{u}(i), w} \in C\_{0}$, где $\theta\_{u}$ — $K$-кратная композиция табличных отображений $(j, k, l)$ вдоль слова $u$.
+Покажем, что всякий кандидат $C\_{0} \subseteq \mathcal{L}\_{m}$ на слойное представление конечного копредельно-порождающего семени (удовлетворяющий $\alpha\_{m, m+1}(C\_{0}) \subseteq C\_{0}^{\otimes 3}$ и $\alpha\_{m, m+K}(\mathcal{L}\_{m}) \subseteq C\_{0}^{\otimes 3^{K}}$) совпадает с $\mathcal{L}\_{m}$. Пусть $\chi\_{\mathbf{1}}: \mathcal{L}\_{m} \to \mathbb{F}\_{2}$ — тождественный характер, переводящий все образующие $x\_{s, w}$ слоя $m$ ($s \in \Sigma$, $w \in \{1, 2, 3\}^{m}$) в $1$. Подставляя ограничение $\chi\_{\mathbf{1}}\mid\_{C\_{0}}$ во все тензорные сомножители $C\_{0}^{\otimes 3^{K}}$, кроме одного сомножителя с индексом $u \in \{1, 2, 3\}^{K}$, получаем $\mathbb{F}\_{2}$-линейную проекцию $\Pi\_{u}: C\_{0}^{\otimes 3^{K}} \to C\_{0}$, действующую на чистых тензорах как $\Pi\_{u}(\bigotimes\_{v \in \{1,2,3\}^{K}} a\_{v}) = \big(\prod\_{v \neq u} \chi\_{\mathbf{1}}(a\_{v})\big) a\_{u} \in C\_{0}$.
 
-В силу сильной связности и примитивности $M^{3} > 0$ [\[Определение VIII.1\]](#def-VIII-1) (при необходимости увеличив $K$ до $\max(K, 3)$) множество $\{\theta\_{u}(i) : i \in \Sigma,\; u \in \{1, 2, 3\}^{K}\}$ совпадает со всем $\Sigma$, откуда все образующие $x\_{s, w}$ слоя $m$ лежат в $C\_{0}$, то есть $C\_{0} = \mathcal{L}\_{m}$ и $C = \iota\_{m}(\mathcal{L}\_{m})$.
+Применяя $\Pi\_{u}$ к образу $\alpha\_{m, m+K}(x\_{i, w}) = \bigotimes\_{v \in \{1, 2, 3\}^{K}} x\_{\theta\_{v}(i), w} \in C\_{0}^{\otimes 3^{K}}$ и учитывая $\chi\_{\mathbf{1}}(x\_{\theta\_{v}(i), w}) = 1$ для всех $v \neq u$, находим $\Pi\_{u}(\alpha\_{m, m+K}(x\_{i, w})) = x\_{\theta\_{u}(i), w} \in C\_{0}$. В силу примитивности $M^{3} > 0$ [\[Определение VIII.1\]](#def-VIII-1) и $K \geq 3$ множество $\{\theta\_{u}(i) : i \in \Sigma,\; u \in \{1, 2, 3\}^{K}\}$ совпадает со всем $\Sigma$, откуда все порождающие переменные $x\_{s, w}$ лежат в $C\_{0}$, то есть $C\_{0} = \mathcal{L}\_{m}$ и $C = \iota\_{m}(\mathcal{L}\_{m})$.
 
 (3) При $m \geq 1$ имеем $\dim\_{\mathbb{F}\_{2}}(C) = 64^{3^{m}} > 64$. Минимум размерности (64) достигается единственно при $m = 0$, то есть для $C = \iota\_{0}(B\_{6})$.
 
-(4) Свойства конечности, копредельного порождения и размерности инвариантны относительно любого изоморфизма $F$-коалгебр; в силу единственности $\iota\_{0}(B\_{6})$ по пункту (а), доказанному через (1)—(3), любой автоморфизм $\Psi$ пары $(\mathbb{H}\_{core}, \omega\_{core})$ сохраняет $\iota\_{0}(B\_{6})$ и однозначно определяется ограничением $\varphi$ на $\mathrm{Spec}(B\_{6}) = \mathbb{F}\_{2}^{6}$.
+(4) Свойства конечности, копредельного порождения и размерности инвариантны относительно любого изоморфизма $F$-коалгебр; в силу единственности $\iota\_{0}(B\_{6})$ по пункту (а) любой автоморфизм $\Psi$ пары $(\mathbb{H}\_{\mathrm{core}}(\mathcal{G}), \omega\_{\mathrm{core}}(\mathcal{G}))$ сохраняет $\iota\_{0}(B\_{6})$ и однозначно определяется двойственной биекцией $\varphi: V \xrightarrow{\sim} V$ ($V = \mathbb{F}\_{2}^{6}$), сплетающей $\Phi\_{\mathcal{G}}$: $\varphi(\Phi\_{\mathcal{G}}(v^{1}, v^{2}, v^{3})) = \Phi\_{\mathcal{G}}(\varphi v^{1}, \varphi v^{2}, \varphi v^{3})$.
 
-Далее:
+Шаг 1: $\varphi(\mathbf{0}) = \mathbf{0}$ и $\varphi(\mathbf{1}) = \mathbf{1}$. В силу сильной связности $\mathcal{G}$ выполнено $V(I) = \{\mathbf{0}, \mathbf{1}\}$ [\[Теорема II.1\]](#thm-II-1), и из $\Phi\_{\mathcal{G}}(\varphi(\mathbf{0}), \varphi(\mathbf{0}), \varphi(\mathbf{0})) = \varphi(\mathbf{0})$ следует $\varphi(\mathbf{0}) \in V(I)$. Если $\varphi(\mathbf{0}) = \mathbf{1}$, то для $v^{2}$ с $\varphi(v^{2}) = \mathbf{0}$ (сюръективность) $\mathbf{1} = \varphi(\mathbf{0}) = \varphi(\Phi\_{\mathcal{G}}(\mathbf{0}, v^{2}, \mathbf{1})) = \Phi\_{\mathcal{G}}(\mathbf{1}, \mathbf{0}, \varphi(\mathbf{1})) = \mathbf{0}$ — противоречие.
 
-Шаг 1: $\varphi(\mathbf{0}) = \mathbf{0}$, $\varphi(\mathbf{1}) = \mathbf{1}$. В силу сильной связности $\mathcal{G}$ [\[Определение VIII.1\]](#def-VIII-1) выполнено $V(I) = \{\mathbf{0}, \mathbf{1}\}$ [\[Теорема II.1\]](#thm-II-1), и из $T(\varphi(\mathbf{0}), \varphi(\mathbf{0}), \varphi(\mathbf{0})) = \varphi(\mathbf{0})$ следует $\varphi(\mathbf{0}) \in V(I)$. Если $\varphi(\mathbf{0}) = \mathbf{1}$, то для $v^{2}$ с $\varphi(v^{2}) = \mathbf{0}$ (сюръективность) $\mathbf{1} = \varphi(\mathbf{0}) = \varphi(T(\mathbf{0}, v^{2}, \mathbf{1})) = T(\mathbf{1}, \mathbf{0}, \varphi(\mathbf{1})) = \mathbf{0}$ — противоречие.
+Шаг 2: подстановка $\mathbf{1}$ на две из трёх позиций даёт $\varphi \circ P\_{r} = P\_{r} \circ \varphi$ для $r = 1, 2, 3$, а подстановка $\mathbf{1}$ на позицию $r\_{2}$ из [\[Определения VIII.1\]](#def-VIII-1) вместе с биективностью $P\_{r\_{0}}$ даёт $\varphi(a \wedge y) = \varphi(a) \wedge \varphi(y)$ для всех $a \in \mathrm{Im}(P\_{r\_{1}}) \cup \mathrm{Im}(P\_{r\_{2}})$ и всех $y \in V$.
 
-Шаг 2: $\varphi$ коммутирует с $P\_{1}, P\_{2}, P\_{3}$, где $(P\_{1}u)\_{i} = u\_{j\_{i}}$, $(P\_{2}u)\_{i} = u\_{k\_{i}}$, $(P\_{3}u)\_{i} = u\_{l\_{i}}$. Подстановка констант $\mathbf{1}$ на две из трёх позиций в $\varphi(T(v^{1}, v^{2}, v^{3})) = T(\varphi v^{1}, \varphi v^{2}, \varphi v^{3})$ даёт $\varphi(P\_{r} u) = P\_{r}\varphi(u)$ для $r = 1,2,3$.
+Шаг 3: множество $A\_{\varphi} := \{a \in V : \forall y \in V,\; \varphi(a \wedge y) = \varphi(a) \wedge \varphi(y)\}$ замкнуто относительно $\wedge$: если $a, b \in A\_{\varphi}$, то $\varphi((a \wedge b) \wedge y) = \varphi(a \wedge (b \wedge y)) = \varphi(a) \wedge \varphi(b \wedge y) = \varphi(a) \wedge \varphi(b) \wedge \varphi(y) = \varphi(a \wedge b) \wedge \varphi(y)$ (с учётом $\varphi(a \wedge b) = \varphi(a) \wedge \varphi(b)$). По условию [\[Определения VIII.1\]](#def-VIII-1) отсюда следует $e\_{i} \in A\_{\varphi}$ для всех $i = 1, \dots, 6$.
 
-Шаг 3: сильная связность $\mathcal{G}$ влечёт $\bigcup\_{i}\{j\_{i}\} \cup \bigcup\_{i}\{k\_{i}\} \cup \bigcup\_{i}\{l\_{i}\} = \Sigma$: если вершина $m$ не входит ни в один кодомен, у неё нет входящих рёбер, значит она недостижима, что противоречит сильной связности.
+Шаг 4: для каждого $i \in \{1, \dots, 6\}$ множество $A\_{i} := \{y \in V : y\_{i} = 1\}$ имеет мощность $2^{5} = 32$. Из $\varphi(e\_{i} \wedge y) = \varphi(e\_{i}) \wedge \varphi(y)$ при $y \in A\_{i}$ получаем $\varphi(e\_{i}) \leq \varphi(y)$, поэтому образ $\varphi(A\_{i})$ лежит в верхнем интервале $\{w \in V : \varphi(e\_{i}) \leq w\}$ мощности $2^{6 - q}$, где $q \geq 1$ — число единичных координат вектора $\varphi(e\_{i})$ ($\varphi(e\_{i}) \neq \mathbf{0}$ по инъективности $\varphi$ и $\varphi(\mathbf{0}) = \mathbf{0}$). Из $32 \leq 2^{6 - q}$ следует $q = 1$, то есть $\varphi(e\_{i}) = e\_{\pi(i)}$ для некоторой перестановки $\pi \in S\_{6}$, а равенство мощностей даёт $y\_{i} = 1 \iff \varphi(y)\_{\pi(i)} = 1$, то есть $\varphi(y)\_{\pi(i)} = y\_{i}$ для всех $y \in V$ и $i \in \Sigma$.
 
-Шаг 4: сохраняется порядок $x \le y$ (покомпонентно в $\mathbb{F}\_{2}^{6}$). Эквивалентность: $x \le y \iff \forall r \in \{1,2,3\}: P\_{r}(x) \le P\_{r}(y)$ (покомпонентно). (⇒) очевидно. (⇐) если $x \not\le y$, существует $m$ с $x\_{m} = 1$, $y\_{m} = 0$; по шагу 3 $m \in \{j\_{i}, k\_{i}, l\_{i}\}$ для некоторого $i$ и некоторого $r$; тогда $(P\_{r}x)\_{i} = x\_{m} = 1 > 0 = y\_{m} = (P\_{r}y)\_{i}$ — нарушение. Из $\varphi(\mathbf{0}) = \mathbf{0}$ и коммутирования с $P\_{r}$: $\varphi(x) \le \varphi(y) \iff x \le y$. Значит $\varphi$ — автоморфизм порядка, т.е. автоморфизм булевой решётки $\mathbb{F}\_{2}^{6}$; переставляет атомы: $\varphi(e\_{m}) = e\_{\pi(m)}$ для $\pi \in S\_{6}$.
-
-Шаг 5: сплетение $\varphi(T(v^{1}, v^{2}, v^{3})) = T(\varphi v^{1}, \varphi v^{2}, \varphi v^{3})$ влечёт $\pi(j\_{i}) = j\_{\pi(i)}$, $\pi(k\_{i}) = k\_{\pi(i)}$, $\pi(l\_{i}) = l\_{\pi(i)}$, т.е. $\pi \in \mathrm{Sym}\_{\mathrm{ord}}(\mathcal{F})$. Обратно, каждая $\pi \in \mathrm{Sym}\_{\mathrm{ord}}(\mathcal{F})$ задаёт автоморфизм $\varphi\_{0}: B\_{6} \xrightarrow{\sim} B\_{6}$ ($\varphi\_{0}(x\_{i}) = x\_{\pi(i)}$) с $\alpha\_{0} \circ \varphi\_{0} = \varphi\_{0}^{\otimes 3} \circ \alpha\_{0}$, который по индукции и универсальному свойству копредела единственным образом продолжается до автоморфизма $\Psi\_{\pi} = \varinjlim\_{k} \varphi\_{0}^{\otimes 3^{k}} \in \mathrm{Aut}(\mathbb{H}\_{core}(\mathcal{G}), \omega\_{core}(\mathcal{G}))$. $\square$
+Шаг 5: сплетение $\varphi(\Phi\_{\mathcal{G}}(v^{1}, v^{2}, v^{3})) = \Phi\_{\mathcal{G}}(\varphi v^{1}, \varphi v^{2}, \varphi v^{3})$ влечёт $\pi(\theta\_{r}(i)) = \theta\_{r}(\pi(i))$ для всех $r = 1, 2, 3$, то есть $\pi \in \mathrm{Sym}\_{\mathrm{ord}}(\mathcal{F})$. Обратно, каждая $\pi \in \mathrm{Sym}\_{\mathrm{ord}}(\mathcal{F})$ задаёт автоморфизм $\varphi\_{0}: B\_{6} \xrightarrow{\sim} B\_{6}$ ($\varphi\_{0}(x\_{i}) = x\_{\pi(i)}$) с $\alpha\_{0} \circ \varphi\_{0} = \varphi\_{0}^{\otimes 3} \circ \alpha\_{0}$, который по универсальному свойству копредела единственным образом продолжается до автоморфизма $\Psi\_{\pi} = \varinjlim\_{k} \varphi\_{0}^{\otimes 3^{k}} \in \mathrm{Aut}(\mathbb{H}\_{\mathrm{core}}(\mathcal{G}), \omega\_{\mathrm{core}}(\mathcal{G}))$. $\square$
 
 #### <span class="accent">— [Замечание VIII.2]</span>
 {: .courier #rem-VIII-2}
 
-Без условия копредельного порождения в $\mathbb{H}\_{core}$ есть меньшая подкоалгебра $\mathbb{F}\_{2} = \{0, 1\}$ (размерности 1): она является подкоалгеброй, поскольку $\alpha\_{0}(1) = 1 \otimes 1 \otimes 1$ и $\alpha\_{0}(0) = 0$, но её копредел равен $\mathbb{F}\_{2}$, а не $\mathbb{H}\_{core}$. В $\mathbb{H}\_{brunn}$ меньшими подкоалгебрами являются $\mathbb{F}\_{2}$ (не являющаяся копредельно-порождающей) и $B\_{6}/I$ (копредельно-порождающая размерности 2, с копределом $\mathrm{colim}\_{k} F^{k}(B\_{6}/I) = \mathbb{H}\_{brunn}$). Только в $\mathbb{H}\_{core}$ 64-мерная $\iota\_{0}(B\_{6})$ — минимальная копредельно-порождающая.
+Без условия копредельного порождения в $\mathbb{H}\_{\mathrm{core}}$ есть меньшая подкоалгебра $\mathbb{F}\_{2} = \{0, 1\}$ (размерности 1): она является подкоалгеброй, поскольку $\alpha\_{0}(1) = 1 \otimes 1 \otimes 1$ и $\alpha\_{0}(0) = 0$, но образ её коконуса равен $\mathbb{F}\_{2}$, а не $\mathbb{H}\_{\mathrm{core}}$. В $\mathbb{H}\_{\mathrm{brunn}}$ меньшими подкоалгебрами являются $\mathbb{F}\_{2}$ (не являющаяся копредельно-порождающей) и $B\_{6}/I$ (копредельно-порождающая размерности 2, с копределом $\mathrm{colim}\_{k} F^{k}(B\_{6}/I) = \mathbb{H}\_{\mathrm{brunn}}$). Только в $\mathbb{H}\_{\mathrm{core}}$ 64-мерная $\iota\_{0}(B\_{6})$ — единственная минимальная копредельно-порождающая подкоалгебра.
 
 #### <span class="accent">— [Теорема VIII.2]</span>
 {: .courier #thm-VIII-2}
 
-(а) $\mathcal{G}, \mathcal{G}' \in \mathfrak{P}\_{6}$ дают изоморфные коалгебры $(\mathbb{H}\_{core}(\mathcal{G}), \omega\_{core}(\mathcal{G})) \cong (\mathbb{H}\_{core}(\mathcal{G}'), \omega\_{core}(\mathcal{G}'))$ $\iff$ $\mathcal{G}' = \pi(\mathcal{G})$ для $\pi \in \mathrm{Sym}\_{\mathrm{ord}}(\mathcal{F})$.
+(а) Для $\mathcal{G}, \mathcal{G}^{\prime} \in \mathfrak{P}\_{6}$ коалгебры $(\mathbb{H}\_{\mathrm{core}}(\mathcal{G}), \omega\_{\mathrm{core}}(\mathcal{G})) \cong (\mathbb{H}\_{\mathrm{core}}(\mathcal{G}^{\prime}), \omega\_{\mathrm{core}}(\mathcal{G}^{\prime}))$ изоморфны $\iff$ презентации $\mathcal{G}$ и $\mathcal{G}^{\prime}$ сопряжены действием некоторой перестановки $\pi \in S\_{6}$ ($\pi \circ \theta\_{r}^{\mathcal{G}} = \theta\_{r}^{\mathcal{G}^{\prime}} \circ \pi$ для $r = 1, 2, 3$), причём стабилизатором конкретной презентации является $\mathrm{Sym}\_{\mathrm{ord}}(\mathcal{G})$ (реконструкция распадается на три уровня: внутреннее распознавание минимального $64$-мерного семени $C$, восстановление операции $\alpha\_{C}$ ограничением $\omega\_{\mathrm{core}}$ и восстановление шестицветной разметки с точностью до $\mathrm{Sym}\_{\mathrm{ord}}(\mathcal{G})$).
 
-(б) Класс $\mathfrak{P}\_{6}$ не сводится к единственному типу симметрии: для $\mathcal{F}$ из [Раздела I](#prt-I) $\mathrm{Sym}\_{\mathrm{ord}}(\mathcal{F}) = \{\mathrm{id}, P\_{3}\} \cong \mathbb{Z}\_{2}$, $P\_{3} = (1\,4)(2\,5)(3\,6)$; для $\mathcal{F}'$ ($1 \to 2\otimes 3\otimes 4$, $2 \to 1\otimes 3\otimes 5$, $3 \to 1\otimes 2\otimes 6$, $4 \to 1\otimes 2\otimes 3$, $5 \to 1\otimes 3\otimes 2$, $6 \to 4\otimes 5\otimes 1$) $\mathrm{Sym}\_{\mathrm{ord}}(\mathcal{F}') = \{\mathrm{id}\}$.
+(б) Класс $\mathfrak{P}\_{6}$ не сводится к единственному типу симметрии: для $\mathcal{F}$ из [\[Раздела I\]](#prt-I) $\mathrm{Sym}\_{\mathrm{ord}}(\mathcal{F}) = \{\mathrm{id}, s\} \cong \mathbb{Z}\_{2}$, $s = (1\,4)(2\,5)(3\,6)$; для $\mathcal{F}^{\prime}$ ($1 \to 2\otimes 3\otimes 4$, $2 \to 3\otimes 1\otimes 5$, $3 \to 1\otimes 4\otimes 6$, $4 \to 5\otimes 6\otimes 1$, $5 \to 6\otimes 4\otimes 2$, $6 \to 4\otimes 5\otimes 3$) имеем $\mathrm{Sym}\_{\mathrm{ord}}(\mathcal{F}^{\prime}) = \{\mathrm{id}\}$ и $\mathrm{Aut}(\mathbb{H}\_{\mathrm{core}}(\mathcal{F}^{\prime}), \omega\_{\mathrm{core}}(\mathcal{F}^{\prime})) = \{\mathrm{id}\}$.
 
 ***<span class="accent">Доказательство</span>***.
 
-(1) Изоморфизм коалгебр переводит единственную копредельно-порождающую минимальной размерности подкоалгебру $\iota\_{0}(B\_{6})$ в $\iota\_{0}'(B\_{6}')$ [\[Лемма VIII.1\]](#lem-VIII-1), откуда $\mathcal{F}' = \pi(\mathcal{F})$ для $\pi \in \mathrm{Sym}\_{\mathrm{ord}}(\mathcal{F})$ [\[Лемма VIII.1\]](#lem-VIII-1).
+(1) Изоморфизм коалгебр переводит единственную копредельно-порождающую минимальной размерности подкоалгебру $\iota\_{0}(B\_{6})$ в $\iota\_{0}^{\prime}(B\_{6}^{\prime})$ [\[Лемма VIII.1\]](#lem-VIII-1). Любой изоморфизм конечных булевых алгебр $B\_{6} \xrightarrow{\sim} B\_{6}^{\prime}$ индуцирован биекцией на их множествах атомов $\pi: \Sigma \xrightarrow{\sim} \Sigma^{\prime}$, которая при коммутировании с коалгебраической структурой даёт $\pi \circ \theta\_{r}^{\mathcal{G}} = \theta\_{r}^{\mathcal{G}^{\prime}} \circ \pi$ для $r = 1, 2, 3$ [\[Лемма VIII.1\]](#lem-VIII-1).
 
-Любой изоморфизм конечных булевых алгебр $B\_{6} \xrightarrow{\sim} B\_{6}'$ индуцирован биекцией на их множествах атомов $\Sigma \xrightarrow{\sim} \Sigma'$, которая при коммутировании с коалгебраической структурой даёт $\pi(\mathcal{F}) = \mathcal{F}'$.
+(2) Для $\mathcal{F}$ позиционная проекция $P\_{3}$ биективна, $P\_{1}$ и $P\_{2}$ пропускают координаты $\{3, 6\}$ и $\{1, 4\}$, а meet-подполурешётка $\mathrm{Im}(P\_{1}) \cup \mathrm{Im}(P\_{2})$ порождает все шесть единичных векторов ($(e\_{2}+e\_{3}) \wedge (e\_{1}+e\_{2}) = e\_{2}$, $(e\_{5}+e\_{6}) \wedge (e\_{4}+e\_{5}) = e\_{5}$ вместе с $e\_{1}, e\_{3}, e\_{4}, e\_{6}$), так что $\mathcal{F} \in \mathfrak{P}\_{6}$; перебор по инвариантным парам $s$ и уникальным свидетелям оставляет $\mathrm{Sym}\_{\mathrm{ord}}(\mathcal{F}) = \{\mathrm{id}, s\}$.
 
-(2) Для $\mathcal{F}$ перебор по инвариантным парам $P\_{3}$ и уникальным свидетелям $j\_{1} = 2$, $j\_{4} = 5$, $k\_{3} = 2$, $k\_{6} = 5$ оставляет $\{\mathrm{id}, P\_{3}\}$.
+(3) Для $\mathcal{F}^{\prime}$:
 
-(3) Для $\mathcal{F}'$:
+Шаг 1: отсутствие самоссылок и различие множителей проверяются по каждой строке; первый столбец $j^{\prime} = (2, 3, 1, 5, 6, 4) = (1\,2\,3)(4\,5\,6)$ и третий столбец $l^{\prime} = (4, 5, 6, 1, 2, 3) = (1\,4)(2\,5)(3\,6)$ биективны, тогда как второй столбец $k^{\prime} = (3, 1, 4, 6, 4, 5)$ пропускает координату $2$ ($\mathrm{Im}(k^{\prime}) = \{1, 3, 4, 5, 6\}$), откуда выполнены условия (в) и (г) [\[Определения VIII.1\]](#def-VIII-1).
 
-Шаг 1: отсутствие самоссылок и различие множителей — прямая проверка по каждой строке.
+Шаг 2: примитивность $M^{\prime 3} > 0$: прямое возведение матрицы инцидентности в куб даёт
 
-Шаг 2: сильная связность — из $1$ достижимы $\{2,3,4\}$, из них — $\{1,2,3,4,5,6\}$ (например, $4 \to 1, 2, 3$; $3 \to 6$; $2 \to 5$), значит все.
+$$
+M'^{3} = \begin{pmatrix} 2 & 5 & 5 & 8 & 3 & 4 \\ 6 & 1 & 5 & 4 & 7 & 4 \\ 5 & 3 & 3 & 6 & 4 & 6 \\ 7 & 1 & 3 & 4 & 6 & 6 \\ 3 & 5 & 3 & 8 & 2 & 6 \\ 3 & 3 & 6 & 6 & 6 & 3 \end{pmatrix} > 0.
+$$
 
-Шаг 3: свидетели: $l' = (4, 5, 6, 3, 2, 1)$ — все 6 значений различны, значит инъективность $\alpha\_{0}'$.
-
-Шаг 4: примитивность $M'^{3} > 0$: из $1$ за 1 шаг достижимы $\{2,3,4\}$, за 2 — $\{1,2,3,5,6\}$, за 3 — все $6$; из $2$ за 1 — $\{1,3,5\}$, за 2 — $\{1,2,3,4,6\}$, за 3 — все $6$; из $3$ за 1 — $\{1,2,6\}$, за 2 — $\{1,2,3,4,5\}$, за 3 — все $6$; из $4$ и $5$ за 1 — $\{1,2,3\}$, уже за 2 — все $6$, за 3 — все $6$; из $6$ за 1 — $\{1,4,5\}$, за 2 — $\{1,2,3,4\}$, за 3 — все $6$. Коммутирование с $j' = (2,1,1,1,1,4)$ и $k' = (3,3,2,2,3,5)$ фиксирует все 6 элементов, оставляя $\{\mathrm{id}\}$. $\square$
+Шаг 3: централизатор пары $(j^{\prime}, l^{\prime})$ в $S\_{6}$ состоит из шести перестановок $\{\mathrm{id}, j^{\prime}, j^{\prime 2}, l^{\prime}, j^{\prime}l^{\prime}, j^{\prime 2}l^{\prime}\}$. Коммутирование с $k^{\prime}$ сохраняет дополнение образа $\Sigma \setminus \mathrm{Im}(k^{\prime}) = \{2\}$, то есть требует $\pi(2) = 2$; из шести перестановок этому удовлетворяет только $\mathrm{id}$. Значит $\mathrm{Sym}\_{\mathrm{ord}}(\mathcal{F}^{\prime}) = \{\mathrm{id}\}$, а по [\[Лемме VIII.1\]](#lem-VIII-1) также $\mathrm{Aut}(\mathbb{H}\_{\mathrm{core}}(\mathcal{F}^{\prime}), \omega\_{\mathrm{core}}(\mathcal{F}^{\prime})) = \{\mathrm{id}\}$. $\square$
 
 #### <span class="accent">— [Теорема VIII.3]</span>
 {: .courier #thm-VIII-3}
 
-(а) Система I–VII допускает неизоморфные коалгебраические реализации ($\mathbb{Z}\_{2}$ для $\mathcal{F}$, $\{\mathrm{id}\}$ для $\mathcal{F}'$); ни одна не выделена внутренними средствами I–VII.
+(а) В классе $\mathfrak{P}\_{6}$ существуют неизоморфные коалгебраические реализации ($\mathbb{Z}\_{2}$ для $\mathcal{F}$, $\{\mathrm{id}\}$ для $\mathcal{F}^{\prime}$) над общим абстрактным булевым носителем $\mathrm{FreeBool}(\aleph\_{0})$; ни одна из них не выделяется внутренними средствами I–VII.
 
-(б) При $\mathcal{F}$ регенерация из $(\mathbb{H}\_{core}, \omega\_{core})$ оставляет $\mathbb{Z}\_{2}$-неоднозначность двух представителей ($\mathcal{G}$ и $P\_{3}(\mathcal{G})$).
+(б) При $\mathcal{F}$ регенерация из $(\mathbb{H}\_{\mathrm{core}}, \omega\_{\mathrm{core}})$ оставляет $\mathbb{Z}\_{2}$-неоднозначность двух способов маркированной идентификации восстановленного $64$-мерного семени, различающихся действием инволюции $s = (1\,4)(2\,5)(3\,6)$.
 
-(в) Факторизация по орбитам симметрий или идеалам даёт профиль $(\mathbb{Z}\_{2}, \{\mathrm{id}\}, \{\mathrm{id}\})$: на $B\_{6}$ — $\mathbb{Z}\_{2} = \langle P\_{3}\rangle$; на $B\_{3} = B\_{6}/J\_{\mathrm{sym}}$ ($J\_{\mathrm{sym}} = \langle x\_{1}+x\_{4}, x\_{2}+x\_{5}, x\_{3}+x\_{6}\rangle$) — $\{\mathrm{id}\}$; на $B\_{6}/I \cong \mathbb{F}\_{2} \times \mathbb{F}\_{2}$ — $\{\mathrm{id}\}$. Снятие биполярности в $\mathbf{BoolAlg}$ ($\mathbb{F}\_{2} \times \mathbb{F}\_{2} \twoheadrightarrow \mathbb{F}\_{2}$) возможно только как одна из двух координатных проекций, что уничтожает один из полюсов многообразия $V(I) = \{\mathbf{0}, \mathbf{1}\}$, а склейка обоих полюсов обращает булеву алгебру в вырожденное нулевое кольцо $\{0\}$.
+(в) На иерархии носителей $(B\_{6}, B\_{3}, B\_{6}/I)$ действует структурный компромисс между памятью об артикуляции и устранением симметрии с профилем автоморфизмов $(\mathbb{Z}\_{2}, \{\mathrm{id}\}, \{\mathrm{id}\})$: на $B\_{6}$ — $\mathbb{Z}\_{2} = \langle s \rangle$; на $B\_{3} = B\_{6}/J\_{\mathrm{sym}}$ ($J\_{\mathrm{sym}} = \langle x\_{1}+x\_{4}, x\_{2}+x\_{5}, x\_{3}+x\_{6}\rangle$) — $\{\mathrm{id}\}$ ценой утраты шестицветной артикуляции; на $B\_{6}/I \cong \mathbb{F}\_{2} \times \mathbb{F}\_{2}$ — $\{\mathrm{id}\}$ ценой стирания индивидуальных различий.
+
+Более того, для исходной презентации $\mathcal{F}$ ни одно $\Phi\_{\mathcal{F}}$-замкнутое подмножество $Z \subseteq V$ ($\{\mathbf{0}, \mathbf{1}\} \subseteq Z$, $\Phi\_{\mathcal{F}}(Z^{3}) \subseteq Z$), на котором попарно различны ограничения всех шести координатных функций $x\_{1}\mid\_{Z}, \dots, x\_{6}\mid\_{Z}$, не допускает тривиальной группы коалгебраических автоморфизмов $\mathrm{Aut}(\mathbb{F}\_{2}^{Z}, \alpha\_{Z}) = \{\mathrm{id}\}$. Снятие биполярности в $\mathbf{BoolAlg}$ ($\mathbb{F}\_{2} \times \mathbb{F}\_{2} \twoheadrightarrow \mathbb{F}\_{2}$) возможно только как одна из двух координатных проекций, что уничтожает один из полюсов многообразия $V(I) = \{\mathbf{0}, \mathbf{1}\}$, а склейка обоих полюсов обращает булеву алгебру в вырожденное нулевое кольцо $\{0\}$.
 
 ***<span class="accent">Доказательство</span>***.
 
-(1) Презентация $\mathcal{F}$ удовлетворяет условиям $\mathfrak{P}\_{6}$ по [\[Определению I.2\]](#def-I-2), [\[Лемме III.1\]](#lem-III-1) и [\[Определению VI.1\]](#def-VI-1).
-
-$\mathcal{F}'$ — по [\[Теореме VIII.2\]](#thm-VIII-2).
+(1) Принадлежность $\mathcal{F}$ и $\mathcal{F}^{\prime}$ классу $\mathfrak{P}\_{6}$ установлена в [\[Теореме VIII.2\]](#thm-VIII-2).
 
 (2) Прямое следствие [\[Лемма VIII.1\]](#lem-VIII-1).
 
-(3) Рассмотрим уровни $B\_{3}$ и $B\_{6}/I$.
+(3) Уровень $B\_{3}$.
 
-Уровень $B\_{3}$.
+Идеал $J\_{\mathrm{sym}}$ — коидеал: $\alpha\_{0}(x\_{1} + x\_{4}) = x\_{2}\otimes x\_{3}\otimes x\_{4} + x\_{5}\otimes x\_{6}\otimes x\_{1}$; в $B\_{3}^{\otimes 3}$ (где $x\_{1} = x\_{4} = a$, $x\_{2} = x\_{5} = b$, $x\_{3} = x\_{6} = c$) это $b\otimes c\otimes a + b\otimes c\otimes a = 0$, значит $\alpha\_{0}(x\_{1}+x\_{4}) \in J\_{\mathrm{sym}}^{[3]}$; аналогично $\alpha\_{0}(x\_{2}+x\_{5}) = a\otimes c\otimes b + a\otimes c\otimes b = 0$ и $\alpha\_{0}(x\_{3}+x\_{6}) = a\otimes b\otimes c + a\otimes b\otimes c = 0$.
 
-— Идеал $J\_{\mathrm{sym}}$ — коидеал: $\alpha\_{0}(x\_{1} + x\_{4}) = x\_{2}\otimes x\_{3}\otimes x\_{4} + x\_{5}\otimes x\_{6}\otimes x\_{1}$; в $B\_{3}^{\otimes 3}$ (где $x\_{1} = x\_{4} = a$, $x\_{2} = x\_{5} = b$, $x\_{3} = x\_{6} = c$) это $b\otimes c\otimes a + b\otimes c\otimes a = 0$, значит $\alpha\_{0}(x\_{1}+x\_{4}) \in J\_{\mathrm{sym}}^{[3]}$; аналогично $\alpha\_{0}(x\_{2}+x\_{5}) = a\otimes c\otimes b + a\otimes c\otimes b = 0$ и $\alpha\_{0}(x\_{3}+x\_{6}) = a\otimes b\otimes c + a\otimes b\otimes c = 0$.
+Индуцированное $\alpha\_{\mathrm{sym}}: B\_{3} \to B\_{3}^{\otimes 3}$: $\alpha\_{\mathrm{sym}}(a) = b\otimes c\otimes a$, $\alpha\_{\mathrm{sym}}(b) = a\otimes c\otimes b$, $\alpha\_{\mathrm{sym}}(c) = a\otimes b\otimes c$. На спектральных точках $v = (v\_{a}, v\_{b}, v\_{c}) \in \mathbb{F}\_{2}^{3}$ позиционные проекции имеют вид $P\_{1}(v) = (v\_{b}, v\_{a}, v\_{a})$, $P\_{2}(v) = (v\_{c}, v\_{c}, v\_{b})$ и $P\_{3}(v) = (v\_{a}, v\_{b}, v\_{c}) = v$. Здесь $P\_{3}$ биективна, а meet-подполурешётка, порождённая $\mathrm{Im}(P\_{1}) \cup \mathrm{Im}(P\_{2}) = \{000, 011, 100, 001, 110\}$, содержит все три единичных вектора: $e\_{a} = 100$, $e\_{c} = 001$ и $e\_{b} = 011 \wedge 110 = 010$.
 
-— Индуцированное $\alpha\_{\mathrm{sym}}: B\_{3} \to B\_{3}^{\otimes 3}$: $\alpha\_{\mathrm{sym}}(a) = b\otimes c\otimes a$, $\alpha\_{\mathrm{sym}}(b) = a\otimes c\otimes b$, $\alpha\_{\mathrm{sym}}(c) = a\otimes b\otimes c$.
+Повторяя шаги 1—4 доказательства [\[Леммы VIII.1\]](#lem-VIII-1) (для $A\_{i} = \{y \in \mathbb{F}\_{2}^{3} : y\_{i} = 1\}$ мощности $4 \le 2^{3-q} \implies q = 1$), получаем, что любая сплетающая биекция $\psi: \mathbb{F}\_{2}^{3} \xrightarrow{\sim} \mathbb{F}\_{2}^{3}$ индуцируется перестановкой трёх координат $\pi \in S\_{3}$, сохраняющей оба множества $\mathrm{Im}(P\_{1}) = \{000, 011, 100\}$ и $\mathrm{Im}(P\_{2}) = \{000, 001, 110\}$. Общий стабилизатор этих двух множеств в $S\_{3}$ состоит исключительно из тождественной перестановки, откуда $\mathrm{Aut}(B\_{3}, \alpha\_{\mathrm{sym}}) = \{\mathrm{id}\}$.
 
-— Автоморфизмы: $(a\,b)^{\otimes 3}(a\otimes b\otimes c) = b\otimes a\otimes c \neq \alpha\_{\mathrm{sym}}(c) = a\otimes b\otimes c$; $(a\,c)$, $(b\,c)$ аналогично; 3-циклы $(a\,b\,c)$ дают $(a\,b\,c)^{\otimes 3}(b\otimes c\otimes a) = c\otimes a\otimes b \neq \alpha\_{\mathrm{sym}}(b) = a\otimes c\otimes b$; аналогично $(a\,c\,b)$. Единственный — $\{\mathrm{id}\}$.
+(4) Уровень $B\_{6}/I$ и запрет на промежуточные факторы с сохранением шести цветов.
 
-Уровень $B\_{6}/I$.
+Атомы $B\_{6}/I$ обозначим $e\_{\mathbf{0}}, e\_{\mathbf{1}}$ (индикаторы точек $\mathbf{0}, \mathbf{1}$). $\bar\alpha\_{0}(e\_{\mathbf{1}}) = e\_{\mathbf{1}} \otimes e\_{\mathbf{1}} \otimes e\_{\mathbf{1}}$ (моном), $\bar\alpha\_{0}(e\_{\mathbf{0}}) = 1 - e\_{\mathbf{1}} \otimes e\_{\mathbf{1}} \otimes e\_{\mathbf{1}}$ (сумма 7 атомов). Инверсия $\tau: e\_{\mathbf{0}} \leftrightarrow e\_{\mathbf{1}}$ не сплетает $\bar\alpha\_{0}$, откуда $\mathrm{Aut}(B\_{6}/I, \bar\alpha\_{0}) = \{\mathrm{id}\}$.
 
-— Атомы $B\_{6}/I$ обозначим $e\_{\mathbf{0}}, e\_{\mathbf{1}}$ (индикаторы точек $\mathbf{0}, \mathbf{1}$). $\bar\alpha\_{0}(e\_{\mathbf{1}}) = e\_{\mathbf{1}} \otimes e\_{\mathbf{1}} \otimes e\_{\mathbf{1}}$ (моном), $\bar\alpha\_{0}(e\_{\mathbf{0}}) = 1 - e\_{\mathbf{1}} \otimes e\_{\mathbf{1}} \otimes e\_{\mathbf{1}}$ (сумма 7 атомов).
-
-— Инверсия $\tau: e\_{\mathbf{0}} \leftrightarrow e\_{\mathbf{1}}$ на $B\_{6}/I$: $\bar\alpha\_{0}(\tau(e\_{\mathbf{1}})) = \bar\alpha\_{0}(e\_{\mathbf{0}}) = 1 - e\_{\mathbf{1}} \otimes e\_{\mathbf{1}} \otimes e\_{\mathbf{1}}$, тогда как $\tau^{\otimes 3}(\bar\alpha\_{0}(e\_{\mathbf{1}})) = \tau^{\otimes 3}(e\_{\mathbf{1}} \otimes e\_{\mathbf{1}} \otimes e\_{\mathbf{1}}) = e\_{\mathbf{0}} \otimes e\_{\mathbf{0}} \otimes e\_{\mathbf{0}}$. В $(B\_{6}/I)^{\otimes 3}$: первое — сумма 7 атомов, второе — один атом $e\_{(\mathbf{0},\mathbf{0},\mathbf{0})}$; различны.
-
-Значит $\mathrm{Aut}(B\_{6}/I, \bar\alpha\_{0}) = \{\mathrm{id}\}$.
+Далее, для презентации $\mathcal{F}$ третья позиционная проекция совпадает с инволюцией $P\_{3}(z) = s(z)$, откуда $\Phi\_{\mathcal{F}}(\mathbf{1}, \mathbf{1}, z) = s(z)$ для всех $z \in V$. Если $\{\mathbf{0}, \mathbf{1}\} \subseteq Z \subseteq V$ и $\Phi\_{\mathcal{F}}(Z^{3}) \subseteq Z$, то для всякого $z \in Z$ выполнено $s(z) = \Phi\_{\mathcal{F}}(\mathbf{1}, \mathbf{1}, z) \in Z$, так что $s(Z) = Z$ и ограничение $s\mid\_{Z}$ задаёт автоморфизм тернарной операции на $Z$, а двойственно — автоморфизм коалгебры $(\mathbb{F}\_{2}^{Z}, \alpha\_{Z})$. Если $s\mid\_{Z} = \mathrm{id}\_{Z}$, то $z\_{1} = z\_{4}$, $z\_{2} = z\_{5}$, $z\_{3} = z\_{6}$ для всех $z \in Z$, то есть $x\_{1}\mid\_{Z} = x\_{4}\mid\_{Z}$, $x\_{2}\mid\_{Z} = x\_{5}\mid\_{Z}$ и $x\_{3}\mid\_{Z} = x\_{6}\mid\_{Z}$, вопреки попарной различности шести координатных функций на $Z$.
 
 (5) В обоих случаях фактор-морфизмы не обратимы, информация о $\mathcal{F}$ стирается. В категории $\mathbf{BoolAlg}$ единственными собственными нетривиальными факторами $B\_{6}/I \cong \mathbb{F}\_{2}\times\mathbb{F}\_{2}$ являются координатные проекции $\pi\_{\mathbf{0}}(u, v) = u$ (идеал $\langle e\_{\mathbf{1}}\rangle$, оставляющий только полюс $V = \{\mathbf{0}\}$) и $\pi\_{\mathbf{1}}(u, v) = v$ (идеал $\langle e\_{\mathbf{0}}\rangle$, оставляющий только полюс $V = \{\mathbf{1}\}$), каждая из которых уничтожает биполярность многообразия $V(I)$; склейка же обоих полюсов ($e\_{\mathbf{0}} + e\_{\mathbf{1}} = 0$ при $e\_{\mathbf{0}} + e\_{\mathbf{1}} = 1$) влечёт $1 = 0$, превращая алгебру в вырожденное нулевое кольцо $\{0\}$. $\square$
 
 #### <span class="accent">— [Следствие VIII.1]</span>
 {: .courier #cor-VIII-1}
 
-Выбор $\mathcal{G} = (\Sigma, \mathcal{F})$ (Искусственная артикуляция, [Раздел I](#prt-I)) получает внутреннее структурное обоснование: открытость начального звена не является внешним дефектом формализма, а следует из двух теорем: невозможности беспрезентационного начала [\[Теорема VIII.1\]](#thm-VIII-1) и неустранимой неоднозначности при $\mathcal{F}$ [\[Теорема VIII.3\]](#thm-VIII-3).
+Выбор $\mathcal{G} = (\Sigma, \mathcal{F}) \in \mathfrak{P}\_{6}$ (Искусственная артикуляция, [\[Раздел I\]](#prt-I)) получает внутреннее структурное обоснование как неизбежность первичного выбора артикуляции и его неустранимая неоднозначность: рекурсивная коалгебра распознаёт собственное $64$-мерное порождающее семя и восстанавливает $\mathcal{G}$ с точностью до $\mathrm{Sym}\_{\mathrm{ord}}(\mathcal{F})$, но принцип отбора единственной презентации из класса $\mathfrak{P}\_{6}$ не содержится в аксиомах рекурсивной конструкции (невозможность беспрезентационного старта на $\mathrm{FreeBool}(\aleph\_{0})$ по [\[Теореме VIII.1\]](#thm-VIII-1) и вариативность и компромисс между памятью и симметрией в [\[Теореме VIII.2\]](#thm-VIII-2) и [\[Теореме VIII.3\]](#thm-VIII-3)).
 
 ***<span class="accent">Доказательство</span>***.
 
-Непосредственно [\[Теорема VIII.1\]](#thm-VIII-1) (без выбора $\mathcal{G} \in \mathfrak{P}\_{6}$ динамика I–VI не определена) и [\[Теорема VIII.3\]](#thm-VIII-3) (неустранимая неоднозначность или потеря $\mathcal{F}$ при факторизации). $\square$
+Непосредственно [\[Теорема VIII.1\]](#thm-VIII-1) (без выбора $\mathcal{G} \in \mathfrak{P}\_{6}$ динамика I–VI не определена) и [\[Теорема VIII.2\]](#thm-VIII-2)—[\[Теорема VIII.3\]](#thm-VIII-3) (неустранимая $\mathbb{Z}\_{2}$-неоднозначность при $\mathcal{F}$ или стирание $\mathcal{F}$ при факторизации). $\square$
 
 ---
-
-#### <span class="accent">— [Интуитивное описание VIII]</span>
-{: .courier}
-
-**1. <span class="accent">С чего начали и почему</span>?**
-
-С цепи I–VII, оставившей открытое звено — выбор $\mathcal{G} = (\Sigma, \mathcal{F})$ (искусственная артикуляция). Формализм не запрещает рассмотреть класс $\mathfrak{P}\_{6}$ всевозможных презентаций.
-
-**2. <span class="accent">Какие шаги выполнили</span>?**
-
-(а) Определили класс $\mathfrak{P}\_{6}$ [\[Определение VIII.1\]](#def-VIII-1); зафиксировали $(6,3)$ как выбор [\[Замечание VIII.1\]](#rem-VIII-1).
-
-(б) Доказали: невозможность беспрезентационного старта через $\omega\_{\mathrm{deg}} = \varepsilon\cdot(1\otimes 1\otimes 1)$ [\[Теорема VIII.1\]](#thm-VIII-1); единственность минимальной подкоалгебры (с проверкой $\iota\_{0}(B\_{6})$ — подкоалгебра) и $\mathrm{Aut} \cong \mathrm{Sym}\_{\mathrm{ord}}(\mathcal{F})$ через сохранение порядка (для любой $\mathcal{G} \in \mathfrak{P}\_{6}$) [\[Лемма VIII.1\]](#lem-VIII-1); вариативность $\mathbb{Z}\_{2}$ vs $\{\mathrm{id}\}$, проверка $M'^{3} > 0$ для $\mathcal{F}'$ [\[Теорема VIII.2\]](#thm-VIII-2); trade-off с профилем $(\mathbb{Z}\_{2}, \{\mathrm{id}\}, \{\mathrm{id}\})$, коидеал $J\_{\mathrm{sym}}$, явная $\alpha\_{\mathrm{sym}}$ [\[Теорема VIII.3\]](#thm-VIII-3); структурное обоснование [\[Следствие VIII.1\]](#cor-VIII-1).
-
-**3. <span class="accent">К чему пришли</span>?**
-
-$(\mathbb{H}\_{core}(\mathcal{G}), \omega\_{core}(\mathcal{G}))$ определяется $\mathcal{G} \in \mathfrak{P}\_{6}$ с точностью до $\mathrm{Sym}\_{\mathrm{ord}}(\mathcal{F})$. Для $\mathcal{F}$ — $\mathbb{Z}\_{2}$-неоднозначность; для $\mathcal{F}'$ — однозначность. Факторизация по орбитам даёт тривиальную группу, но стирает $\mathcal{F}$.
-
-**4. <span class="accent">Что это значит сейчас</span>?**
-
-Выбор $\mathcal{G}$ получает внутреннее обоснование: его открытость — следствие структуры.
