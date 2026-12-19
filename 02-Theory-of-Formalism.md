@@ -74,7 +74,11 @@ next_color: "#162f5c"
 #### <span class="accent">— [Определение IX.4]</span>
 {: .courier #def-IX-4}
 
-Модулем новых нелокальных обструкций масштаба $k \ge 1$ называется множество пар локально согласованных срезов радиуса не выше $k$ (с максимальной глубиной ровно $k$): $\Delta\_{k}(\mathcal{F}\_{1}, \mathcal{F}\_{2}) := \{(\tau\_{1}, \tau\_{2}) \in \mathrm{Im}(D\_{k} \circ R\_{k+1}, \mathcal{F}\_{2})^{2} \mid \max(\mathrm{depth}(\tau\_{1}), \mathrm{depth}(\tau\_{2})) = k,\ \mathrm{obs}(\tau\_{1}, \tau\_{2}) \in \mathcal{F}\_{2} \setminus \mathcal{F}\_{1}\}$.
+Модулем новых нелокальных обструкций масштаба $k \ge 1$ называется множество пар локально согласованных срезов радиуса не выше $k$ (с максимальной глубиной ровно $k$):
+
+$$
+\Delta_{k}(\mathcal{F}_{1}, \mathcal{F}_{2}) := \{(\tau_{1}, \tau_{2}) \in \mathrm{Im}(D_{k} \circ R_{k+1}, \mathcal{F}_{2})^{2} \mid \max(\mathrm{depth}(\tau_{1}), \mathrm{depth}(\tau_{2})) = k,\ \mathrm{obs}(\tau_{1}, \tau_{2}) \in \mathcal{F}_{2} \setminus \mathcal{F}_{1}\}
+$$
 
 Каждый элемент $(\tau\_{1}, \tau\_{2}) \in \Delta\_{k}(\mathcal{F}\_{1}, \mathcal{F}\_{2})$ представляет собой пару патчей, достигающих горизонта $k$, которые по отдельности встраиваются в разрешённые окрестности радиуса $\le k + 1$ при фильтре $\mathcal{F}\_{2}$ и совместно склеиваются при $\mathcal{F}\_{1}$ ($\tau\_{1} \cdot \tau\_{2} \in \mathcal{T}\_{k+1}(\mathcal{F}\_{1})$), но не допускают совместного склеивания в единый терм при фильтре $\mathcal{F}\_{2}$ ($\tau\_{1} \cdot \tau\_{2} \notin \mathcal{T}\_{k+1}(\mathcal{F}\_{2})$, поскольку $\mathrm{obs}(\tau\_{1}, \tau\_{2}) \in \mathcal{F}\_{2} \setminus \mathcal{F}\_{1}$).
 
@@ -96,8 +100,6 @@ next_color: "#162f5c"
 
 Оператор левой упаковки определяется как $\Psi: \mathcal{M} \to \mathcal{M}$, $\Psi(x) := a \cdot x$, а его $m$-я итерация задаётся рекурсивно: $\Psi^{0}(x) := x$, $\Psi^{m+1}(x) := a \cdot \Psi^{m}(x)$.
 
-После установления сильной нормализации и конфлюэнтности в [\[Теореме IX.1\]](#thm-IX-1) наблюдаемая функция $\mathrm{obs}: \mathcal{M} \times \mathcal{M} \to \{\Omega\_{1}, \Omega\_{4}\} \subset \Omega\_{\mathrm{dyn}}$ сопоставляет паре $(\tau\_{1}, \tau\_{2})$ режим единственной нормальной формы терма $\tau\_{1} \cdot \tau\_{2}$ в системе $\mathcal{R}$ ($\Omega\_{4}$ при редукции к $e$ и $\Omega\_{1}$ при стабилизации в нормальной форме, отличной от $e$).
-
 #### <span class="accent">— [Замечание IX.1]</span>
 {: .courier #rem-IX-1}
 
@@ -112,7 +114,9 @@ next_color: "#162f5c"
 
 ***<span class="accent">Доказательство</span>***.
 
-(1) Каждое применение $\mathrm{(R1)}$, $\mathrm{(R2)}$ или $\mathrm{(Abs)}$ строго уменьшает функцию сложности $c(\tau)$ (число атомарных листьев терма из $\{a, b, c, e\}$) минимум на $1$: для $\mathrm{(R1)}$ имеем $3 \to 1$; для $\mathrm{(R2)}$ — $c(\tau\_{1}) + c(\tau\_{2}) + 2 \to c(\tau\_{1}) + c(\tau\_{2}) + 1$; для $\mathrm{(Abs)}$ — $c(x) + 1 \to 1$. Это гарантирует обрыв любой последовательности редукций терма $\tau$ не более чем за $c(\tau)$ шагов.
+(1) Каждое применение $\mathrm{(R1)}$, $\mathrm{(R2)}$ или $\mathrm{(Abs)}$ строго уменьшает функцию сложности $c(\tau)$ (число атомарных листьев терма из $\{a, b, c, e\}$) минимум на $1$: для $\mathrm{(R1)}$ имеем $3 \to 1$; для $\mathrm{(R2)}$ — $c(\tau\_{1}) + c(\tau\_{2}) + 2 \to c(\tau\_{1}) + c(\tau\_{2}) + 1$; для $\mathrm{(Abs)}$ — $c(x) + 1 \to 1$.
+
+Это гарантирует обрыв любой последовательности редукций терма $\tau$ не более чем за $c(\tau)$ шагов.
 
 (2) Проверим локальную конфлюэнтность по критическим парам: перекрытия редексов $\mathrm{(R1)}$ и $\mathrm{(R2)}$ на одном корне отсутствуют, поскольку их левые части имеют несовместимые скобочные формы ($(a \cdot b) \cdot c$ и $(a \cdot \tau\_{1}) \cdot (a \cdot \tau\_{2})$); вложенные редексы $\mathrm{(R1)}$ или $\mathrm{(Abs)}$ внутри подстановок $\tau\_{1}, \tau\_{2}$ правила $\mathrm{(R2)}$ разрешаются поглощением (обе ветви приводятся к $e$).
 
@@ -120,12 +124,22 @@ next_color: "#162f5c"
 
 (3) По лемме Ньюмана каждый терм имеет единственную нормальную форму. $\square$
 
+После установления сильной нормализации и конфлюэнтности [\[Теорема IX.1\]](#thm-IX-1) наблюдаемая функция $\mathrm{obs}: \mathcal{M} \times \mathcal{M} \to \{\Omega\_{1}, \Omega\_{4}\} \subset \Omega\_{\mathrm{dyn}}$ сопоставляет паре $(\tau\_{1}, \tau\_{2})$ режим единственной нормальной формы терма $\tau\_{1} \cdot \tau\_{2}$ в системе $\mathcal{R}$ ($\Omega\_{4}$ при редукции к $e$ и $\Omega\_{1}$ при стабилизации в нормальной форме, отличной от $e$).
+
 #### <span class="accent">— [Лемма IX.3]</span>
 {: .courier #lem-IX-3}
 
 Пусть $\mathcal{M} = \mathcal{T}(\mathcal{M}\_{0} \cup \{e\})$ — свободная термовая система переписывания с поглощающим по правилам редукции элементом $e$, $\Psi: \mathcal{M} \to \mathcal{M}$ — оператор упаковки, строго увеличивающий глубину на единицу ($\mathrm{depth}(\Psi(t)) = \mathrm{depth}(t) + 1$), а $p, q \in \mathcal{M}$ — базовые термы с $k\_{0} := \max(\mathrm{depth}(p), \mathrm{depth}(q)) \ge 1$.
 
-Предположим, что при переходе фильтров $\mathcal{F}\_{1} \subset \mathcal{F}\_{2}$ с $\Omega\_{4} \in \mathcal{F}\_{2} \setminus \mathcal{F}\_{1}$ выполнены четыре условия: (1) устойчивая совместимость упаковки с произведением: $\Psi^{m}(x) \cdot \Psi^{m}(y) \twoheadrightarrow \Psi^{m}(x \cdot y)$ для всех $x, y \in \mathcal{M}$ и $m \ge 0$; (2) сохранение поглощающего исхода: $\Psi(e) \twoheadrightarrow e$; (3) базовая коллизия: $p \cdot q \twoheadrightarrow e$; (4) индивидуальная встраиваемость: для каждого $m \ge 0$ на горизонте $k\_{m} := k\_{0} + m$ выполнено $\Psi^{m}(p) \in D\_{k\_{m}}^{L}(R\_{k\_{m}+1}(\mathcal{T}\_{k\_{m}+1}(\mathcal{F}\_{2}) \setminus \mathcal{T}\_{0}(\mathcal{F}\_{2})))$ и $\Psi^{m}(q) \in D\_{k\_{m}}^{R}(R\_{k\_{m}+1}(\mathcal{T}\_{k\_{m}+1}(\mathcal{F}\_{2}) \setminus \mathcal{T}\_{0}(\mathcal{F}\_{2})))$. Тогда $(\Psi^{m}(p), \Psi^{m}(q)) \in \Delta\_{k\_{m}}(\mathcal{F}\_{1}, \mathcal{F}\_{2}) \neq \varnothing$ для всех $m \ge 0$.
+Предположим, что при переходе фильтров $\mathcal{F}\_{1} \subset \mathcal{F}\_{2}$ с $\Omega\_{4} \in \mathcal{F}\_{2} \setminus \mathcal{F}\_{1}$ выполнены четыре условия:
+
+(а) Устойчивая совместимость упаковки с произведением: $\Psi^{m}(x) \cdot \Psi^{m}(y) \twoheadrightarrow \Psi^{m}(x \cdot y)$ для всех $x, y \in \mathcal{M}$ и $m \ge 0$.
+
+(б) Сохранение поглощающего исхода: $\Psi(e) \twoheadrightarrow e$.
+
+(в) Базовая коллизия: $p \cdot q \twoheadrightarrow e$.
+
+(г) Индивидуальная встраиваемость: для каждого $m \ge 0$ на горизонте $k\_{m} := k\_{0} + m$ выполнено $\Psi^{m}(p) \in D\_{k\_{m}}^{L}(R\_{k\_{m}+1}(\mathcal{T}\_{k\_{m}+1}(\mathcal{F}\_{2}) \setminus \mathcal{T}\_{0}(\mathcal{F}\_{2})))$ и $\Psi^{m}(q) \in D\_{k\_{m}}^{R}(R\_{k\_{m}+1}(\mathcal{T}\_{k\_{m}+1}(\mathcal{F}\_{2}) \setminus \mathcal{T}\_{0}(\mathcal{F}\_{2})))$. Тогда $(\Psi^{m}(p), \Psi^{m}(q)) \in \Delta\_{k\_{m}}(\mathcal{F}\_{1}, \mathcal{F}\_{2}) \neq \varnothing$ для всех $m \ge 0$.
 
 ***<span class="accent">Доказательство</span>***.
 
@@ -156,9 +170,9 @@ next_color: "#162f5c"
 
 Для барьерной системы $\mathcal{R}\_{3}^{\ast} = \{\mathrm{(R1)}, \mathrm{(R2)}, \mathrm{(R3^{\ast})}, \mathrm{(Abs)}\}$ [\[Определение IX.6\]](#def-IX-6) при фильтре $\mathcal{F}\_{3} = \{\Omega\_{4}, \Omega\_{3}\}$ выполняются два утверждения:
 
-(а) система $\mathcal{R}\_{3}^{\ast}$ сильно нормализуема и глобально конфлюэнтна;
+(а) Система $\mathcal{R}\_{3}^{\ast}$ сильно нормализуема и глобально конфлюэнтна.
 
-(б) башня нелокальных обструкций схлопывается на всех масштабах: $\Delta\_{k}(\varnothing, \mathcal{F}\_{3}) = \varnothing$ для всех $k \ge 1$.
+(б) Башня нелокальных обструкций схлопывается на всех масштабах: $\Delta\_{k}(\varnothing, \mathcal{F}\_{3}) = \varnothing$ для всех $k \ge 1$.
 
 ***<span class="accent">Доказательство</span>***.
 
@@ -171,11 +185,11 @@ next_color: "#162f5c"
 #### <span class="accent">— [Замечание IX.2]</span>
 {: .courier #rem-IX-2}
 
-Сопоставление [\[Следствия IX.1\]](#cor-IX-1) и [\[Теоремы IX.2\]](#thm-IX-2) выявляет различие двух структурных режимов запрета:
+[\[Следствие IX.1\]](#cor-IX-1) и [\[Теорема IX.2\]](#thm-IX-2) при сопоставлении выявляют различие двух структурных режимов запрета:
 
-(а) запрет композиции (система $\mathcal{R}$ при $\mathcal{F}\_{2} = \{\Omega\_{4}\}$) оставляет оба фрагмента $U\_{m}, V\_{m}$ и носитель упаковки $a$ индивидуально допустимыми, но запрещает их совместное соединение, благодаря чему нелокальная обструкция воспроизводится на всех масштабах $\Delta\_{1+m} \neq \varnothing$;
+(а) Запрет композиции (система $\mathcal{R}$ при $\mathcal{F}\_{2} = \{\Omega\_{4}\}$) оставляет оба фрагмента $U\_{m}, V\_{m}$ и носитель упаковки $a$ индивидуально допустимыми, но запрещает их совместное соединение, благодаря чему нелокальная обструкция воспроизводится на всех масштабах $\Delta\_{1+m} \neq \varnothing$.
 
-(б) запрет носителя (барьерная система $\mathcal{R}\_{3}^{\ast}$) исключает сам генератор упаковки $a$ из базового допустимого слоя $\mathcal{T}\_{0}(\mathcal{F}\_{3})$, обрушивая канал воспроизводства рассматриваемой башни.
+(б) Запрет носителя (барьерная система $\mathcal{R}\_{3}^{\ast}$) исключает сам генератор упаковки $a$ из базового допустимого слоя $\mathcal{T}\_{0}(\mathcal{F}\_{3})$, обрушивая канал воспроизводства рассматриваемой башни.
 
 #### <span class="accent">— [Следствие IX.2]</span>
 {: .courier #cor-IX-2}
@@ -193,7 +207,15 @@ next_color: "#162f5c"
 #### <span class="accent">— [Определение IX.7]</span>
 {: .courier #def-IX-7}
 
-Для радиуса $k$, при котором $\mathcal{T}\_{k}(\mathcal{F}) \neq \varnothing$ [\[Определение IX.3\]](#def-IX-3), хиральные модальности вынужденности определяются относительно всех разрешённых конфигураций радиуса не выше $k$ как $\Box\_{k}^{L}(\mathcal{F}) := \{p \in \mathcal{T}\_{k}(\mathcal{F}) \mid \forall\sigma \in \mathcal{T}\_{k}(\mathcal{F}),\ \mathrm{obs}(p, \sigma) \notin \mathcal{F}\}$ и $\Box\_{k}^{R}(\mathcal{F}) := \{p \in \mathcal{T}\_{k}(\mathcal{F}) \mid \forall\sigma \in \mathcal{T}\_{k}(\mathcal{F}),\ \mathrm{obs}(\sigma, p) \notin \mathcal{F}\}$.
+Для радиуса $k$, при котором $\mathcal{T}\_{k}(\mathcal{F}) \neq \varnothing$ [\[Определение IX.3\]](#def-IX-3), хиральные модальности вынужденности определяются относительно всех разрешённых конфигураций радиуса не выше $k$ как:
+
+$$
+\Box_{k}^{L}(\mathcal{F}) := \{p \in \mathcal{T}_{k}(\mathcal{F}) \mid \forall\sigma \in \mathcal{T}_{k}(\mathcal{F}),\ \mathrm{obs}(p, \sigma) \notin \mathcal{F}\}
+$$
+
+$$
+\Box_{k}^{R}(\mathcal{F}) := \{p \in \mathcal{T}_{k}(\mathcal{F}) \mid \forall\sigma \in \mathcal{T}_{k}(\mathcal{F}),\ \mathrm{obs}(\sigma, p) \notin \mathcal{F}\}
+$$
 
 Конфигурации из $\mathcal{T}\_{k}(\mathcal{F})$, теряющие универсальную совместимость хотя бы с одной стороны, образуют открытый зазор $G\_{k}(\mathcal{F}) := \mathcal{T}\_{k}(\mathcal{F}) \setminus (\Box\_{k}^{L}(\mathcal{F}) \cap \Box\_{k}^{R}(\mathcal{F}))$; конфигурации глубины не выше $k$, не принадлежащие $\mathcal{T}\_{k}(\mathcal{F})$, составляют зону запрета $\bot\_{k}(\mathcal{F}) := \{\tau \in \mathcal{M} \mid \mathrm{depth}(\tau) \le k\} \setminus \mathcal{T}\_{k}(\mathcal{F})$.
 
@@ -202,25 +224,35 @@ next_color: "#162f5c"
 
 При увеличении радиуса $k \mapsto k + 1$ зона запрета $\bot\_{k}(\mathcal{F})$ [\[Определение IX.7\]](#def-IX-7) монотонно не убывает ($\bot\_{k}(\mathcal{F}) \subseteq \bot\_{k+1}(\mathcal{F})$), тогда как модальность вынужденности $\Box\_{k}$ антимонотонна по масштабу ($\Box\_{k+1}^{L/R}(\mathcal{F}) \subseteq \Box\_{k}^{L/R}(\mathcal{F})$):
 
-(а) в системе $\mathcal{R}$ при $\mathcal{F}\_{2} = \{\Omega\_{4}\}$ на горизонте $k = 0$ имеем $\Box\_{0}^{L} = \Box\_{0}^{R} = \{a, b, c\}$; при расширении до $k = 1$ (появлении пары $a \cdot b \in \mathcal{T}\_{1}$) элемент $c$ выбывает из $\Box\_{1}^{R}$ в открытый зазор ($c \in \Box\_{0}^{R}$, но $c \notin \Box\_{1}^{R}$), а комплекс $a \cdot b \in \mathcal{T}\_{1}$ не входит в $\Box\_{1}^{L}$;
+(а) В системе $\mathcal{R}$ при $\mathcal{F}\_{2} = \{\Omega\_{4}\}$ на горизонте $k = 0$ имеем $\Box\_{0}^{L} = \Box\_{0}^{R} = \{a, b, c\}$; при расширении до $k = 1$ (появлении пары $a \cdot b \in \mathcal{T}\_{1}$) элемент $c$ выбывает из $\Box\_{1}^{R}$ в открытый зазор ($c \in \Box\_{0}^{R}$, но $c \notin \Box\_{1}^{R}$), а комплекс $a \cdot b \in \mathcal{T}\_{1}$ не входит в $\Box\_{1}^{L}$.
 
-на $k = 2$ комплекс $a \cdot (a \cdot b) \in \mathcal{T}\_{2}$ демонстрирует расщепление хиральных модальностей: $a \cdot (a \cdot b) \notin \Box\_{2}^{L}$ (из-за столкновения с $a \cdot c \in \mathcal{T}\_{2}$ по правилу $\mathrm{(R2)}$), но $a \cdot (a \cdot b) \in \Box\_{k}^{R}(\mathcal{F}\_{2})$ для всех $k \ge 1$ (до первого применения $\mathrm{(R1)}$ редукции идут только по $\mathrm{(R2)}$; любой подтерм, пересекающий исходную границу между $\sigma \in \mathcal{T}\_{k}(\mathcal{F}\_{2})$ и $p = a \cdot (a \cdot b)$, сохраняет в качестве своего самого правого листа исходный лист $b \neq c$ из $p$, пока не применено $\mathrm{(R1)}$, а возникновение $\mathrm{(R1)}$ целиком внутри части, происходящей из $\sigma$, противоречило бы допустимости $\sigma \in \mathcal{T}\_{k}(\mathcal{F}\_{2})$), тогда как генератор $a$ остаётся двусторонним инвариантом на всех уровнях: $a \in \Box\_{k}^{L}(\mathcal{F}\_{2}) \cap \Box\_{k}^{R}(\mathcal{F}\_{2})$ для любого $k \ge 0$;
+На $k = 2$ комплекс $a \cdot (a \cdot b) \in \mathcal{T}\_{2}$ демонстрирует расщепление хиральных модальностей: $a \cdot (a \cdot b) \notin \Box\_{2}^{L}$ (из-за столкновения с $a \cdot c \in \mathcal{T}\_{2}$ по правилу $\mathrm{(R2)}$), но $a \cdot (a \cdot b) \in \Box\_{k}^{R}(\mathcal{F}\_{2})$ для всех $k \ge 1$ (до первого применения $\mathrm{(R1)}$ редукции идут только по $\mathrm{(R2)}$; любой подтерм, пересекающий исходную границу между $\sigma \in \mathcal{T}\_{k}(\mathcal{F}\_{2})$ и $p = a \cdot (a \cdot b)$, сохраняет в качестве своего самого правого листа исходный лист $b \neq c$ из $p$, пока не применено $\mathrm{(R1)}$, а возникновение $\mathrm{(R1)}$ целиком внутри части, происходящей из $\sigma$, противоречило бы допустимости $\sigma \in \mathcal{T}\_{k}(\mathcal{F}\_{2})$), а генератор $a$ остаётся двусторонним инвариантом на всех уровнях: $a \in \Box\_{k}^{L}(\mathcal{F}\_{2}) \cap \Box\_{k}^{R}(\mathcal{F}\_{2})$ для любого $k \ge 0$.
 
-(б) в барьерной системе $\mathcal{R}\_{3}^{\ast}$ при $\mathcal{F}\_{3} = \{\Omega\_{4}, \Omega\_{3}\}$ элемент $a$ выбывает из базы допустимых атомов ($a \in \bot\_{0}(\mathcal{F}\_{3})$), все термы с вхождением $a$ переходят в зону запрета, а эволюция решётки модальностей стабилизируется уже на горизонте $k = 0$.
+(б) В барьерной системе $\mathcal{R}\_{3}^{\ast}$ при $\mathcal{F}\_{3} = \{\Omega\_{4}, \Omega\_{3}\}$ элемент $a$ выбывает из базы допустимых атомов ($a \in \bot\_{0}(\mathcal{F}\_{3})$), все термы с вхождением $a$ переходят в зону запрета, а эволюция решётки модальностей стабилизируется уже на горизонте $k = 0$.
 
 #### <span class="accent">— [Определение IX.8]</span>
 {: .courier #def-IX-8}
 
-На пространстве подмножеств $X, Y \subseteq \mathcal{M}$ с подвижным дуализирующим ядром $\mathcal{D}\_{\mathcal{F}} := \{(x, y) \in \mathcal{M} \times \mathcal{M} \mid \mathrm{obs}(x, y) \notin \mathcal{F}\}$ левый и правый полярные операторы Галуа определяются как $X^{\triangleright} := \{y \in \mathcal{M} \mid \forall x \in X,\ (x, y) \in \mathcal{D}\_{\mathcal{F}}\}$ и $Y^{\triangleleft} := \{x \in \mathcal{M} \mid \forall y \in Y,\ (x, y) \in \mathcal{D}\_{\mathcal{F}}\}$, задавая идемпотентный оператор полярного замыкания $c\_{\mathcal{F}}(X) := (X^{\triangleright})^{\triangleleft}$ и полную решётку полярно замкнутых классов совместимости $\mathcal{C}\_{\mathcal{F}} := \{X \subseteq \mathcal{M} \mid c\_{\mathcal{F}}(X) = X\}$.
+На пространстве подмножеств $X, Y \subseteq \mathcal{M}$ с подвижным дуализирующим ядром $\mathcal{D}\_{\mathcal{F}} := \{(x, y) \in \mathcal{M} \times \mathcal{M} \mid \mathrm{obs}(x, y) \notin \mathcal{F}\}$ левый и правый полярные операторы Галуа определяются как:
+
+$$
+X^{\triangleright} := \{y \in \mathcal{M} \mid \forall x \in X,\ (x, y) \in \mathcal{D}_{\mathcal{F}}\}
+$$
+
+$$
+Y^{\triangleleft} := \{x \in \mathcal{M} \mid \forall y \in Y,\ (x, y) \in \mathcal{D}_{\mathcal{F}}\}
+$$
+
+Они задают идемпотентный оператор полярного замыкания $c\_{\mathcal{F}}(X) := (X^{\triangleright})^{\triangleleft}$ и полную решётку полярно замкнутых классов совместимости $\mathcal{C}\_{\mathcal{F}} := \{X \subseteq \mathcal{M} \mid c\_{\mathcal{F}}(X) = X\}$.
 
 #### <span class="accent">— [Лемма IX.4]</span>
 {: .courier #lem-IX-4}
 
 Для полярных операторов Галуа [\[Определение IX.8\]](#def-IX-8) справедливы следующие свойства:
 
-(а) нетривиальность замыкания: оператор $c\_{\mathcal{F}}(X) = (X^{\triangleright})^{\triangleleft}$ является идемпотентным оператором замыкания на $\mathcal{P}(\mathcal{M})$, но не тождественным ($c\_{\mathcal{F}}(X) \supsetneq X$ в общем случае);
+(а) Нетривиальность замыкания: оператор $c\_{\mathcal{F}}(X) = (X^{\triangleright})^{\triangleleft}$ является идемпотентным оператором замыкания на $\mathcal{P}(\mathcal{M})$, но не тождественным ($c\_{\mathcal{F}}(X) \supsetneq X$ в общем случае).
 
-(б) подвижная дуализация: сдвиг фильтра запретов $\mathcal{F}\_{1} \subset \mathcal{F}\_{2}$ [\[Определение IX.2\]](#def-IX-2) при фиксированной наблюдаемой оценке $\mathrm{obs}$ индуцирует сужение дуализирующего ядра $\mathcal{D}\_{\mathcal{F}\_{2}} \subseteq \mathcal{D}\_{\mathcal{F}\_{1}}$ и антимонотонное сужение полярных образов на фиксированных подмножествах ($X\_{\mathcal{F}\_{2}}^{\triangleright} \subseteq X\_{\mathcal{F}\_{1}}^{\triangleright}$ и $Y\_{\mathcal{F}\_{2}}^{\triangleleft} \subseteq Y\_{\mathcal{F}\_{1}}^{\triangleleft}$), перестраивая решётку устойчивых классов совместимости $\mathcal{C}\_{\mathcal{F}}$.
+(б) Подвижная дуализация: сдвиг фильтра запретов $\mathcal{F}\_{1} \subset \mathcal{F}\_{2}$ [\[Определение IX.2\]](#def-IX-2) при фиксированной наблюдаемой оценке $\mathrm{obs}$ индуцирует сужение дуализирующего ядра $\mathcal{D}\_{\mathcal{F}\_{2}} \subseteq \mathcal{D}\_{\mathcal{F}\_{1}}$ и антимонотонное сужение полярных образов на фиксированных подмножествах ($X\_{\mathcal{F}\_{2}}^{\triangleright} \subseteq X\_{\mathcal{F}\_{1}}^{\triangleright}$ и $Y\_{\mathcal{F}\_{2}}^{\triangleleft} \subseteq Y\_{\mathcal{F}\_{1}}^{\triangleleft}$), перестраивая решётку устойчивых классов совместимости $\mathcal{C}\_{\mathcal{F}}$.
 
 ***<span class="accent">Доказательство</span>***.
 
