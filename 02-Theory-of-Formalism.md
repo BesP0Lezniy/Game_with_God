@@ -347,7 +347,17 @@ $$
 #### <span class="accent">— [Теорема X.1]</span>
 {: .courier #thm-X-1}
 
-(а) Индуцированная полярная решётка когерентного ядра: в произвольной среде $(\mathcal{M}, \cdot)$ с фильтром $\mathcal{F}$ каждая точка $D^{\ast} \in \mathrm{Coh}(\mathcal{M}, \mathcal{F})$ с глобальным когерентным ядром $D\_{\infty}^{\ast}$ индуцирует собственную пару полярных операторов Галуа $X^{\triangleright\_{D\_{\infty}^{\ast}}} := \{y \in \mathcal{M} \mid \forall x \in X,\ (x, y) \in D\_{\infty}^{\ast}\}$ и $Y^{\triangleleft\_{D\_{\infty}^{\ast}}} := \{x \in \mathcal{M} \mid \forall y \in Y,\ (x, y) \in D\_{\infty}^{\ast}\}$ как в смысле [\[Определение IX.8\]](#def-IX-8), однозначно восстанавливающую бинарное ядро $D\_{\infty}^{\ast}$ ($(x, y) \in D\_{\infty}^{\ast} \iff y \in \{x\}^{\triangleright\_{D\_{\infty}^{\ast}}}$) и порождающую полную полярную решётку замкнутых классов $\mathcal{C}\_{D\_{\infty}^{\ast}} := \{X \subseteq \mathcal{M} \mid (X^{\triangleright\_{D\_{\infty}^{\ast}}})^{\triangleleft\_{D\_{\infty}^{\ast}}} = X\}$ с нестрогим сужением полярных образов по сравнению с $\mathcal{D}\_{\mathcal{F}}$.
+(а) Индуцированная полярная решётка когерентного ядра: в произвольной среде $(\mathcal{M}, \cdot)$ с фильтром $\mathcal{F}$ каждая точка $D^{\ast} \in \mathrm{Coh}(\mathcal{M}, \mathcal{F})$ с глобальным когерентным ядром $D\_{\infty}^{\ast}$ индуцирует собственную пару полярных операторов Галуа (как в смысле [\[Определение IX.8\]](#def-IX-8)):
+
+$$
+X^{\triangleright_{D_{\infty}^{\ast}}} := \{y \in \mathcal{M} \mid \forall x \in X,\ (x, y) \in D_{\infty}^{\ast}\}
+$$
+
+$$
+Y^{\triangleleft_{D_{\infty}^{\ast}}} := \{x \in \mathcal{M} \mid \forall y \in Y,\ (x, y) \in D_{\infty}^{\ast}\}
+$$
+
+Она однозначна восстанавливает бинарное ядро $D\_{\infty}^{\ast}$ ($(x, y) \in D\_{\infty}^{\ast} \iff y \in \{x\}^{\triangleright\_{D\_{\infty}^{\ast}}}$) и порождающую полную полярную решётку замкнутых классов $\mathcal{C}\_{D\_{\infty}^{\ast}} := \{X \subseteq \mathcal{M} \mid (X^{\triangleright\_{D\_{\infty}^{\ast}}})^{\triangleleft\_{D\_{\infty}^{\ast}}} = X\}$ с нестрогим сужением полярных образов по сравнению с $\mathcal{D}\_{\mathcal{F}}$.
 
 (б) Стратификация пространства в произвольной среде: для произвольных $(\mathcal{M}, \cdot)$ и $\mathcal{F}$ пространство $\mathrm{Coh}(\mathcal{M}, \mathcal{F})$ разбивается на три непересекающиеся страты по характеру неубывающей цепи $D\_{0}^{\ast} \subseteq D\_{1}^{\ast} \subseteq \dots$: тривиальный нуль $D\_{\varnothing}^{\ast} = (\varnothing, \varnothing, \dots)$; стабилизирующуюся периферию $\mathrm{Coh}\_{\mathrm{stab}}(\mathcal{M}, \mathcal{F})$ — множество ненулевых траекторий, для которых существует горизонт $k\_{0} \ge 0$ такой, что $D\_{k}^{\ast} = D\_{k\_{0}}^{\ast}$ при всех $k \ge k\_{0}$; активное ядро $\mathrm{Coh}\_{\mathrm{act}}(\mathcal{M}, \mathcal{F})$ — множество траекторий, для которых $D\_{k}^{\ast} \subsetneq D\_{k+1}^{\ast}$ для бесконечно многих $k$ (в произвольной среде множество $\mathrm{Coh}\_{\mathrm{act}}(\mathcal{M}, \mathcal{F})$ может быть пустым, например при конечности и стабилизации слоёв $\mathcal{T}\_{k}(\mathcal{F})$). В произвольной среде $(\mathcal{M}, \cdot)$ с фильтром $\mathcal{F}$ стабилизирующаяся периферия $\mathrm{Coh}\_{\mathrm{stab}}(\mathcal{M}, \mathcal{F})$ всюду плотна в $\mathrm{Coh}(\mathcal{M}, \mathcal{F}) \setminus \{D\_{\varnothing}^{\ast}\}$ (при непустоте последнего) относительно ультраметрики $d$.
 
