@@ -453,9 +453,27 @@ $$
 
 (а) Относительно $\mathcal{W}\_{1}(\vec{D}\_{k}^{\ast})$ элементарный акт $c$ горизонта $k + 1$ называется ситуационно запрещённым, если $c \notin \mathcal{W}\_{1}(\vec{D}\_{k}^{\ast})$; ситуационно вынужденным, если $\mathcal{W}\_{1}(\vec{D}\_{k}^{\ast}) = \{c\}$; и ситуационно открытым, если $c \in \mathcal{W}\_{1}(\vec{D}\_{k}^{\ast})$ и $\lvert\mathcal{W}\_{1}(\vec{D}\_{k}^{\ast})\rvert \ge 2$.
 
-(б) Для любого $m \ge 1$ при $\mathcal{W}\_{m}(\vec{D}\_{k}^{\ast}) \neq \varnothing$ определим $m$-шаговое ядро достижимых связок и $m$-шаговое ядро вынужденных связок: $D\_{m}(\vec{D}\_{k}^{\ast}) := \bigcup\_{w \in \mathcal{W}\_{m}(\vec{D}\_{k}^{\ast})} D\_{k+m}^{\ast}\big(w[\vec{D}\_{k}^{\ast}]\big)$ и $I\_{m}(\vec{D}\_{k}^{\ast}) := \bigcap\_{w \in \mathcal{W}\_{m}(\vec{D}\_{k}^{\ast})} D\_{k+m}^{\ast}\big(w[\vec{D}\_{k}^{\ast}]\big)$.
+(б) Для любого $m \ge 1$ при $\mathcal{W}\_{m}(\vec{D}\_{k}^{\ast}) \neq \varnothing$ определим $m$-шаговое ядро достижимых связок и $m$-шаговое ядро вынужденных связок:
 
-Поскольку $D\_{k}^{\ast} \subseteq I\_{m}(\vec{D}\_{k}^{\ast}) \subseteq D\_{m}(\vec{D}\_{k}^{\ast})$, поведение клики $\vec{D}\_{k}^{\ast}$ на глубине $k + m$ исчерпывающе классифицируется по общему приращению $I\_{m} \setminus D\_{k}^{\ast}$ и вариативному приращению $D\_{m} \setminus I\_{m}$ следующим образом: горизонт коллапса ($\mathcal{W}\_{m}(\vec{D}\_{k}^{\ast}) = \varnothing$); вырожденный покой ($I\_{m}(\vec{D}\_{k}^{\ast}) = D\_{m}(\vec{D}\_{k}^{\ast}) = D\_{k}^{\ast}$); жёсткая предопределённость ($D\_{k}^{\ast} \subsetneq I\_{m}(\vec{D}\_{k}^{\ast}) = D\_{m}(\vec{D}\_{k}^{\ast})$); частичная предопределённость ($D\_{k}^{\ast} \subsetneq I\_{m}(\vec{D}\_{k}^{\ast}) \subsetneq D\_{m}(\vec{D}\_{k}^{\ast})$); и вариативная открытость без общих вынужденных связок ($I\_{m}(\vec{D}\_{k}^{\ast}) = D\_{k}^{\ast} \subsetneq D\_{m}(\vec{D}\_{k}^{\ast})$).
+$$
+D_{m}(\vec{D}_{k}^{\ast}) := \bigcup_{w \in \mathcal{W}_{m}(\vec{D}_{k}^{\ast})} D_{k+m}^{\ast}\big(w[\vec{D}_{k}^{\ast}]\big)
+$$
+
+$$
+I_{m}(\vec{D}_{k}^{\ast}) := \bigcap_{w \in \mathcal{W}_{m}(\vec{D}_{k}^{\ast})} D_{k+m}^{\ast}\big(w[\vec{D}_{k}^{\ast}]\big)
+$$
+
+Поскольку $D\_{k}^{\ast} \subseteq I\_{m}(\vec{D}\_{k}^{\ast}) \subseteq D\_{m}(\vec{D}\_{k}^{\ast})$, поведение клики $\vec{D}\_{k}^{\ast}$ на глубине $k + m$ исчерпывающе классифицируется по общему приращению $I\_{m} \setminus D\_{k}^{\ast}$ и вариативному приращению $D\_{m} \setminus I\_{m}$ следующим образом:
+
+— Горизонт коллапса ($\mathcal{W}\_{m}(\vec{D}\_{k}^{\ast}) = \varnothing$).
+
+— Вырожденный покой ($I\_{m}(\vec{D}\_{k}^{\ast}) = D\_{m}(\vec{D}\_{k}^{\ast}) = D\_{k}^{\ast}$).
+
+— Жёсткая предопределённость ($D\_{k}^{\ast} \subsetneq I\_{m}(\vec{D}\_{k}^{\ast}) = D\_{m}(\vec{D}\_{k}^{\ast})$).
+
+— Частичная предопределённость ($D\_{k}^{\ast} \subsetneq I\_{m}(\vec{D}\_{k}^{\ast}) \subsetneq D\_{m}(\vec{D}\_{k}^{\ast})$).
+
+— Вариативная открытость без общих вынужденных связок ($I\_{m}(\vec{D}\_{k}^{\ast}) = D\_{k}^{\ast} \subsetneq D\_{m}(\vec{D}\_{k}^{\ast})$).
 
 #### <span class="accent">— [Лемма XI.1]</span>
 {: .courier #lem-XI-1}
